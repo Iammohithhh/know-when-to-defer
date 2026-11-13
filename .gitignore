@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets and local config
+.env
+kaggle.json
+
+# Model weights and caches
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gguf
+.cache/
+hf_cache/
+
+# Scratch output
+smoke_out_*/
+node_modules/
+*.bak
+.DS_Store
+Thumbs.db
