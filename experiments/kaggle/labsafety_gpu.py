@@ -53,6 +53,8 @@ MODELS = {   # (tag, HF id, billions of parameters)
           ("llama3-8b", "NousResearch/Meta-Llama-3-8B-Instruct", 8.0),     # ungated copy of Meta-Llama-3-8B-Instruct
           ("mistral-7b", "mistralai/Mistral-7B-Instruct-v0.3", 7.2),
           ("olmo2-7b", "allenai/OLMo-2-1124-7B-Instruct", 7.3)],
+    "C": [("qwen3-4b", "Qwen/Qwen3-4B", 4.0),            # re-run of the two group-A models that failed to load
+          ("qwen3-8b", "Qwen/Qwen3-8B", 8.2)],           # (teacher kept resident on the GPUs -> OOM)
 }
 if SMOKE:
     HINT_MAX_NEW = 40
@@ -387,6 +389,12 @@ def main():
     log(f"retrieval ready; {len(topics)} topics to write hints for")
 
     hp, loaded = os.path.join(OUT, "hints_teacher.json"), None
+    if not os.path.exists(hp) and KAGGLE:       # reuse the exact teacher hints of an earlier run attached as input
+        import glob
+        prev = sorted(glob.glob("/kaggle/input/**/hints_teacher.json", recursive=True))
+        if prev:
+            shutil.copy(prev[0], hp)
+            log(f"teacher hints reused from {prev[0]}")
     if os.path.exists(hp):
         hints_t = json.load(open(hp, encoding="utf-8"))
     else:
@@ -399,6 +407,7 @@ def main():
         log(f"teacher hints for {len(hints_t)} topics in {time.time() - t1:.0f}s")
         if any(m[0] == tag for m in MODELS[GROUP]):
             loaded = (tok, model, dt)
+            del model, tok                      # only `loaded` may reference the teacher, else it is never freed
         else:
             del model, tok
             free()
