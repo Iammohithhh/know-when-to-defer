@@ -1,0 +1,57 @@
+[14:21:08 +  0.0m] env {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "transformers": "5.20.2", "datasets": "4.8.5", "huggingface_hub": "1.33.0", "group": "A", "smoke": 0, "gpus": ["Tesla T4 (14.6 GiB)", "Tesla T4 (14.6 GiB)"]}
+[14:21:12 +  0.1m] items 632; human-baseline subset 80
+[14:21:30 +  0.4m] retrieval ready; 422 topics to write hints for
+[14:24:28 +  3.4m]   hints 64/422
+[14:25:36 +  4.5m]   hints 128/422
+[14:26:53 +  5.8m]   hints 192/422
+[14:28:01 +  6.9m]   hints 256/422
+[14:29:18 +  8.2m]   hints 320/422
+[14:30:26 +  9.3m]   hints 384/422
+[14:31:15 + 10.2m] teacher hints for 422 topics in 483s
+[14:31:15 + 10.2m] qwen2.5-7b: ready (Qwen/Qwen2.5-7B-Instruct, float16) after 0s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[14:32:10 + 11.1m]   qwen2.5-7b zeroshot: acc=0.733 n=632 mean letter mass=1.000 mean tokens=113 (55s)
+[14:36:06 + 15.0m]   qwen2.5-7b rag: acc=0.668 n=632 mean letter mass=1.000 mean tokens=511 (236s)
+[14:39:14 + 18.1m]   qwen2.5-7b teacher_hint: acc=0.731 n=632 mean letter mass=1.000 mean tokens=374 (188s)
+[14:39:23 + 18.3m] qwen2.5-0.5b: ready (Qwen/Qwen2.5-0.5B-Instruct, float16) after 9s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[14:39:28 + 18.4m]   qwen2.5-0.5b zeroshot: acc=0.244 n=632 mean letter mass=1.000 mean tokens=113 (5s)
+[14:39:50 + 18.7m]   qwen2.5-0.5b rag: acc=0.307 n=632 mean letter mass=1.000 mean tokens=511 (21s)
+[14:40:06 + 19.0m]   qwen2.5-0.5b teacher_hint: acc=0.264 n=632 mean letter mass=1.000 mean tokens=374 (16s)
+[14:41:08 + 20.0m]   hints 224/422
+[14:42:08 + 21.0m]   hints 422/422
+[14:42:08 + 21.0m]   qwen2.5-0.5b: self hints for 422 topics in 123s
+[14:42:23 + 21.3m]   qwen2.5-0.5b self_hint: acc=0.261 n=632 mean letter mass=0.999 mean tokens=368 (15s)
+[14:42:46 + 21.7m] qwen2.5-1.5b: ready (Qwen/Qwen2.5-1.5B-Instruct, float16) after 23s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[14:43:00 + 21.9m]   qwen2.5-1.5b zeroshot: acc=0.601 n=632 mean letter mass=1.000 mean tokens=113 (14s)
+[14:43:59 + 22.9m]   qwen2.5-1.5b rag: acc=0.661 n=632 mean letter mass=1.000 mean tokens=511 (59s)
+[14:44:42 + 23.6m]   qwen2.5-1.5b teacher_hint: acc=0.666 n=632 mean letter mass=1.000 mean tokens=374 (44s)
+[14:45:50 + 24.7m]   hints 160/422
+[14:46:58 + 25.9m]   hints 320/422
+[14:47:44 + 26.6m]   qwen2.5-1.5b: self hints for 422 topics in 182s
+[14:48:26 + 27.3m]   qwen2.5-1.5b self_hint: acc=0.650 n=632 mean letter mass=1.000 mean tokens=368 (42s)
+[14:49:09 + 28.0m] qwen2.5-3b: ready (Qwen/Qwen2.5-3B-Instruct, float16) after 41s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[14:49:36 + 28.5m]   qwen2.5-3b zeroshot: acc=0.660 n=632 mean letter mass=1.000 mean tokens=113 (28s)
+[14:51:31 + 30.4m]   qwen2.5-3b rag: acc=0.644 n=632 mean letter mass=1.000 mean tokens=511 (115s)
+[14:53:02 + 31.9m]   qwen2.5-3b teacher_hint: acc=0.672 n=632 mean letter mass=1.000 mean tokens=374 (91s)
+[14:54:08 + 33.0m]   hints 96/422
+[14:55:19 + 34.2m]   hints 192/422
+[14:56:24 + 35.3m]   hints 288/422
+[14:57:30 + 36.4m]   hints 384/422
+[14:58:01 + 36.9m]   qwen2.5-3b: self hints for 422 topics in 298s
+[14:59:30 + 38.4m]   qwen2.5-3b self_hint: acc=0.646 n=632 mean letter mass=1.000 mean tokens=373 (89s)
+[14:59:59 + 38.9m] qwen3-1.7b: ready (Qwen/Qwen3-1.7B, float16) after 28s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[15:00:15 + 39.1m]   qwen3-1.7b zeroshot: acc=0.620 n=632 mean letter mass=1.000 mean tokens=117 (16s)
+[15:01:24 + 40.3m]   qwen3-1.7b rag: acc=0.551 n=632 mean letter mass=1.000 mean tokens=515 (69s)
+[15:02:14 + 41.1m]   qwen3-1.7b teacher_hint: acc=0.633 n=632 mean letter mass=1.000 mean tokens=378 (51s)
+[15:03:31 + 42.4m]   hints 128/422
+[15:04:33 + 43.4m]   hints 224/422
+[15:05:43 + 44.6m]   hints 352/422
+[15:06:30 + 45.4m]   qwen3-1.7b: self hints for 422 topics in 255s
+[15:07:19 + 46.2m]   qwen3-1.7b self_hint: acc=0.622 n=632 mean letter mass=1.000 mean tokens=378 (50s)
+[15:08:05 + 47.0m]   load failed (torch.float16): OutOfMemoryError: CUDA out of memory. Tried to allocate 7.47 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.31 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Of the allocated memory 7.10 GiB is allocated by PyTorch, and 19.69 MiB is reserved by PyTorch but unallocated. If
+[15:08:05 + 47.0m]   load failed (torch.bfloat16): OutOfMemoryError: CUDA out of memory. Tried to allocate 7.47 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.31 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Of the allocated memory 7.10 GiB is allocated by PyTorch, and 19.69 MiB is reserved by PyTorch but unallocated. If
+[15:08:05 + 47.0m]   load failed (torch.float32): OutOfMemoryError: CUDA out of memory. Tried to allocate 8.57 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.31 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Of the allocated memory 7.10 GiB is allocated by PyTorch, and 19.69 MiB is reserved by PyTorch but unallocated. If
+[15:08:06 + 47.0m] !! qwen3-4b failed: RuntimeError: could not load Qwen/Qwen3-4B
+[15:09:27 + 48.4m]   load failed (torch.float16): OutOfMemoryError: CUDA out of memory. Tried to allocate 7.61 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.31 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Of the allocated memory 7.10 GiB is allocated by PyTorch, and 19.69 MiB is reserved by PyTorch but unallocated. If
+[15:09:27 + 48.4m]   load failed (torch.bfloat16): OutOfMemoryError: CUDA out of memory. Tried to allocate 7.61 GiB. GPU 0 has a total capacity of 14.56 GiB of which 7.31 GiB is free. Including non-PyTorch memory, this process has 7.25 GiB memory in use. Of the allocated memory 7.10 GiB is allocated by PyTorch, and 19.69 MiB is reserved by PyTorch but unallocated. If
+[15:09:28 + 48.4m] !! qwen3-8b failed: RuntimeError: could not load Qwen/Qwen3-8B
+[15:09:28 + 48.4m] ALL DONE

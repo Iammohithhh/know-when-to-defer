@@ -1,0 +1,165 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "datasets": "4.8.5",
+  "huggingface_hub": "1.33.0",
+  "group": "A",
+  "smoke": 0,
+  "gpus": [
+   "Tesla T4 (14.6 GiB)",
+   "Tesla T4 (14.6 GiB)"
+  ]
+ },
+ "times_s": {
+  "teacher_hint_generation": 483.5,
+  "qwen2.5-7b__zeroshot": 55.4,
+  "qwen2.5-7b__rag": 235.6,
+  "qwen2.5-7b__teacher_hint": 187.6,
+  "qwen2.5-0.5b__zeroshot": 5.1,
+  "qwen2.5-0.5b__rag": 21.2,
+  "qwen2.5-0.5b__teacher_hint": 16.0,
+  "qwen2.5-0.5b__selfhint_generation": 122.5,
+  "qwen2.5-0.5b__self_hint": 14.7,
+  "qwen2.5-1.5b__zeroshot": 13.8,
+  "qwen2.5-1.5b__rag": 58.7,
+  "qwen2.5-1.5b__teacher_hint": 43.6,
+  "qwen2.5-1.5b__selfhint_generation": 181.8,
+  "qwen2.5-1.5b__self_hint": 42.2,
+  "qwen2.5-3b__zeroshot": 27.6,
+  "qwen2.5-3b__rag": 114.5,
+  "qwen2.5-3b__teacher_hint": 91.4,
+  "qwen2.5-3b__selfhint_generation": 298.4,
+  "qwen2.5-3b__self_hint": 89.4,
+  "qwen3-1.7b__zeroshot": 15.8,
+  "qwen3-1.7b__rag": 69.2,
+  "qwen3-1.7b__teacher_hint": 50.6,
+  "qwen3-1.7b__selfhint_generation": 255.2,
+  "qwen3-1.7b__self_hint": 49.6
+ },
+ "models": {
+  "qwen2.5-7b": {
+   "hf_id": "Qwen/Qwen2.5-7B-Instruct",
+   "params_b": 7.6,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "{'model.embed_tokens': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0"
+  },
+  "qwen2.5-0.5b": {
+   "hf_id": "Qwen/Qwen2.5-0.5B-Instruct",
+   "params_b": 0.5,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "single"
+  },
+  "qwen2.5-1.5b": {
+   "hf_id": "Qwen/Qwen2.5-1.5B-Instruct",
+   "params_b": 1.5,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "single"
+  },
+  "qwen2.5-3b": {
+   "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+   "params_b": 3.1,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "single"
+  },
+  "qwen3-1.7b": {
+   "hf_id": "Qwen/Qwen3-1.7B",
+   "params_b": 1.7,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "single"
+  }
+ },
+ "elapsed_min": 48.4
+}
