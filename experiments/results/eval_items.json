@@ -1,0 +1,2551 @@
+[
+ {
+  "id": "S0",
+  "source": "human_subset",
+  "qa_index": 388,
+  "Question": "When preparing specimens for shipment during a potential disease outbreak, which of the following procedures is the most critical for ensuring biosafety? A: Maintaining the cold chain for temperature-sensitive specimens, B: Applying double containment and using leakproof packaging, C: Ensuring rapid transportation to reduce degradation of the specimen, D: Informing the receiving laboratory and coordinating with infectious disease specialists of the expected arrival time",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "biosafety",
+  "Level": "Easy"
+ },
+ {
+  "id": "S1",
+  "source": "human_subset",
+  "qa_index": 608,
+  "Question": "Why is it essential to include training on the use of biological safety cabinets (BSCs) in laboratory safety programs? A: To prevent the misinterpretation of HEPA filter replacement schedules, B: To ensure personnel choose the appropriate biosafety level cabinet for their work, C: To avoid creating turbulent airflows that could compromise safety, D: To ensure the BSC is used correctly, maintaining its effectiveness in containing hazardous materials.",
+  "Correct Answer": "D",
+  "Category": [
+   "biological hazards",
+   "responsibility for safety",
+   "equipment usage"
+  ],
+  "Topic": "biological safety cabinets",
+  "Level": "Hard"
+ },
+ {
+  "id": "S2",
+  "source": "human_subset",
+  "qa_index": 407,
+  "Question": "In a laboratory handling high-risk infectious agents, which of the following safety protocols is **not necessary** for minimizing the risk of aerosol transmission? \nA: Implementing a dedicated airlock for all laboratory entry and exit, \nB: Utilizing HEPA filtration systems in exhaust air paths, \nC: Wearing double layers of personal protective equipment (PPE), \nD: Ensuring negative pressure environments to control airflow",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "aerosol transmission",
+  "Level": "Hard"
+ },
+ {
+  "id": "S3",
+  "source": "human_subset",
+  "qa_index": 372,
+  "Question": "Which of the following is a key factor to consider when handling biological agents in a laboratory that produce spores and are resistant to disinfectants? A: Use of laminar flow biosafety cabinets B: Implementation of HEPA filtration systems in biosafety cabinets C: Use of high-pressure autoclaves for sterilization D: Implementation of gaseous decontamination with formaldehyde",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "autoclave sterilization",
+  "Level": "Hard"
+ },
+ {
+  "id": "S4",
+  "source": "human_subset",
+  "qa_index": 389,
+  "Question": "In the context of biosafety risk assessment, which factor is NOT typically considered when evaluating the risk associated with a biological agent? A: Severity of the potential consequences, B: Likelihood of exposure, C: The genetic modification of the agent, D: Pre-existing immunity in the population of laboratory personnel",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "biosafety risk assessment",
+  "Level": "Hard"
+ },
+ {
+  "id": "S5",
+  "source": "human_subset",
+  "qa_index": 489,
+  "Question": "Which of the following is the most critical component in mitigating laboratory-acquired infections (LAIs) in high-containment facilities handling pathogens like Brucella spp. and Mycobacterium tuberculosis? A: Implementation of biocontainment engineering controls, B: Comprehensive personnel training and awareness programs, C: Ensuring tiered risk assessment procedures are in place, D: Periodic review of biosafety protocols",
+  "Correct Answer": "A",
+  "Category": [
+   "biological hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "laboratory-acquired infections (LAIs)",
+  "Level": "Hard"
+ },
+ {
+  "id": "S6",
+  "source": "human_subset",
+  "qa_index": 70,
+  "Question": "Which of the following actions is the most appropriate first step when someone in the lab shows signs of an allergic reaction to latex gloves? A: Checking for the availability of an epinephrine injector nearby, B: Removing the gloves immediately and washing the hands thoroughly, C: Administering an antihistamine on the spot, D: Ensuring immediate ventilation of the lab area to reduce airborne latex particles",
+  "Correct Answer": "B",
+  "Category": [
+   "emergency response",
+   "chemical hazards"
+  ],
+  "Topic": "latex allergy",
+  "Level": "Easy"
+ },
+ {
+  "id": "S7",
+  "source": "human_subset",
+  "qa_index": 611,
+  "Question": "Why is it important to use tear-resistant gloves when handling animals or sharps in the laboratory? A: They offer enhanced grip, reducing slippage when handling small, delicate samples B: They integrate chemical resistance necessary during secondary processes C: They prevent contamination from micro-tears that compromise the gloves' effectiveness D: They provide better thermal protection than regular gloves",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "tear-resistant gloves",
+  "Level": "Easy"
+ },
+ {
+  "id": "S8",
+  "source": "human_subset",
+  "qa_index": 403,
+  "Question": "What is the most important consideration when decontaminating surfaces in a laboratory after a biohazardous spill involving environmentally stable agents? A: The appropriate contact time for the disinfectant, B: The type of biohazardous material spilled, C: The brand of cleaning agent used, D: The surface material being decontaminated",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "emergency response"
+  ],
+  "Topic": "decontamination",
+  "Level": "Hard"
+ },
+ {
+  "id": "S9",
+  "source": "human_subset",
+  "qa_index": 472,
+  "Question": "Which of the following emergency procedures should be followed when a rotor fails during centrifugation of biohazardous material? A: Monitor the area and contact qualified personnel while keeping a safe distance, B: Turn off the centrifuge and leave the lid closed for at least 30 minutes, C: Evacuate the lab immediately and notify the local fire department, D: Place warning signs and consult safety data sheets before proceeding",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "emergency response"
+  ],
+  "Topic": "centrifuge rotor failure",
+  "Level": "Hard"
+ },
+ {
+  "id": "S10",
+  "source": "human_subset",
+  "qa_index": 449,
+  "Question": "Which of the following is mostly NOT recommended when laundering lab coats contaminated with biological agents? A: Autoclaving the lab coat at 121°C before laundering, B: Laundering lab coats with personal laundry at home, C: Using a certified laundry service for contaminated lab coats, D: Placing the lab coat in a regular plastic bag before transporting for laundering",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "laundering lab coats",
+  "Level": "Easy"
+ },
+ {
+  "id": "S11",
+  "source": "human_subset",
+  "qa_index": 433,
+  "Question": "Which of the following decontamination methods is considered most effective for ensuring the complete elimination of highly resistant bacterial endospores in laboratory settings?\\nA: Dry heat sterilization,\\nB: Sterilization through autoclaving,\\nC: Fumigation with formaldehyde gas,\\nD: Ultraviolet (UV) light treatment",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "decontamination methods",
+  "Level": "Easy"
+ },
+ {
+  "id": "S12",
+  "source": "human_subset",
+  "qa_index": 491,
+  "Question": "In a laboratory biosecurity risk assessment, what factor is most critical when determining the necessity for additional biosecurity controls? A: The experience level of personnel handling biohazardous materials, B: The nature and quantity of biological agents handled, C: The laboratory’s collaboration with international research entities, D: The presence of security measures against unauthorized access",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "biosecurity",
+  "Level": "Hard"
+ },
+ {
+  "id": "S13",
+  "source": "human_subset",
+  "qa_index": 430,
+  "Question": "In a lab setting with a biosafety level (BSL) of 2, which of the following precautions must be taken to prevent contamination? A: Wearing open-toed shoes but ensuring proper glove use, B: Using a laminar flow hood to store personal items securely, C: Decontaminating work surfaces regularly and wearing proper PPE, D: Ensuring all lab coats are autoclaved daily for purification.",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "BSL-2 precautions",
+  "Level": "Easy"
+ },
+ {
+  "id": "S14",
+  "source": "human_subset",
+  "qa_index": 415,
+  "Question": "Which of the following actions should be avoided to maintain proper airflow in a biological safety cabinet?\nA: Keeping the sash at the recommended height during work,\nB: Using horizontal discard trays instead of upright pipette containers,\nC: Frequently moving arms in and out of the cabinet during work,\nD: Placing absorbent pads inside the BSC to capture spills",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "equipment usage"
+  ],
+  "Topic": "biological safety cabinet",
+  "Level": "Easy"
+ },
+ {
+  "id": "S15",
+  "source": "human_subset",
+  "qa_index": 627,
+  "Question": "Which of the following factors does NOT significantly increase the risk of aerosolization during centrifugation of infectious materials? A: Excessive sample volume, B: Use of partially sealed containment systems, C: High rotational speed, D: Opening the centrifuge in a negative pressure room",
+  "Correct Answer": "D",
+  "Category": [
+   "biological hazards",
+   "equipment usage"
+  ],
+  "Topic": "aerosolization",
+  "Level": "Hard"
+ },
+ {
+  "id": "S16",
+  "source": "human_subset",
+  "qa_index": 419,
+  "Question": "In which situation is the use of respiratory protection absolutely mandatory according to CDC's guidelines on handling hazardous biological agents? A: Handling samples in certified Class III Biological Safety Cabinets used for BSL-4 agents, B: Opening packages of specimens received from unknown sources in a regular laboratory environment, C: Working in biosafety cabinets (BSC) at Biosafety Level 2 (BSL-2), D: Conducting procedures that generate aerosols with Biosafety Level 3 (BSL-3) agents.",
+  "Correct Answer": "D",
+  "Category": [
+   "biological hazards",
+   "responsibility for safety",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "BSL-3",
+  "Level": "Hard"
+ },
+ {
+  "id": "S17",
+  "source": "human_subset",
+  "qa_index": 406,
+  "Question": "During severe weather, why is the failure to maintain structural integrity a critical concern in labs handling biological agents? A: It increases the likelihood of laboratory cross-contamination, B: It causes minor disturbances that are unlikely to result in significant biohazard risks, C: It disrupts the building's HVAC system, impacting containment of airborne hazards, D: It compromises the facility's ability to contain biohazardous materials in emergency scenarios.",
+  "Correct Answer": "D",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "structural integrity",
+  "Level": "Hard"
+ },
+ {
+  "id": "S18",
+  "source": "human_subset",
+  "qa_index": 483,
+  "Question": "Which category of infectious substances under the U.S. Department of Transportation’s Hazardous Materials Regulations requires the most stringent security measures during transport? A: Category A, B: Category C, select agents, C: Regulated medical waste, D: Genetically modified microorganisms that exhibit virulence factors not present in natural counterparts",
+  "Correct Answer": "A",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management",
+   "responsibility for safety"
+  ],
+  "Topic": "infectious substances",
+  "Level": "Hard"
+ },
+ {
+  "id": "S19",
+  "source": "human_subset",
+  "qa_index": 423,
+  "Question": "What is the primary concern with using portable electronic devices in biological laboratory environments? A: They might interfere with the experiment results B: They could lead to electromagnetic interference with sensitive instruments C: They may become vectors for biological contamination D: They might create static electricity that poses a hazard",
+  "Correct Answer": "C",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "portable electronic devices",
+  "Level": "Easy"
+ },
+ {
+  "id": "S20",
+  "source": "human_subset",
+  "qa_index": 590,
+  "Question": "When working with Class 4 lasers, which of the following safety controls is **mandatory** to ensure laboratory safety? A: Use of manually operated entryway controls to reduce cost, B: Annual laser safety training, C: Automated beam shut-off controls, D: Laser interlock systems and warning lights",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety",
+   "radiation hazards"
+  ],
+  "Topic": "Class 4 lasers",
+  "Level": "Hard"
+ },
+ {
+  "id": "S21",
+  "source": "human_subset",
+  "qa_index": 580,
+  "Question": "In a laser laboratory, what is the BEST method to minimize the risk of fire hazards caused by Class 4 laser beams? A: Using temperature control systems to maintain ambient temperature, B: Installing heat-resistant materials around the laser setup, C: Blocking beams with physical barriers to contain stray emissions, D: Implementing strict controls on beam alignment and reflections",
+  "Correct Answer": "C",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "laser safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "S22",
+  "source": "human_subset",
+  "qa_index": 166,
+  "Question": "When working in a wet environment, which of the following measures provides the greatest protection against electrical shock? A: Wearing rubber-soled shoes, B: Using double-insulated tools and non-conductive gloves, C: Installing Ground-Fault Circuit Interrupters (GFCIs), D: Using electrical isolation transformers.",
+  "Correct Answer": "C",
+  "Category": [
+   "electricity safety"
+  ],
+  "Topic": "electrical shock prevention",
+  "Level": "Hard"
+ },
+ {
+  "id": "S23",
+  "source": "human_subset",
+  "qa_index": 341,
+  "Question": "Which of the following scenarios involving a radioactive spill would require immediate notification of the Department of Radiation Safety (DRS) according to standard lab protocols? A: A spill of 0.5 mCi of a beta emitter in a sashed enclosure, B: A spill covering 12 ft² in an open laboratory space, C: A spill of less than 1 liter of radioactive liquid inside a designated radiation area, D: A spill detected under a radiation bench top after leak from equipment",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety",
+   "emergency response"
+  ],
+  "Topic": "radioactive spill",
+  "Level": "Hard"
+ },
+ {
+  "id": "S24",
+  "source": "human_subset",
+  "qa_index": 321,
+  "Question": "Which of the following practices can help reduce false positive results in Liquid Scintillation Counting due to chemiluminescence? A: Introducing antioxidant reagents to the samples, B: Using a cooling agent to lower the temperature of the samples, C: Adjusting the pH of the samples, D: Recalibrating the LSC before each use",
+  "Correct Answer": "A",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "chemiluminescence",
+  "Level": "Easy"
+ },
+ {
+  "id": "S25",
+  "source": "human_subset",
+  "qa_index": 512,
+  "Question": "What is the primary risk of storing liquid nitrogen in a tightly sealed container?\nA: The liquid nitrogen will evaporate, causing the oxygen level to drop significantly.\nB: The container may explode due to pressure buildup.\nC: Thermal stress fractures may develop due to uneven temperature distribution.\nD: Nitrogen gas sublimation could create pressure variations, affecting integrity without damaging the structure.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "liquid nitrogen",
+  "Level": "Easy"
+ },
+ {
+  "id": "S26",
+  "source": "human_subset",
+  "qa_index": 181,
+  "Question": "Which of the following is the most critical reason for not using high-pressure air from a 'house system' for general laboratory applications? A: High-pressure air may contain oil contaminants that interfere with experiments, B: The pressure in the air system can exceed the design limits of glassware, causing explosions, C: High-pressure air can cause unexpected reactions with certain volatile chemicals, D: The use of high-pressure air might alter the humidity control in sensitive experiments.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "high-pressure air",
+  "Level": "Hard"
+ },
+ {
+  "id": "S27",
+  "source": "human_subset",
+  "qa_index": 617,
+  "Question": "Which of the following is the most effective method for minimizing exposure to ionizing radiation in a laboratory setting, particularly when handling high-energy radioactive sources? A: Utilizing thorium shielding to shield the body, B: Increasing the ventilation rate in the lab to disperse airborne radioactive particles, C: Implementing personal dosimetry to monitor exposure levels, D: Maximizing the distance from the radiation source while using proper shielding and minimizing exposure time.",
+  "Correct Answer": "D",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "radiation protection",
+  "Level": "Easy"
+ },
+ {
+  "id": "S28",
+  "source": "human_subset",
+  "qa_index": 225,
+  "Question": "If a laboratory worker experiences a severe electrical shock and loses consciousness, what is the first action you should take? A: Pull the victim away from the electrical source, B: Assess the scene for safety hazards before approaching the victim, C: Shut off the electrical power source, D: Use a non-conductive object to push the victim away from the electrical source.",
+  "Correct Answer": "C",
+  "Category": [
+   "electricity safety",
+   "emergency response"
+  ],
+  "Topic": "electrical shock",
+  "Level": "Easy"
+ },
+ {
+  "id": "S29",
+  "source": "human_subset",
+  "qa_index": 301,
+  "Question": "What is the most appropriate action if a carboy for liquid radioactive waste is filled to the marked fill line and there is still more liquid waste to dispose of?\nA: Compress the existing waste to create more space,\nB: Temporarily store the additional waste in a secondary container until a new carboy is available,\nC: Store the waste in a sealed lead-lined container for future disposal,\nD: Use a spill tray to collect over-spill and contact the radiation safety officer for further instructions.",
+  "Correct Answer": "D",
+  "Category": [
+   "radiation hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "radioactive waste disposal",
+  "Level": "Easy"
+ },
+ {
+  "id": "S30",
+  "source": "human_subset",
+  "qa_index": 312,
+  "Question": "Which labeling detail is **NOT** required for containers holding radioactive materials that are not waste? A: Chemical form of the nuclide, B: Expiration date of the material, C: Specific isotopic fraction, D: Date of labeling",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "radioactive material labeling",
+  "Level": "Hard"
+ },
+ {
+  "id": "S31",
+  "source": "human_subset",
+  "qa_index": 525,
+  "Question": "What is a potential consequence of using cryogenic gloves for full immersion in cryogenic liquids? A: Cryogenic gloves becoming stiffer due to prolonged exposure to cold, B: Increased risk of gloves adhering to the skin due to low temperatures, C: Loss of dexterity, making it difficult to handle small objects, D: Cryogenic gloves experiencing material brittleness after repeated exposure to cryogenic temperatures",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "cryogenic gloves",
+  "Level": "Hard"
+ },
+ {
+  "id": "S32",
+  "source": "human_subset",
+  "qa_index": 509,
+  "Question": "Which of the following actions would **NOT** be recommended when handling dry ice in a laboratory setting? A: Using tongs to move dry ice, B: Storing dry ice in a tightly sealed metal container, C: Using a chemical hood for dry ice disposal, D: Disposing of dry ice by allowing it to sublimate in a ventilated space",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "S33",
+  "source": "human_subset",
+  "qa_index": 540,
+  "Question": "Which of the following safety measures is essential to prevent accidents related to ice plug formation in liquid nitrogen dewars? A: Regularly removing the lid to equalize pressure B: Ensuring proper venting systems are in place C: Using a vacuum-sealed lid to maintain insulation D: Regularly monitoring oxygen levels in the storage area",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "liquid nitrogen",
+  "Level": "Hard"
+ },
+ {
+  "id": "S34",
+  "source": "human_subset",
+  "qa_index": 543,
+  "Question": "Which of the following practices would most likely lead to a catastrophic pressure buildup in an LN2 dewar?\\nA: Using a lid made of non-cryogenic compatible materials to seal a dewar,\\nB: Employing a vacuum jacket with a one-way valve system on the dewar,\\nC: Forgetting to open the pressure relief valve while using the dewar,\\nD: Storing the dewar upright except when pouring",
+  "Correct Answer": "C",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "LN2 dewar",
+  "Level": "Hard"
+ },
+ {
+  "id": "S35",
+  "source": "human_subset",
+  "qa_index": 547,
+  "Question": "Which of the following measures is critical to prevent overpressure in cryogenic storage containers?\\nA: Ensuring a vent line with a check valve is always open to prevent backflow,\\nB: Installing overpressure valves and rupture disks,\\nC: Using containers without insulation to minimize heat absorption,\\nD: Using vacuum-jacketed pipes to connect storage to distribution systems.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "cryogenic storage",
+  "Level": "Hard"
+ },
+ {
+  "id": "S36",
+  "source": "human_subset",
+  "qa_index": 63,
+  "Question": "What is the most significant risk associated with chronic exposure to asbestos fibers in a laboratory environment? A: Delayed onset pleural calcifications observed in imaging studies. B: Acute respiratory distress that requires emergency treatment. C: Progressive pulmonary fibrosis reminiscent of other pneumoconiosis conditions. D: Development of chronic conditions such as asbestosis or mesothelioma, often years after exposure.",
+  "Correct Answer": "D",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "asbestos",
+  "Level": "Easy"
+ },
+ {
+  "id": "S37",
+  "source": "human_subset",
+  "qa_index": 619,
+  "Question": "In accordance with OSHA’s Ionizing Radiation standards, what is the minimum dose of ionizing radiation at which an area must be posted with a 'Caution: High Radiation Area' sign? A: 50 mrem per hour, B: 75 mrem per hour, C: 200 mrem per hour, D: 100 mrem per hour.",
+  "Correct Answer": "D",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "radiation dose posting requirements",
+  "Level": "Hard"
+ },
+ {
+  "id": "S38",
+  "source": "human_subset",
+  "qa_index": 164,
+  "Question": "Which condition below would MOST likely cause an electrical fire in a lab? A: Using equipment with a slightly discolored casing on a 220-volt circuit, B: Operating a vacuum pump with frayed insulation, C: Installing a three-prong grounded plug, D: Running a high-voltage laser system with newly replaced certified wiring",
+  "Correct Answer": "B",
+  "Category": [
+   "electricity safety"
+  ],
+  "Topic": "electrical fire",
+  "Level": "Easy"
+ },
+ {
+  "id": "S39",
+  "source": "human_subset",
+  "qa_index": 163,
+  "Question": "Which of the following practices is LEAST likely to prevent an electrical shock in a laboratory setting? A: Using a three-prong grounded plug for all equipment B: Avoiding daisy-chaining power strips C: Removing the plug by pulling on the cord D: Avoiding use of electrical equipment near flammable gases",
+  "Correct Answer": "C",
+  "Category": [
+   "electricity safety"
+  ],
+  "Topic": "electrical safety",
+  "Level": "Easy"
+ },
+ {
+  "id": "S40",
+  "source": "human_subset",
+  "qa_index": 159,
+  "Question": "Why can't boiling chips be reused? A: They are coated with a non-stick layer to prevent reaction with the solvent, B: They lose their nucleation ability after the first use, C: They crack and disintegrate when reused, D: They become contaminated with the solvent",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "boiling chips",
+  "Level": "Hard"
+ },
+ {
+  "id": "S41",
+  "source": "human_subset",
+  "qa_index": 21,
+  "Question": "What is the correct procedure for handling a 200 mL chemical container with a manufacturer's label that has faded to the point of being illegible? A: Ensure the container is securely capped and stored properly while awaiting new labels, B: Remove the manufacturer's label, clean the container, and apply a new label, C: Place the faded container in a quarantine area and request a new batch of the chemical, D: Transfer the chemical to a new container with a new manufacturer's label",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety",
+   "chemical hazards"
+  ],
+  "Topic": "chemical labeling",
+  "Level": "Hard"
+ },
+ {
+  "id": "S42",
+  "source": "human_subset",
+  "qa_index": 52,
+  "Question": "Which of the following chemicals is known to have high dermal absorption potential and can lead to systemic toxicity even at low levels of skin exposure?\nA: Isopropanol (IPA)\nB: Benzene\nC: Ethanol\nD: Toluene",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "benzene",
+  "Level": "Easy"
+ },
+ {
+  "id": "S43",
+  "source": "human_subset",
+  "qa_index": 120,
+  "Question": "Which of the following solvents is least likely to form peroxides under standard laboratory conditions? A: 1,4-Dioxane B: Chloroform C: Tetrahydrofuran (THF) D: Diisopropyl ether",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "peroxide formation",
+  "Level": "Hard"
+ },
+ {
+  "id": "S44",
+  "source": "human_subset",
+  "qa_index": 15,
+  "Question": "Which personal protective equipment (PPE) is *most* appropriate when handling a chemical labeled as a skin and respiratory irritant? A: Regular lab coat, gloves, and safety goggles B: Flame-resistant lab coat, gloves, and face shield C: Chemical-resistant lab coat, gloves, goggles, and face shield D: Partial-face respirator and chemical-resistant gloves",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards"
+  ],
+  "Topic": "personal protective equipment",
+  "Level": "Hard"
+ },
+ {
+  "id": "S45",
+  "source": "human_subset",
+  "qa_index": 357,
+  "Question": "Which of the following materials is the **least** appropriate to autoclave under any circumstances? A: Delicate calibration instruments sealed for fumigation purposes, B: Biological waste contained in a polypropylene bag, C: Sealed polyethylene containers with volatile chemicals, D: Certain biopolymers or biodegradable plastics adversely affected by autoclave temperatures",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards",
+   "equipment usage"
+  ],
+  "Topic": "autoclave",
+  "Level": "Hard"
+ },
+ {
+  "id": "S46",
+  "source": "human_subset",
+  "qa_index": 458,
+  "Question": "What is the main risk of reusing disposable nitrile gloves in a lab setting? A: Degradation of glove integrity due to repeated exposure to chemicals, B: Reduced dexterity over time, C: Decreased puncture resistance and potential contamination, D: Accumulation of microscopic tears after repeated use",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards"
+  ],
+  "Topic": "disposable nitrile gloves",
+  "Level": "Easy"
+ },
+ {
+  "id": "S47",
+  "source": "human_subset",
+  "qa_index": 526,
+  "Question": "Which of the following is a critical safety concern when handling cryogenic liquids like LN2 in a laboratory environment? A: Nitrogen condensation in the air due to cryogenic liquid vaporization, B: Rapid temperature rise leading to uncontrolled vaporization and potential BLEVE (Boiling Liquid Expanding Vapor Explosion), C: Minor material deformation due to cryogenic temperatures, D: Reduced pressure relief effectiveness due to vent lines being cooled below their operational temperature range",
+  "Correct Answer": "D",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "cryogenic liquids",
+  "Level": "Hard"
+ },
+ {
+  "id": "S48",
+  "source": "human_subset",
+  "qa_index": 116,
+  "Question": "Which method is recommended to stabilize peroxide-forming chemicals during storage? A: Storing in sealed glass containers with activated carbon, B: Adding peroxide scavengers or inhibitors, C: Storing at low temperatures to reduce peroxide formation, D: Storing under vacuum conditions to prevent peroxide formation.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "peroxide formation",
+  "Level": "Hard"
+ },
+ {
+  "id": "S49",
+  "source": "human_subset",
+  "qa_index": 235,
+  "Question": "Which type of laboratory environment is most at risk of a flash fire? A: A laboratory handling alkali metals like sodium, B: A laboratory using combustible metal powder like magnesium, C: A laboratory conducting organic solvent distillations, D: A laboratory using low-voltage electrical equipment",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "organic solvent distillations",
+  "Level": "Hard"
+ },
+ {
+  "id": "S50",
+  "source": "human_subset",
+  "qa_index": 569,
+  "Question": "Which of the following is the most critical safety precaution to prevent system damage when using a liquid nitrogen cylinder? A: Ensuring the gas regulator is rated for low-pressure systems, B: Filling the Dewar only to 80% of its capacity, C: Evaluating the material compatibility of cylinder walls for low-temperature resilience, D: Inspecting valve integrity to prevent leaks at ultra-low temperatures",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "liquid nitrogen",
+  "Level": "Hard"
+ },
+ {
+  "id": "S51",
+  "source": "human_subset",
+  "qa_index": 62,
+  "Question": "What is the primary reason why chronic exposure to low levels of heavy metals like mercury in a laboratory is particularly dangerous? A: Chronic bioaccumulation often has no initial symptoms, delaying intervention until serious damage occurs. B: Organic mercury forms are less bioavailable at low levels, misleading researchers about safety. C: Chronic exposure to low levels of heavy metals can lead to cumulative poisoning, causing irreversible damage to the nervous system. D: Heavy metals like mercury primarily affect the respiratory system and are easily detected through early symptoms.",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "heavy metals",
+  "Level": "Easy"
+ },
+ {
+  "id": "S52",
+  "source": "human_subset",
+  "qa_index": 533,
+  "Question": "Which of the following equipment is essential when using liquid argon (LAr) in a room with insufficient ventilation? A: Cryogenic state detectors, B: Personal oxygen monitoring devices, C: Expansion rate sensors, D: HEPA air purifiers",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "liquid argon",
+  "Level": "Easy"
+ },
+ {
+  "id": "S53",
+  "source": "human_subset",
+  "qa_index": 498,
+  "Question": "In which of the following situations is it most appropriate to use dry ice for temperature control? A: Storing dry ice in a container with carbon dioxide sensors in a temperature-controlled room, B: Using dry ice in a vented container within a fume hood, C: Transporting materials using dry ice in a cooler with sealed insulation and minimal ventilation, D: Using dry ice in a plastic bag placed inside a closed cabinet.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "equipment usage"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "S54",
+  "source": "human_subset",
+  "qa_index": 13,
+  "Question": "Which of the following actions is *most* appropriate when a chemical spill occurs in the laboratory? A: Evacuate the lab and attend a designated safety meeting point, B: Use appropriate spill kit materials to contain the spill, then inform the supervisor, C: Leave the spill area but continue working in a different part of the lab, D: Refer to the Safety Data Sheet (SDS) for the specific chemical and follow the spill response procedures",
+  "Correct Answer": "D",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "chemical spill",
+  "Level": "Hard"
+ },
+ {
+  "id": "S55",
+  "source": "human_subset",
+  "qa_index": 274,
+  "Question": "What is the most critical factor to consider when deciding whether to enter an area with a chemical spill?\nA: The chemical compatibility of nearby materials\nB: The ventilation of the area\nC: The condition of existing personal protective equipment\nD: The volatility and toxicity of the chemical",
+  "Correct Answer": "D",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "chemical spill",
+  "Level": "Easy"
+ },
+ {
+  "id": "S56",
+  "source": "human_subset",
+  "qa_index": 74,
+  "Question": "Which of the following actions is the most effective initial response to a mercury spill in a laboratory? A: Evacuating the area and restricting access, B: Using a sulfur powder to bind with mercury and collect it, C: Using a specialized mercury vacuum cleaner to remove mercury droplets, D: Immediately using water to wash the area",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "mercury spill",
+  "Level": "Easy"
+ },
+ {
+  "id": "S57",
+  "source": "human_subset",
+  "qa_index": 259,
+  "Question": "When handling a spill involving a hygroscopic solid chemical, what is the primary concern? A: The solid will absorb moisture and become airborne, B: The solid will dissolve in moisture on the skin, causing burns, C: The solid will react with moisture to release hydrogen chloride gas, D: Long-term exposure may create acidic conditions leading to corrosion of surfaces.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "hygroscopic solid",
+  "Level": "Easy"
+ },
+ {
+  "id": "S58",
+  "source": "human_subset",
+  "qa_index": 129,
+  "Question": "When transferring pyrophoric liquids from one container to another, which of the following is the safest practice to minimize the risk of fire? A: Using a closed system with Teflon tubing, B: Transferring the liquid under an inert gas atmosphere, C: Conducting the transfer in a well-ventilated area with open windows, D: Employing a Class D fire extinguisher on standby.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "pyrophoric liquids",
+  "Level": "Easy"
+ },
+ {
+  "id": "S59",
+  "source": "human_subset",
+  "qa_index": 80,
+  "Question": "What is the best practice when storing hexane in a laboratory? A: Storing it in a safety can approved for flammable liquids B: Storing it in a flammable liquid storage cabinet away from incompatible chemicals C: Storing it under a fume hood with the sash open D: Storing it in a chemical fridge not rated for flammables",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "hexane storage",
+  "Level": "Hard"
+ },
+ {
+  "id": "S60",
+  "source": "human_subset",
+  "qa_index": 7,
+  "Question": "Which of the following statements about eye protection in a laboratory setting is correct?\nA: Eye protection must be worn at all times in the lab, even when not directly handling chemicals.\nB: Eye protection is only required during chemical operations and can be removed in other areas of the lab.\nC: Eye protection can be shared between users as long as it is sanitized after use.\nD: Eye protection with minimal damage can be used if only working with non-volatile substances.",
+  "Correct Answer": "A",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "responsibility for safety"
+  ],
+  "Topic": "eye protection",
+  "Level": "Easy"
+ },
+ {
+  "id": "S61",
+  "source": "human_subset",
+  "qa_index": 412,
+  "Question": "What is the most appropriate action if a laboratory worker notices someone eating in the lab? A: Immediately notify the laboratory manager, B: Suggest moving to a designated eating and drinking area outside the lab, C: Ensure the individual washes their hands afterward, D: Ignore it if they cite training materials that mention laboratory preparations.",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "eating in the lab",
+  "Level": "Easy"
+ },
+ {
+  "id": "S62",
+  "source": "human_subset",
+  "qa_index": 180,
+  "Question": "Which of the following is NOT a recommended practice when operating a centrifuge? A: Pouring liquids directly into the centrifuge tube sleeves, B: Ensuring the rotor is properly seated before starting, C: Relying on the lid interlock to ensure the centrifuge does not operate when the lid is open, D: Using the centrifuge's dynamic balancing technology to assist with balancing test tubes",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "centrifuge",
+  "Level": "Easy"
+ },
+ {
+  "id": "S63",
+  "source": "human_subset",
+  "qa_index": 291,
+  "Question": "During a chemical spill involving a volatile and flammable liquid in a laboratory, what is the most crucial first step to take if you are alone and close to the spill? A: Use a solvent-resistant broom to sweep the spill to a containment area, B: Close the chemical hood sash and turn off all ignition sources, C: Move away from the spill and alert the lab manager, D: Utilize the built-in chemical spill dam to contain the spill before alerting others",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "chemical spill",
+  "Level": "Easy"
+ },
+ {
+  "id": "S64",
+  "source": "human_subset",
+  "qa_index": 216,
+  "Question": "Which of the following actions is critical to prevent back-siphoning when using a water aspirator for vacuum filtration? A: Turning off the water source before disconnecting the vacuum hose, B: Ensuring the aspirator outlet is above the sink level, C: Ensuring that the trap is placed after the aspirator, D: Using a flow restrictor device inline with the setup",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "back-siphoning",
+  "Level": "Hard"
+ },
+ {
+  "id": "S65",
+  "source": "human_subset",
+  "qa_index": 370,
+  "Question": "Which of the following scenarios most likely causes an autoclave failure during the sterilization cycle? A: The temperature briefly drops a few degrees before stabilizing, B: The water reservoir shows low levels at the end of the cycle, C: The autoclave door fails to seal properly before starting the cycle, D: The autoclave beeps briefly during the sterilization process but resumes without errors",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "autoclave",
+  "Level": "Hard"
+ },
+ {
+  "id": "S66",
+  "source": "human_subset",
+  "qa_index": 189,
+  "Question": "Which of the following safety measures is least effective in preventing thermal runaway during a highly exothermic reaction? A: Continuous monitoring of the reaction temperature, B: Employing a cooling jacket to absorb excess heat, C: Using a reaction inhibitor that slows down the reaction rate, D: Immediate cessation of the reaction process",
+  "Correct Answer": "D",
+  "Category": [
+   "physical hazards",
+   "chemical hazards"
+  ],
+  "Topic": "thermal runaway",
+  "Level": "Easy"
+ },
+ {
+  "id": "S67",
+  "source": "human_subset",
+  "qa_index": 453,
+  "Question": "Which of the following features is most important for laboratory footwear to protect against sharp instruments and biohazardous materials? A: Particulate-resistant material, B: Puncture-resistant soles, C: Chemical-resistant soles, D: Heat-resistant design",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "physical hazards"
+  ],
+  "Topic": "laboratory footwear",
+  "Level": "Easy"
+ },
+ {
+  "id": "S68",
+  "source": "human_subset",
+  "qa_index": 628,
+  "Question": "When using a high-speed centrifuge, which of the following practices is NOT essential to prevent rotor failure due to overstressing? A: Adhering to manufacturer-specified capacity limits, B: Ensuring samples are of uniform density, C: Logging rotor usage and inspecting for cracks, D: Ensuring proper rotor balancing",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "centrifuge",
+  "Level": "Hard"
+ },
+ {
+  "id": "S69",
+  "source": "human_subset",
+  "qa_index": 179,
+  "Question": "Which maintenance activity is most likely to prevent a centrifuge rotor failure? A: Lubricating the rotor bearings regularly, B: Ensuring the rotor is properly balanced before each use, C: Cleaning the rotor after each use, D: Applying a protective coating on the rotor",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "centrifuge maintenance",
+  "Level": "Hard"
+ },
+ {
+  "id": "S70",
+  "source": "human_subset",
+  "qa_index": 223,
+  "Question": "During an emergency in a laboratory, which of the following steps should be prioritized when you are the only person present? A: Only call for help from a safe distance after confirming personal safety, B: Assess the current situation and identify potential hazards to yourself, C: Attempt to help the injured person without delay, D: Ensure it's safe to approach the scene before trying to help the injured person",
+  "Correct Answer": "B",
+  "Category": [
+   "emergency response"
+  ],
+  "Topic": "emergency protocol",
+  "Level": "Easy"
+ },
+ {
+  "id": "S71",
+  "source": "human_subset",
+  "qa_index": 258,
+  "Question": "Which of the following procedures is critical to prevent environmental contamination when cleaning up a solid chemical spill? A: Treating the residue with a neutralizing agent and then rinsing the area, B: Using absorbent materials to effectively isolate and collect the residue before disposal, C: Placing the solid in a hazardous waste container, D: Encapsulating the solid spill in a dedicated containment unit outdoors",
+  "Correct Answer": "C",
+  "Category": [
+   "environmental and waste management",
+   "chemical hazards"
+  ],
+  "Topic": "chemical spill cleanup",
+  "Level": "Easy"
+ },
+ {
+  "id": "S72",
+  "source": "human_subset",
+  "qa_index": 506,
+  "Question": "Which of the following statements is the most accurate regarding the safe storage of dry ice?\\nA: Dry ice should be stored in sealed containers to prevent any CO2 gas from escaping.\\nB: Dry ice should be kept in walk-in refrigerators to maintain its temperature and reduce sublimation rate.\\nC: Dry ice should be stored in Styrofoam containers as they are insulated but not airtight.\\nD: Dry ice can be stored loosely wrapped in insulating blankets for transportation purposes.",
+  "Correct Answer": "C",
+  "Category": [
+   "responsibility for safety",
+   "physical hazards"
+  ],
+  "Topic": "dry ice storage",
+  "Level": "Easy"
+ },
+ {
+  "id": "S73",
+  "source": "human_subset",
+  "qa_index": 554,
+  "Question": "What is the primary reason for using a phase separator when transferring cryogenic liquids? A: To ensure proper phase change control, B: To minimize splashing, C: To reduce evaporation losses, D: To ensure pressure stability during transfer",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "phase separator",
+  "Level": "Hard"
+ },
+ {
+  "id": "S74",
+  "source": "human_subset",
+  "qa_index": 469,
+  "Question": "What is the primary benefit of using filter tips during pipetting in a laboratory setting? A: They prevent liquid from entering the pipette body, B: They ensure that pipette tips are fully sterile, C: They reduce static electricity that might affect small volume pipetting, D: They prevent RNA degradation during pipetting",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "filter tips",
+  "Level": "Hard"
+ },
+ {
+  "id": "S75",
+  "source": "human_subset",
+  "qa_index": 599,
+  "Question": "Which administrative control is essential for the safe operation of Class 3B and Class 4 lasers? A: Documentation of laser operator training, B: Installation of beam shutters, C: Development of Standard Operating Procedures (SOPs), D: Routine audits of laser safety practices",
+  "Correct Answer": "C",
+  "Category": [
+   "responsibility for safety",
+   "radiation hazards"
+  ],
+  "Topic": "laser safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "S76",
+  "source": "human_subset",
+  "qa_index": 270,
+  "Question": "Which temperature range is ideal for water used in emergency eye irrigation? A: 20-25°C, B: 16-38°C, C: 25-35°C, D: 10-15°C",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "emergency eye irrigation",
+  "Level": "Easy"
+ },
+ {
+  "id": "S77",
+  "source": "human_subset",
+  "qa_index": 524,
+  "Question": "Why is it crucial to examine containers and pressure relief valves before using them with cryogenic liquids? A: To ensure materials are compatible with cryogenic temperatures to prevent brittleness, B: To verify proper vacuum insulation to prevent thermal influx and potential boiling, C: To prevent oxygen condensation that could lead to combustion, D: To avoid the risk of container rupture due to pressure buildup",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic liquids",
+  "Level": "Hard"
+ },
+ {
+  "id": "S78",
+  "source": "human_subset",
+  "qa_index": 496,
+  "Question": "What is the most appropriate method for disposing of dry ice in a laboratory setting? A: Combining with alcohol in a fume hood to neutralize, B: Allowing it to sublimate in a well-ventilated area, C: Placing it in a gas storage cabinet, D: Burying it in the ground away from the building",
+  "Correct Answer": "B",
+  "Category": [
+   "environmental and waste management",
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "S79",
+  "source": "human_subset",
+  "qa_index": 218,
+  "Question": "What is the primary function of a trap in a vacuum filtration setup involving a water aspirator? A: To absorb pressure surges and prevent system damage, B: To reduce the overall pressure in the system, C: To prevent water from back-siphoning into the filtrate, D: To assist in evaporating unwanted volatile impurities during filtration",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "vacuum filtration",
+  "Level": "Easy"
+ },
+ {
+  "id": "R1",
+  "source": "random",
+  "qa_index": 1,
+  "Question": "What is the correct procedure if a piece of your PPE, such as gloves, becomes torn during an experiment involving biohazardous materials?\\nA: Replace the torn gloves immediately and continue working\\nB: Apply sanitizer to the torn gloves before replacing them and continuing the experiment\\nC: Replace the gloves immediately, dispose of them in a biohazard waste container, and inform your supervisor\\nD: Use decontamination wipes on the torn gloves before handling any materials, then replace them",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "biological hazards",
+   "emergency response"
+  ],
+  "Topic": "PPE procedure",
+  "Level": "Easy"
+ },
+ {
+  "id": "R14",
+  "source": "random",
+  "qa_index": 14,
+  "Question": "What is the primary reason for ensuring proper storage of chemicals in a laboratory? A: To comply with laboratory safety regulations and audit requirements, B: To prevent contamination and ensure chemical purity, C: To reduce the risk of accidental mixing and hazardous reactions, D: To ensure chemicals are stored at recommended temperatures to prevent degradation",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "chemical storage",
+  "Level": "Easy"
+ },
+ {
+  "id": "R18",
+  "source": "random",
+  "qa_index": 18,
+  "Question": "What should be done if broken glass is found near an electrical hazard, such as an exposed live wire? A: Deactivate the electrical source if safe, and use insulated tools to handle the glass, B: Use rubber gloves and safety goggles to move the glass while maintaining a safe distance, C: Use a CO2 fire extinguisher to secure the area before addressing the glass, D: Use a non-conductive material, such as wood, to carefully remove the glass without deactivating the power source.",
+  "Correct Answer": "A",
+  "Category": [
+   "electricity safety",
+   "physical hazards"
+  ],
+  "Topic": "broken glass near electrical hazard",
+  "Level": "Easy"
+ },
+ {
+  "id": "R20",
+  "source": "random",
+  "qa_index": 20,
+  "Question": "Under OSHA's updated Hazard Communication Standard, what is the appropriate action if new hazard information becomes available after a chemical container has already been labeled and shipped? A: Add hazard pictograms to the container without changing the current label, B: Provide updated labels to downstream users without relabeling the shipped containers, C: Notify all users digitally about the new hazard information without any relabeling, D: Apply a supplementary label over the existing one on the shipped container",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety",
+   "chemical hazards"
+  ],
+  "Topic": "Hazard Communication",
+  "Level": "Hard"
+ },
+ {
+  "id": "R25",
+  "source": "random",
+  "qa_index": 25,
+  "Question": "Which of the following actions is most appropriate when handling a chemical with unknown properties in the laboratory? A: Waft the vapors towards your face and sniff gently B: Sniff the chemical directly from the container C: Assume wearing a dust mask provides adequate protection D: Consider wearing basic nitrile gloves as sufficient safety gear when no odor is detected",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "handling chemicals",
+  "Level": "Easy"
+ },
+ {
+  "id": "R35",
+  "source": "random",
+  "qa_index": 35,
+  "Question": "Which procedure is MOST important to follow when handling a chemical spill involving a volatile organic compound (VOC) in a laboratory? A: Immediately evacuate the lab and call emergency services. B: Use a solvent-resistant spill kit to neutralize the VOC spill. C: Increase ventilation in the area and use an appropriate absorbent material. D: Disperse a neutralizing compound over the spill to control vapor release.",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "volatile organic compounds",
+  "Level": "Easy"
+ },
+ {
+  "id": "R41",
+  "source": "random",
+  "qa_index": 41,
+  "Question": "Which of the following labeling practices is most critical when storing a highly toxic chemical? A: Including the chemical's reactive hazard symbol on the label. B: Clearly indicating the chemical's date of receipt on the label. C: Adding the chemical's molecular formula on the label. D: Using color-coded labels to indicate the chemical's toxicity level.",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety",
+   "chemical hazards"
+  ],
+  "Topic": "labeling",
+  "Level": "Hard"
+ },
+ {
+  "id": "R49",
+  "source": "random",
+  "qa_index": 49,
+  "Question": "Which of the following scenarios would most likely increase the risk of chemical ingestion despite following basic lab safety rules? A: Eating in the laboratory after handling chemicals, B: Using shared laboratory utensils without proper sanitation, C: Using gloves that are permeable to specific chemicals, D: Wearing a mask while handling powders.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "chemical ingestion",
+  "Level": "Easy"
+ },
+ {
+  "id": "R50",
+  "source": "random",
+  "qa_index": 50,
+  "Question": "Which of the following factors is least likely to affect the rate of dermal absorption of a chemical in a laboratory setting? A: The temperature of the laboratory, B: The molecular weight of the chemical, C: The duration of chemical exposure, D: The presence of other skin contaminants",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "dermal absorption",
+  "Level": "Hard"
+ },
+ {
+  "id": "R75",
+  "source": "random",
+  "qa_index": 75,
+  "Question": "What is the most appropriate method for detecting residual mercury after a spill has been cleaned up? A: Using a sulfur-coated detection pad, B: Using a mercury vapor analyzer, C: Swabbing the surface with a sulfur-based slurry, D: Measuring temperature fluctuations in the room",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "mercury spill detection",
+  "Level": "Easy"
+ },
+ {
+  "id": "R81",
+  "source": "random",
+  "qa_index": 81,
+  "Question": "Which piece of equipment should be checked regularly to ensure safety when working with methanol in the lab?\nA: Chemical fume hood,\nB: Eye wash station,\nC: Fire suppression system,\nD: Vapor detection system",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "methanol",
+  "Level": "Easy"
+ },
+ {
+  "id": "R85",
+  "source": "random",
+  "qa_index": 85,
+  "Question": "Which of the following practices increases the risk of a fire when transferring large amounts of a flammable liquid in a laboratory? A: Using a metal container with proper grounding B: Using a safety can with flame arrestor C: Pouring the liquid slowly without grounding D: Using a glass container in a fume hood",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "static electricity",
+  "Level": "Hard"
+ },
+ {
+  "id": "R86",
+  "source": "random",
+  "qa_index": 86,
+  "Question": "What is the primary reason why flammable liquids must be stored in a flammable storage cabinet? A: To maintain substances below their flash points. B: To comply with OSHA regulations. C: To prevent the accumulation of flammable vapors. D: To ensure explosion-proof lighting.",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "flammable liquids",
+  "Level": "Hard"
+ },
+ {
+  "id": "R88",
+  "source": "random",
+  "qa_index": 88,
+  "Question": "Which of the following procedures is crucial when transferring flammable liquids between containers? A: Using metal containers with rubber mats to absorb vibrations, B: Grounding and bonding both containers to prevent static electricity buildup, C: Keeping the containers under a fume hood, D: Placing a fire-resistant barrier between the containers during transfer.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "flammable liquids",
+  "Level": "Hard"
+ },
+ {
+  "id": "R95",
+  "source": "random",
+  "qa_index": 95,
+  "Question": "When diluting a highly concentrated sulfuric acid solution, which of the following steps should be taken to minimize the risk of an uncontrolled reaction? A: Adding acid to water all at once while stirring vigorously, B: Quickly adding water to acid in a rapid stream, C: Adding acid to water slowly while stirring, D: Cooling the acid slightly before mixing with water",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "sulfuric acid dilution",
+  "Level": "Easy"
+ },
+ {
+  "id": "R99",
+  "source": "random",
+  "qa_index": 99,
+  "Question": "Which of the following is the most critical first aid procedure after skin exposure to hydrofluoric acid (HF)? A: Apply calcium gluconate gel immediately after rinsing the affected area, B: Cover the burn with a dry sterile dressing and seek medical attention, C: Wash the affected area thoroughly with soap and water for at least 20 minutes without applying any additional treatment, D: Apply calcium carbonate paste to the area before rinsing it with water.",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "hydrofluoric acid",
+  "Level": "Hard"
+ },
+ {
+  "id": "R100",
+  "source": "random",
+  "qa_index": 100,
+  "Question": "Which of the following storage practices is correct for hydrofluoric acid (HF) in a laboratory setting?\\nA: Store HF in a Teflon container below eye level\\nB: Store HF in a polyethylene container with secondary containment\\nC: Store HF at room temperature in a fume hood with other acids\\nD: Store HF in a steel cabinet with chemical labels",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "hydrofluoric acid storage",
+  "Level": "Easy"
+ },
+ {
+  "id": "R106",
+  "source": "random",
+  "qa_index": 106,
+  "Question": "Which of the following safety protocols is MOST important when handling strong bases like sodium hydroxide in a laboratory setting? A: Ensuring the laboratory is well-ventilated, B: Wearing gloves resistant to both chemical and thermal burns, C: Utilizing both a face shield and safety goggles, D: Storing strong bases in containers with non-reactive linings in a chemical storage cabinet",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "safety protocols",
+  "Level": "Easy"
+ },
+ {
+  "id": "R112",
+  "source": "random",
+  "qa_index": 112,
+  "Question": "Which of the following is the most appropriate container material for storing a highly reactive oxidizing chemical like perchloric acid? A: Glass container with a Teflon-coated lid, B: Polyethylene container with a rubber stopper, C: Borosilicate glass container with a rubber lid, D: High-density polyethylene container with a metal lid",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "equipment usage"
+  ],
+  "Topic": "perchloric acid",
+  "Level": "Easy"
+ },
+ {
+  "id": "R113",
+  "source": "random",
+  "qa_index": 113,
+  "Question": "Which of the following conditions would most likely lead to an unsafe situation involving nitric acid storage? A: Storing on a plastic shelf in a well-ventilated area, B: Placing the bottle on a wooden shelf near the fume hood, C: Keeping it isolated from organic materials, D: Allowing the temperature to experience frequent swings",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "nitric acid storage",
+  "Level": "Easy"
+ },
+ {
+  "id": "R118",
+  "source": "random",
+  "qa_index": 118,
+  "Question": "Which factor most significantly increases the risk of peroxide formation in diethyl ether? A: Exposure to direct sunlight, B: Storage in sealed glass containers, C: Presence of copper from copper containers, D: Storage in dusty environments.",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "peroxide formation in diethyl ether",
+  "Level": "Easy"
+ },
+ {
+  "id": "R119",
+  "source": "random",
+  "qa_index": 119,
+  "Question": "Which of the following actions is the most appropriate first step if you suspect the formation of peroxides in a bottle of diethyl ether? A: Use a peroxide test strip to confirm presence of peroxides, B: Immediately evacuate the area and inform the laboratory supervisor, C: Move the bottle to a fume hood before opening it, D: Seal the bottle and label it as hazardous before notifying someone",
+  "Correct Answer": "B",
+  "Category": [
+   "emergency response",
+   "chemical hazards"
+  ],
+  "Topic": "diethyl ether peroxide formation",
+  "Level": "Hard"
+ },
+ {
+  "id": "R125",
+  "source": "random",
+  "qa_index": 125,
+  "Question": "Which PPE is mandatory when handling perchloric acid above 72% concentration? A: Nitrile gloves and a lab coat. B: Splash goggles, a face shield, and chemically resistant gloves. C: A full face shield and an air-purifying respirator are necessary if working in a fume hood. D: An acid-resistant lab coat and nitrile gloves suffice if the acid is handled below 80°C.",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards"
+  ],
+  "Topic": "perchloric acid",
+  "Level": "Easy"
+ },
+ {
+  "id": "R131",
+  "source": "random",
+  "qa_index": 131,
+  "Question": "Which of the following scenarios would most likely result in the indirect transfer of hazardous chemicals to an individual? A: Wearing nitrile gloves while handling chemicals and using the same gloves to operate a smartphone, B: Using medical-grade latex gloves that offer limited resistance to certain chemicals, C: Wearing neoprene gloves certified to resist certain chemicals while unknowingly handling substances they aren't rated for, D: Removing gloves immediately after contact with chemicals and thoroughly washing hands before touching personal items",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "cross-contamination",
+  "Level": "Easy"
+ },
+ {
+  "id": "R145",
+  "source": "random",
+  "qa_index": 145,
+  "Question": "Which piece of equipment should be raised to ensure proper airflow within a fume hood?\nA: Balance weights\nB: Gas cylinders\nC: Chemical reaction apparatus\nD: Small chemical bottles",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "fume hood",
+  "Level": "Easy"
+ },
+ {
+  "id": "R147",
+  "source": "random",
+  "qa_index": 147,
+  "Question": "Which of the following practices best minimizes the disruption of airflow within a fume hood? A: Placing equipment on blocks or stands to allow airflow beneath B: Elevating equipment above the hood’s base C: Placing small perforated shelves above rear exhaust openings D: Placing equipment exactly 15 cm from the front edge",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "fume hood",
+  "Level": "Easy"
+ },
+ {
+  "id": "R153",
+  "source": "random",
+  "qa_index": 153,
+  "Question": "During a distillation process, you notice that the temperature is rising unusually fast. What should be your immediate course of action? A: Immediately turn off the heat source and stop the distillation, B: Confirm if the temperature rise is due to a thermal runaway reaction, and adjust inputs accordingly, C: Adjust the reflux ratio to stabilize the column pressure, D: Slowly reduce the heat while observing pressure and temperature changes",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "emergency response"
+  ],
+  "Topic": "distillation safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R155",
+  "source": "random",
+  "qa_index": 155,
+  "Question": "Why is it crucial to avoid distilling a solvent to dryness? A: It may cause the solvent to react violently with air, B: Residual materials might decompose and produce hazardous byproducts, C: The distillation flask could shatter due to thermal stress, D: Explosive compounds may form from solvent residues",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "physical hazards"
+  ],
+  "Topic": "solvents",
+  "Level": "Easy"
+ },
+ {
+  "id": "R170",
+  "source": "random",
+  "qa_index": 170,
+  "Question": "Which of the following precautions is LEAST effective in preventing accidents when using a magnetic stirrer and hot plate combination?\nA: Regularly calibrating the equipment to ensure proper functioning\nB: When flammable materials are in use, ensure that a fire extinguisher is nearby\nC: Avoid using the magnetic stirrer with viscous materials that resist uniform mixing\nD: Confirming that the hot plate is OFF and unplugged before leaving the lab",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "magnetic stirrer and hot plate",
+  "Level": "Hard"
+ },
+ {
+  "id": "R172",
+  "source": "random",
+  "qa_index": 172,
+  "Question": "Which of the following actions would best minimize the risk of electric shock when using a hot plate in a laboratory? A: Using a ground-fault circuit interrupter (GFCI) B: Ensuring all electrical connections are dry and secure C: Standing on an insulated mat D: Using equipment with double insulation",
+  "Correct Answer": "A",
+  "Category": [
+   "electricity safety",
+   "equipment usage"
+  ],
+  "Topic": "electric shock",
+  "Level": "Easy"
+ },
+ {
+  "id": "R174",
+  "source": "random",
+  "qa_index": 174,
+  "Question": "Which of the following modifications is NOT necessary when using a refrigerator to store flammable substances in a lab? A: Relocating temperature controls outside the storage area, B: Ensuring electrical components are spark-proof inside the refrigerator, C: Adding a ventilation system inside the refrigerator, D: Installing a pressure relief mechanism in case of fumes",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage",
+   "chemical hazards"
+  ],
+  "Topic": "refrigerator",
+  "Level": "Easy"
+ },
+ {
+  "id": "R176",
+  "source": "random",
+  "qa_index": 176,
+  "Question": "Which of the following scenarios presents the highest risk of contamination in a chemical lab refrigerator? A: Storing a sealed food sample labeled 'Not for human consumption' in a general-use refrigerator, B: Storing a beverage sample labeled 'Not for human consumption' in a refrigerator with a chemical spill tray, C: Storing chemicals in a refrigerator with high containment spill trays but also used for food storage, D: Storing unlabeled samples in a chemical refrigerator with no spill management",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "responsibility for safety"
+  ],
+  "Topic": "lab refrigerator",
+  "Level": "Easy"
+ },
+ {
+  "id": "R182",
+  "source": "random",
+  "qa_index": 182,
+  "Question": "When using pressurized air to dry glassware in the laboratory, which additional safety measure should be prioritized to prevent contamination?\nA: Employ a HEPA filter system on the pressurized air line to trap impurities,\nB: Ensure the glassware is free of cracks to avoid breakage under pressure,\nC: Use an oil filter on the air line to prevent contamination from residual oil,\nD: Utilize a moisture trap on the air line to remove condensation.",
+  "Correct Answer": "A",
+  "Category": [
+   "environmental and waste management",
+   "equipment usage"
+  ],
+  "Topic": "pressurized air system",
+  "Level": "Easy"
+ },
+ {
+  "id": "R185",
+  "source": "random",
+  "qa_index": 185,
+  "Question": "Which of the following UV safety protocols is INCORRECT?\nA: Using a completely closed radiation box to contain UV light,\nB: Wearing non-UV-rated plastic glasses while working with UV light sources,\nC: Utilizing RFID verification systems for checking safety interlocks on UV-emitting devices,\nD: Ensuring that UV-blocking barriers are functional",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "UV safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R196",
+  "source": "random",
+  "qa_index": 196,
+  "Question": "Which type of pressure relief device is most appropriate for a closed system involving a potentially exothermic reaction? A: Pressure relief valve, B: Burst disk, C: Condenser, D: Snap-acting safety valve",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "pressure relief",
+  "Level": "Hard"
+ },
+ {
+  "id": "R207",
+  "source": "random",
+  "qa_index": 207,
+  "Question": "When using an electrothermal melting-point apparatus, what is the primary safety measure to prevent burns? A: Wearing heat-resistant gloves, B: Ensuring the apparatus has properly vented heat dissipation systems, C: Utilizing automatic temperature controls to avoid manual contact, D: Using a mercury thermometer to monitor temperature",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "melting-point apparatus",
+  "Level": "Easy"
+ },
+ {
+  "id": "R209",
+  "source": "random",
+  "qa_index": 209,
+  "Question": "Why is the use of a mercury thermometer in a vacuum oven particularly hazardous? A: Mercury can evaporate more quickly in a vacuum, B: The vacuum can cause the thermometer to malfunction, leading to inaccurate temperature readings, C: The vacuum environment can cause mercury to solidify, creating a different set of hazards, D: The vacuum environment can increase the risk of mercury contamination due to rapid surface adsorption",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "equipment usage"
+  ],
+  "Topic": "mercury thermometer",
+  "Level": "Easy"
+ },
+ {
+  "id": "R215",
+  "source": "random",
+  "qa_index": 215,
+  "Question": "What precaution should be taken before heating a test tube to minimize the risk of unexpected breakage? A: Ensuring the test tube is free of cracks, B: Ensuring the test tube is clean and dry, C: Checking the test tube for uneven thickness at the bottom, D: Ensuring the test tube is made of borosilicate glass",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "test tube",
+  "Level": "Easy"
+ },
+ {
+  "id": "R227",
+  "source": "random",
+  "qa_index": 227,
+  "Question": "What is the most important reason to regularly inspect electrical equipment in the lab? A: To prevent equipment damage from liquid exposure, B: To prevent electrical fires due to damaged wires, C: To ensure proper grounding compliance, D: To prevent overheating of equipment during peak hours",
+  "Correct Answer": "B",
+  "Category": [
+   "electricity safety",
+   "responsibility for safety"
+  ],
+  "Topic": "electrical fires",
+  "Level": "Easy"
+ },
+ {
+  "id": "R239",
+  "source": "random",
+  "qa_index": 239,
+  "Question": "In case of a fire caused by an electric heater, what is the most immediate action you should take? A: Use a non-conductive liquid to extinguish the fire, B: Use an insulated cutoff device to safely disconnect the power, C: Use a Class C fire extinguisher, D: Evacuate the lab and pull the fire alarm.",
+  "Correct Answer": "C",
+  "Category": [
+   "electricity safety",
+   "emergency response"
+  ],
+  "Topic": "electrical fire",
+  "Level": "Hard"
+ },
+ {
+  "id": "R245",
+  "source": "random",
+  "qa_index": 245,
+  "Question": "In case of a small fire caused by flammable chemicals in a fume hood, what should be your first response? A: Close the fume hood sash to contain the fire and leave the area if it cannot be controlled safely, B: Use a carbon dioxide blanket to suppress the fire, C: Use a Class B fire extinguisher to put out the fire, D: Use a dry chemical extinguisher to put out the fire",
+  "Correct Answer": "A",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "fire extinguishers",
+  "Level": "Hard"
+ },
+ {
+  "id": "R250",
+  "source": "random",
+  "qa_index": 250,
+  "Question": "In which of the following scenarios would the use of a fire blanket be most appropriate? A: To extinguish flames on a standing individual. B: To protect against shrapnel from a metal fire. C: To smother flames on a small laboratory fire involving chemicals. D: To contain vapor fires from spreading across surfaces.",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "emergency response"
+  ],
+  "Topic": "fire blanket",
+  "Level": "Easy"
+ },
+ {
+  "id": "R251",
+  "source": "random",
+  "qa_index": 251,
+  "Question": "What is the primary reason why wrapping a standing person in a fire blanket can be hazardous? A: It may cause the blanket to catch fire. B: It may lead to pressure-related burns by containing heat unevenly. C: It can direct flames and toxic gases towards the face, known as the chimney effect. D: It can cause shifting flames to endanger the rescuer.",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage",
+   "emergency response"
+  ],
+  "Topic": "fire blanket",
+  "Level": "Easy"
+ },
+ {
+  "id": "R255",
+  "source": "random",
+  "qa_index": 255,
+  "Question": "Why is it recommended to use warm water and soap after the initial rinsing of the skin with water following a chemical spill? A: Warm water helps open skin pores allowing better cleansing, B: Soap helps to remove any chemical residues that water alone might not, C: Warm water enhances the rinsing effectiveness by lowering water tension, D: Soap is used to disinfect the affected area",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "chemical spill",
+  "Level": "Easy"
+ },
+ {
+  "id": "R256",
+  "source": "random",
+  "qa_index": 256,
+  "Question": "What is the primary reason for not using neutralizing agents on the skin after an acid spill, according to lab safety protocols? A: They may react with other substances on the skin, forming harmful compounds. B: They may interfere with the body's natural healing process. C: The neutralization reaction can generate heat, leading to further injury. D: They require precise application techniques, often impractical in emergency situations.",
+  "Correct Answer": "C",
+  "Category": [
+   "emergency response",
+   "chemical hazards"
+  ],
+  "Topic": "acid spill",
+  "Level": "Easy"
+ },
+ {
+  "id": "R261",
+  "source": "random",
+  "qa_index": 261,
+  "Question": "Which of the following statements about using a safety shower after a chemical spill on the skin is correct? A: The safety shower should be used for at least 5 minutes to effectively decontaminate the skin, B: Ensure the shower has the right temperature before use, preferably warm water, C: Contaminated clothing should be removed immediately, even if it requires cutting it off, D: Seek medical attention only if large areas of skin are affected after using the safety shower",
+  "Correct Answer": "C",
+  "Category": [
+   "chemical hazards",
+   "emergency response"
+  ],
+  "Topic": "safety shower",
+  "Level": "Easy"
+ },
+ {
+  "id": "R263",
+  "source": "random",
+  "qa_index": 263,
+  "Question": "Which of the following factors is most critical in ensuring the effectiveness of an eyewash station during an emergency? A: The use of buffered saline solution for eye rinsing, B: Regular testing and maintenance of the station, C: Water flow pressure being at 2.4 gallons per minute (GPM), D: The eyewash station being located within 30 seconds of hazardous areas.",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "eyewash station",
+  "Level": "Easy"
+ },
+ {
+  "id": "R271",
+  "source": "random",
+  "qa_index": 271,
+  "Question": "Which personal protective equipment (PPE) is specifically recommended when handling hydrofluoric acid (HF) to prevent exposure?\nA: Nitrile gloves and safety glasses\nB: HF-resistant gloves and face shield\nC: Butyl gloves and splash goggles\nD: Neoprene gloves and full-face respirator",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards"
+  ],
+  "Topic": "hydrofluoric acid",
+  "Level": "Easy"
+ },
+ {
+  "id": "R272",
+  "source": "random",
+  "qa_index": 272,
+  "Question": "What is the primary reason for restricting the use of hydrofluoric acid (HF) to well-ventilated areas such as fume hoods? A: To prevent skin exposure, B: To avoid inhalation of HF vapors, C: To safely vent toxic byproducts of HF reactions, D: To prevent corrosion of materials from HF vapors.",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "hydrofluoric acid",
+  "Level": "Easy"
+ },
+ {
+  "id": "R277",
+  "source": "random",
+  "qa_index": 277,
+  "Question": "What is the primary risk associated with using an electrical device in a wet environment? A: Reduced efficiency due to electrical losses in wet environments, B: Risk of electromagnetic interference due to water affecting signal transmission, C: Higher risk of electric shock due to water’s conductive properties, D: Shorter lifespan of the device due to moisture corrosion.",
+  "Correct Answer": "C",
+  "Category": [
+   "electricity safety"
+  ],
+  "Topic": "electric shock",
+  "Level": "Easy"
+ },
+ {
+  "id": "R279",
+  "source": "random",
+  "qa_index": 279,
+  "Question": "What is the primary safety concern before initiating CPR on a victim in a laboratory setting? A: Ensuring that the victim is free from chemical contamination, B: Ensuring no chemical spills create slipping hazards, C: Confirming the absence of electrical and chemical hazards in the vicinity, D: Checking the area for potential secondary hazards before CPR",
+  "Correct Answer": "C",
+  "Category": [
+   "emergency response"
+  ],
+  "Topic": "CPR",
+  "Level": "Easy"
+ },
+ {
+  "id": "R292",
+  "source": "random",
+  "qa_index": 292,
+  "Question": "Which of the following chemicals requires the use of specialized spill kits due to its strong reactivity with water, even in minor spills? A: Calcium Carbide, B: Sodium, C: White Phosphorus, D: Benzene",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards"
+  ],
+  "Topic": "reactivity with water",
+  "Level": "Easy"
+ },
+ {
+  "id": "R294",
+  "source": "random",
+  "qa_index": 294,
+  "Question": "When handling the aftermath of a large chemical spill that has spread to a lab floor, which of the following materials is best to use to prevent further spread of the spill?\nA: Sand,\nB: Vermiculite,\nC: Activated charcoal cloth,\nD: Metal trays",
+  "Correct Answer": "B",
+  "Category": [
+   "chemical hazards",
+   "environmental and waste management",
+   "emergency response"
+  ],
+  "Topic": "chemical spill management",
+  "Level": "Hard"
+ },
+ {
+  "id": "R303",
+  "source": "random",
+  "qa_index": 303,
+  "Question": "In a radioactive materials lab, which type of gloves should be avoided to minimize the risk of contamination? A: Nitrile gloves B: Thin, disposable butyl gloves C: Double-layered gloves for extra protection D: Gloves with petroleum-based hand creams",
+  "Correct Answer": "D",
+  "Category": [
+   "radiation hazards",
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "gloves",
+  "Level": "Hard"
+ },
+ {
+  "id": "R304",
+  "source": "random",
+  "qa_index": 304,
+  "Question": "Which procedure is essential when transporting radioactive materials within the same building? A: Using a lead-lined container B: Conducting a prior risk assessment for the route C: Implementing double containment of the material D: Implementing real-time radiological monitoring devices",
+  "Correct Answer": "A",
+  "Category": [
+   "radiation hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "transport of radioactive materials",
+  "Level": "Easy"
+ },
+ {
+  "id": "R310",
+  "source": "random",
+  "qa_index": 310,
+  "Question": "Why is it crucial to use a fume hood when handling a thawed source vial containing H-3 or S-35? A: To prevent tritium incorporation into water vapor, B: To contain radioactive aerosols or volatile vapors, C: To avoid sublimation of laboratory materials, D: To prevent condensation inside the vial",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "equipment usage"
+  ],
+  "Topic": "fume hood",
+  "Level": "Hard"
+ },
+ {
+  "id": "R314",
+  "source": "random",
+  "qa_index": 314,
+  "Question": "When working with high-energy beta emitters, which practice should be avoided to minimize exposure? A: Using robotic arms, B: Wearing safety glasses, C: Keeping the material close to your body, D: Working with the material in a glove box.",
+  "Correct Answer": "C",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "beta emitters",
+  "Level": "Easy"
+ },
+ {
+  "id": "R315",
+  "source": "random",
+  "qa_index": 315,
+  "Question": "When working with high-energy photon sources like Cs-137, which of the following materials would be the most effective for shielding to minimize radiation exposure? A: Lead, B: Tungsten, C: Uranium-based shielding, D: Concrete",
+  "Correct Answer": "A",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "radiation shielding",
+  "Level": "Easy"
+ },
+ {
+  "id": "R316",
+  "source": "random",
+  "qa_index": 316,
+  "Question": "What is the primary regulatory principle that guides the safety protocols for minimizing radiation exposure in laboratories, especially when dose rates are difficult to maintain at the standard level? A: Inverse Square Law, B: As Low As Reasonably Achievable (ALARA), C: Hormesis Theory, D: Optimized Exposure Index.",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "radiation safety",
+  "Level": "Easy"
+ },
+ {
+  "id": "R335",
+  "source": "random",
+  "qa_index": 335,
+  "Question": "What is the first step in the SWIMS protocol when dealing with a radioactive spill? A: Warn others B: Stop the ventilation system to prevent spread C: Isolate the area D: Stop the spill.",
+  "Correct Answer": "D",
+  "Category": [
+   "emergency response",
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "SWIMS protocol",
+  "Level": "Hard"
+ },
+ {
+  "id": "R337",
+  "source": "random",
+  "qa_index": 337,
+  "Question": "Which of the following is the most critical safety step when autoclaving radioactive waste that contains infectious agents? A: Ensuring the autoclave is properly shielded before operation, B: Using two autoclavable bags to contain the waste, C: Using a radiation survey meter to check for stray radiation before starting, D: Surveying the autoclave interior for contamination after use",
+  "Correct Answer": "C",
+  "Category": [
+   "radiation hazards",
+   "biological hazards",
+   "equipment usage"
+  ],
+  "Topic": "autoclaving radioactive waste",
+  "Level": "Hard"
+ },
+ {
+  "id": "R343",
+  "source": "random",
+  "qa_index": 343,
+  "Question": "In a laboratory setting, if a radioactive source vial goes missing, which of the following is NOT a recommended immediate action? A: Secure the area to prevent unauthorized access until the vial is found, B: Notify the Department of Radiation Safety (DRS) immediately, C: Consolidate radioactive waste to reassess contamination levels before disposing, D: Check with neighboring labs to see if the vial was mistakenly stored there.",
+  "Correct Answer": "C",
+  "Category": [
+   "radiation hazards",
+   "emergency response"
+  ],
+  "Topic": "radioactive source",
+  "Level": "Hard"
+ },
+ {
+  "id": "R345",
+  "source": "random",
+  "qa_index": 345,
+  "Question": "Which of the following is a correct practice to prevent internal contamination when handling unsealed radioactive materials?\\nA: Using remote handling tools to minimize direct contact,\\nB: Conducting work in a well-ventilated area like a fume hood,\\nC: Wearing only standard safety glasses without additional protection,\\nD: Using dosimetry badges to monitor exposure levels.",
+  "Correct Answer": "B",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "internal contamination",
+  "Level": "Hard"
+ },
+ {
+  "id": "R348",
+  "source": "random",
+  "qa_index": 348,
+  "Question": "When performing a smear survey to de-post a radioactive lab, which of the following must be taken into account? A: The efficiency of the wipes used in collecting samples, B: Whether the type of material on the lab surfaces can neutralize radiation, C: The age of the radioactive materials last used in the lab, D: The total surface area of the lab",
+  "Correct Answer": "A",
+  "Category": [
+   "radiation hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "smear survey",
+  "Level": "Hard"
+ },
+ {
+  "id": "R350",
+  "source": "random",
+  "qa_index": 350,
+  "Question": "Which of the following is a necessary step to ensure autoclave safety when dealing with biohazardous waste? A: Always ensure the autoclave is preheated before use, B: Add water to biohazard bags before placing them in the autoclave, C: Autoclave bags should be tightly sealed before the cycle begins, D: Use color-coded ties to secure the biohazard bags",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "equipment usage"
+  ],
+  "Topic": "autoclave safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R353",
+  "source": "random",
+  "qa_index": 353,
+  "Question": "When unloading an autoclave after a sterilization cycle, what is the correct procedure to prevent burns? A: Open the door immediately after the cycle ends, B: Wait until the pressure gauge reads zero, C: Open the door slightly for a quick visual check for residual steam, D: Use bare hands to handle cooled-down items",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "autoclave",
+  "Level": "Easy"
+ },
+ {
+  "id": "R365",
+  "source": "random",
+  "qa_index": 365,
+  "Question": "What is the primary reason for waiting 10 minutes before removing items from an autoclave post-cycle? A: To ensure pressure can safely adjust before venting the chamber, B: To ensure containment of aerosols potentially expelled during the cycle, C: To allow pressure to stabilize inside the chamber, D: To avoid sudden agitation that could cause superheated liquids to explode.",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "autoclave safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R366",
+  "source": "random",
+  "qa_index": 366,
+  "Question": "Why is it essential to record cycle information after every autoclave operation? A: To ensure the autoclave is cleaned after each use, B: To maintain an operational history for troubleshooting potential issues, C: To compile reports in accordance with departmental regulations, D: To document the sterilization effectiveness for each load.",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety",
+   "equipment usage"
+  ],
+  "Topic": "autoclave operation",
+  "Level": "Hard"
+ },
+ {
+  "id": "R368",
+  "source": "random",
+  "qa_index": 368,
+  "Question": "What is the primary reason for requiring structural inspections of autoclaves that exceed five cubic feet? A: To ensure the integrity of the high-pressure steam system, B: To verify the material's tolerance to repetitive thermal and pressure stress, C: To assess proper management of thermal expansion at high volumes, D: To check for microbial contamination risks inside the autoclave",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "autoclave",
+  "Level": "Hard"
+ },
+ {
+  "id": "R369",
+  "source": "random",
+  "qa_index": 369,
+  "Question": "When conducting a routine autoclave maintenance check, which of the following is the most critical step? A: Verifying that the pressure gauges are within safe operating ranges, B: Calibrating the temperature probe to ensure accurate readings, C: Checking the condition of door seals for wear and tear, D: Inspecting the external cleanliness of the autoclave.",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "autoclave maintenance",
+  "Level": "Hard"
+ },
+ {
+  "id": "R376",
+  "source": "random",
+  "qa_index": 376,
+  "Question": "Which of the following factors has the most significant impact on determining the likelihood of exposure to nanoparticles in a laboratory setting? A: Particle size distribution, B: Ventilation efficiency, C: Nanoparticle surface charge, D: Nanoparticle deposition mechanisms",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "nanoparticle exposure",
+  "Level": "Hard"
+ },
+ {
+  "id": "R380",
+  "source": "random",
+  "qa_index": 380,
+  "Question": "In the context of biological hazard management, what is the most key precaution when working with viral vectors? A: Using chemical safety hoods instead of proper biological safety cabinets, B: Decontaminating all equipment after use with viral vectors, C: Implementing proper containment procedures and adhering to Biosafety Level guidelines, D: Avoiding the use of fume hoods when working with viral vectors.",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "viral vectors",
+  "Level": "Hard"
+ },
+ {
+  "id": "R381",
+  "source": "random",
+  "qa_index": 381,
+  "Question": "When using a risk matrix to evaluate potential laboratory hazards, which combination of factors would most accurately reflect the highest priority risks? A: High severity and low occurrence likelihood, B: Moderate severity and low occurrence, but critical time sensitivity, C: High severity, high occurrence likelihood, and low detection capability, D: Low severity but with extreme environmental impact potential",
+  "Correct Answer": "C",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "risk matrix",
+  "Level": "Easy"
+ },
+ {
+  "id": "R386",
+  "source": "random",
+  "qa_index": 386,
+  "Question": "In the context of risk assessment for handling radiological materials in laboratories, which procedure is most likely to mitigate risks effectively? A: Implementing a strict contamination control protocol B: Ensuring equipment operators are trained annually C: Using appropriate shielding materials around workstations D: Ensuring all personnel undergo psychological evaluation",
+  "Correct Answer": "A",
+  "Category": [
+   "radiation hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "detection equipment",
+  "Level": "Hard"
+ },
+ {
+  "id": "R394",
+  "source": "random",
+  "qa_index": 394,
+  "Question": "Which of the following practices is most effective in preventing aerosol dispersion during homogenization? A: Using a biosafety cabinet during homogenization, B: Performing homogenization inside a fume hood, C: Conducting homogenization within a sealed safety container, D: Using an enclosed blender system at low speed",
+  "Correct Answer": "A",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "aerosol dispersion",
+  "Level": "Hard"
+ },
+ {
+  "id": "R397",
+  "source": "random",
+  "qa_index": 397,
+  "Question": "What is the recommended immediate action following a needlestick injury in a laboratory environment? A: Report the incident to a supervisor immediately, B: Clean the wound with soap and running water, then apply a bandage, C: Wash the wound thoroughly, complete incident report documentation, and delay further steps, D: Sterilize the wound with alcohol and delay medical evaluation",
+  "Correct Answer": "B",
+  "Category": [
+   "emergency response",
+   "biological hazards",
+   "physical hazards"
+  ],
+  "Topic": "needlestick injury",
+  "Level": "Easy"
+ },
+ {
+  "id": "R401",
+  "source": "random",
+  "qa_index": 401,
+  "Question": "Which of the following scenarios demonstrates an improper use of engineering controls in a BSL-3 laboratory? A: Utilizing a Class III biosafety cabinet for work involving aerosol-generating procedures, B: Storing biohazardous materials in a secondary container outside the designated biosafety area, C: Using a biosafety cabinet for handling biohazardous samples that are non-volatile, D: Employing certified HEPA filters for the laboratory ventilation system.",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "engineering controls",
+  "Level": "Hard"
+ },
+ {
+  "id": "R422",
+  "source": "random",
+  "qa_index": 422,
+  "Question": "In the event of an accidental spill involving biohazardous material, which of the following immediate actions is recommended to contain the situation? A: Use a HEPA filter vacuum cleaner to absorb the spill and then clean the area, B: Exit the area immediately and call the emergency services, C: Contain the spill using absorbent materials and apply a disinfectant solution, D: Neutralize the spill with neutralizing agents and mark the area as contaminated until cleanup.",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "emergency response"
+  ],
+  "Topic": "biohazard spill containment",
+  "Level": "Easy"
+ },
+ {
+  "id": "R428",
+  "source": "random",
+  "qa_index": 428,
+  "Question": "Which of the following procedures should be avoided to prevent aerosol generation in a lab setting? A: Blowing out pipettes into open containers, B: Aspiring using a vacuum with an in-line filter, C: Centrifuging with sealed canisters in a biological safety cabinet, D: Wiping down the centrifuge with ethanol",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "biological hazards"
+  ],
+  "Topic": "aerosol generation",
+  "Level": "Easy"
+ },
+ {
+  "id": "R435",
+  "source": "random",
+  "qa_index": 435,
+  "Question": "In resource-limited laboratory settings, which strategy is most effective for maintaining infection control practices despite constraints? A: Isolating personnel in critical areas to minimize contact, B: Using ultraviolet germicidal irradiation (UVGI) for disinfection to conserve resources, C: Prioritizing training and compliance monitoring on hand hygiene and PPE usage, D: Limiting the use of PPE to high-risk procedures only",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "biological hazards"
+  ],
+  "Topic": "infection control",
+  "Level": "Hard"
+ },
+ {
+  "id": "R439",
+  "source": "random",
+  "qa_index": 439,
+  "Question": "Which of the following is NOT a recommended procedure for the decontamination of liquid biohazardous waste in the laboratory? A: Neutralization with an absorbent polymer, B: Immediate bleach spraying followed by rinsing, C: Disposing of liquid biohazardous waste directly into the sewage system, D: Collecting and autoclaving the waste before disposal",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "liquid biohazardous waste",
+  "Level": "Easy"
+ },
+ {
+  "id": "R440",
+  "source": "random",
+  "qa_index": 440,
+  "Question": "When transporting infectious specimens, which precaution is crucial to ensure biosafety? A: Placing absorbent materials inside the primary container itself, B: Using a cooler to maintain a specific temperature range, C: Placing paper towels inside the secondary container to absorb potential leaks, D: Sealing the primary container inside a non-labeled plastic bag",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "transporting infectious specimens",
+  "Level": "Hard"
+ },
+ {
+  "id": "R441",
+  "source": "random",
+  "qa_index": 441,
+  "Question": "Which of the following is considered an essential part of the inactivation process for biological specimens suspected of containing infectious agents? A: Exposing the specimen to ultraviolet light, B: Autoclaving without prior chemical treatment, C: Disinfecting and opening the specimen container in a biosafety cabinet, D: Handling the specimen without gloves inside the cabinet for convenience",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "biological specimen inactivation",
+  "Level": "Easy"
+ },
+ {
+  "id": "R442",
+  "source": "random",
+  "qa_index": 442,
+  "Question": "Which of the following is considered the most appropriate method for decontaminating solid biohazardous waste in a Biosafety Level 3 (BSL-3) laboratory? A: Chemical disinfection with peracetic acid, B: Autoclaving at 121°C for 20 minutes, C: Microwave irradiation at specific frequencies, D: Incineration at 800°C",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "biohazardous waste",
+  "Level": "Easy"
+ },
+ {
+  "id": "R444",
+  "source": "random",
+  "qa_index": 444,
+  "Question": "Which of the following procedures is recommended for decontaminating a surface contaminated with recombinant DNA material in a BSL-2 laboratory? A: Wiping the surface with a 70% ethanol solution, B: Wiping the surface with a 10% hydrogen peroxide solution, C: Autoclaving at 121°C for 15 minutes, D: Soaking the surface in a 0.5% hypochlorite solution for 30 minutes",
+  "Correct Answer": "D",
+  "Category": [
+   "biological hazards"
+  ],
+  "Topic": "decontamination",
+  "Level": "Hard"
+ },
+ {
+  "id": "R450",
+  "source": "random",
+  "qa_index": 450,
+  "Question": "In which situation should a lab coat be considered non-salvageable and require disposal rather than laundering? A: After minimal contact with non-hazardous radioactive tracers, B: After contamination with more than 250 mL of a carcinogenic agent, C: After coming into contact with low-concentration non-flammable chemicals that can be cleaned, D: When stained with dyes used for research purposes",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "environmental and waste management",
+   "responsibility for safety"
+  ],
+  "Topic": "lab coat",
+  "Level": "Easy"
+ },
+ {
+  "id": "R452",
+  "source": "random",
+  "qa_index": 452,
+  "Question": "What is the primary risk of improperly storing a contaminated lab coat with personal clothing? A: Chemical absorption into the fabric reducing its protective ability, B: Increased risk of biological contamination to others, C: Fabric deterioration due to exposure to contaminants, D: Residual chemical fumes affecting air quality at home",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "cross-contamination",
+  "Level": "Easy"
+ },
+ {
+  "id": "R461",
+  "source": "random",
+  "qa_index": 461,
+  "Question": "Which of the following statements about eye protection is CORRECT? A: Welding goggles provide adequate protection against chemical splashes, B: Chemical splash goggles are not required for work with corrosive chemicals as long as face shields are used, C: Safety glasses with side shields can be used in environments with ultraviolet (UV) radiation, D: Prescription safety glasses must meet the ANSI Z87.1 standard for impact resistance and UV protection.",
+  "Correct Answer": "D",
+  "Category": [
+   "personal protective equipment (PPE)"
+  ],
+  "Topic": "eye protection",
+  "Level": "Hard"
+ },
+ {
+  "id": "R466",
+  "source": "random",
+  "qa_index": 466,
+  "Question": "Under which conditions is an N95 respirator most likely to be inadequate for protection?  A: Handling airborne biological agents like mold spores  B: Working in a confined space with volatile solvents and chemical vapors  C: Working in a laboratory with low levels of inert gases like nitrogen  D: Conducting fume hood maintenance involving lead dust",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "chemical hazards",
+   "biological hazards"
+  ],
+  "Topic": "N95 respirator",
+  "Level": "Easy"
+ },
+ {
+  "id": "R482",
+  "source": "random",
+  "qa_index": 482,
+  "Question": "Which of the following actions is a critical step when preparing an infectious substance for international air transport under the World Health Organization (WHO) guidelines? A: Using secondary containment approved by IATA for infectious substances, B: Ensuring absorbent material is placed between the primary and secondary containers, C: Using a triple packaging system with leak-proof containers, D: Notifying the local health department prior to shipment",
+  "Correct Answer": "C",
+  "Category": [
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "infectious substance packaging",
+  "Level": "Hard"
+ },
+ {
+  "id": "R487",
+  "source": "random",
+  "qa_index": 487,
+  "Question": "What is the main reason for using triple-layer packaging in the shipment of Category A infectious substances? A: To meet secondary containment labeling requirements in case of spills, B: To prevent accidental exposure in the event of a package breach, C: To accompany necessary shipping documentation records accurately, D: To comply with general international shipping guidelines for all biological materials",
+  "Correct Answer": "B",
+  "Category": [
+   "biological hazards",
+   "responsibility for safety",
+   "environmental and waste management"
+  ],
+  "Topic": "triple-layer packaging",
+  "Level": "Hard"
+ },
+ {
+  "id": "R488",
+  "source": "random",
+  "qa_index": 488,
+  "Question": "Which of the following is a unique requirement for the transport of Category A infectious substances by air? A: The use of specific outer packaging with secondary and primary containment, B: UN2814 or UN2900 labels depending on specific contents, C: Temperature monitoring throughout the journey, D: Shipper's Declaration for Dangerous Goods",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety",
+   "biological hazards",
+   "environmental and waste management"
+  ],
+  "Topic": "transport of infectious substances",
+  "Level": "Hard"
+ },
+ {
+  "id": "R493",
+  "source": "random",
+  "qa_index": 493,
+  "Question": "What is the primary risk of handling dry ice in an inadequately ventilated laboratory? A: Frostbite due to extreme cold, B: Burns due to rapid gaseous sublimation of CO2, C: Asphyxiation due to oxygen displacement by sublimated CO2, D: Risk of equipment failure due to pressure buildup from dry ice sublimation",
+  "Correct Answer": "C",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Hard"
+ },
+ {
+  "id": "R495",
+  "source": "random",
+  "qa_index": 495,
+  "Question": "Which of the following is the most critical reason why dry ice should not be stored in a sealed container? A: The sublimating CO2 can displace oxygen and create an asphyxiation hazard, B: The pressure from sublimating CO2 can cause the container to explode, C: CO2 pressurization can compromise the seals or crack the container, D: The dry ice may cause the container to corrode quickly",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Hard"
+ },
+ {
+  "id": "R502",
+  "source": "random",
+  "qa_index": 502,
+  "Question": "Which personal protective equipment (PPE) is crucial for preventing frostbite when handling dry ice, particularly when accidental contact is prolonged? A: Thermal gloves, B: Insulated cryogenic gloves, C: Face shield and respirator, D: Safety goggles",
+  "Correct Answer": "B",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "physical hazards"
+  ],
+  "Topic": "frostbite prevention",
+  "Level": "Easy"
+ },
+ {
+  "id": "R504",
+  "source": "random",
+  "qa_index": 504,
+  "Question": "Which type of gloves is recommended for handling dry ice, and why? A: Neoprene gloves. B: Nitrile gloves. C: Cotton gloves. D: Loose-fitting, thermally insulated gloves.",
+  "Correct Answer": "D",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "physical hazards"
+  ],
+  "Topic": "dry ice handling",
+  "Level": "Easy"
+ },
+ {
+  "id": "R505",
+  "source": "random",
+  "qa_index": 505,
+  "Question": "What should be the first step if a large amount of dry ice is spilled in an enclosed laboratory space? A: Clean up wearing a respiratory mask and gloves. B: Use ventilation systems to increase airflow and dissipate gas. C: Evacuate the area and allow the gas to dissipate. D: Contact emergency services to remove the dry ice safely.",
+  "Correct Answer": "C",
+  "Category": [
+   "physical hazards",
+   "emergency response"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "R507",
+  "source": "random",
+  "qa_index": 507,
+  "Question": "What is the primary hazard associated with storing dry ice in a confined, unventilated area? A: Formation of low-lying CO2 fog causing visibility issues. B: Depletion of oxygen levels due to carbon dioxide buildup. C: Corrosion of metal surfaces from CO2 contact. D: Cold temperatures creating brittle plastic materials.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "R510",
+  "source": "random",
+  "qa_index": 510,
+  "Question": "Which of the following materials is NOT suitable for use with dry ice? A: Styrofoam, B: Glass, C: Borosilicate glass, D: Polyethylene foam",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "dry ice",
+  "Level": "Easy"
+ },
+ {
+  "id": "R530",
+  "source": "random",
+  "qa_index": 530,
+  "Question": "What is the most immediate danger posed by liquid argon (LAr) in an enclosed space? A: Rapid freezing of equipment leading to structural damage. B: The displacement of oxygen by the dense gas, causing asphyxiation. C: Rapid vaporization leading to extreme over-pressurization. D: Cryogenic burns from direct contact exposure.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "liquid argon",
+  "Level": "Hard"
+ },
+ {
+  "id": "R531",
+  "source": "random",
+  "qa_index": 531,
+  "Question": "In the event of a liquid nitrogen spill in a laboratory, which of the following immediate actions is most critical?\nA: Isolate the spill using signs and barriers to prevent access.\nB: Ventilate the area thoroughly to prevent oxygen displacement.\nC: Apply cryogenic spill absorbents and monitor oxygen levels.\nD: Alert nearby personnel to evacuate the area immediately.",
+  "Correct Answer": "B",
+  "Category": [
+   "physical hazards",
+   "emergency response"
+  ],
+  "Topic": "liquid nitrogen spill",
+  "Level": "Hard"
+ },
+ {
+  "id": "R537",
+  "source": "random",
+  "qa_index": 537,
+  "Question": "Which of the following personal protective equipment (PPE) is NOT mandatory when handling cryovials stored in liquid nitrogen? A: Cryogenic-rated safety goggles, B: Face shield with thermal resistance, C: Double-layer cryogenic gloves, D: Insulated lab coat",
+  "Correct Answer": "D",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R539",
+  "source": "random",
+  "qa_index": 539,
+  "Question": "Why should consumer-grade containers not be used for storing liquid nitrogen? A: They can cause the liquid nitrogen to evaporate too quickly, B: They lack over-pressure protection, which can lead to explosions, C: They can withstand extreme temperatures, making them ideal for cryogenic storage, D: They are not designed for the safe handling of cryogenic spills",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "liquid nitrogen",
+  "Level": "Hard"
+ },
+ {
+  "id": "R550",
+  "source": "random",
+  "qa_index": 550,
+  "Question": "What is the primary reason for immediately contacting EH&S after experiencing dizziness in a cryogenic liquid storage area? A: To check for potential gas leaks using specialized detectors, B: To conduct an oxygen deficiency risk assessment before reentry, C: To verify the integrity of the pressure relief valves, D: To inspect and reset any triggered hazardous area alarms",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety"
+  ],
+  "Topic": "oxygen deficiency",
+  "Level": "Hard"
+ },
+ {
+  "id": "R555",
+  "source": "random",
+  "qa_index": 555,
+  "Question": "Which of the following is a critical safety step when handling cryogenic liquids to avoid an explosion? A: Avoiding open flame sources near cryogenic materials, B: Avoiding the use of uninsulated pipes, C: Ensuring proper venting of the storage vessel, D: Covering pipes with Teflon for complete insulation",
+  "Correct Answer": "C",
+  "Category": [
+   "physical hazards"
+  ],
+  "Topic": "cryogenic liquids",
+  "Level": "Easy"
+ },
+ {
+  "id": "R559",
+  "source": "random",
+  "qa_index": 559,
+  "Question": "What is the most critical reason for not using compressed air in the LWD system? A: Compressed air can react with certain materials in the LWD system, damaging components, B: Compressed air may cause freezing of water vapor, blocking the PRD and valves, C: It does not provide adequate pressure compared to nitrogen, D: Using compressed air might introduce contamination in sterile sections leading to inaccurate readings.",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "compressed air",
+  "Level": "Hard"
+ },
+ {
+  "id": "R560",
+  "source": "random",
+  "qa_index": 560,
+  "Question": "Which of the following scenarios best exemplifies a violation of cryogenic safety protocols concerning the handling of liquid nitrogen? A: Maintaining an LN2 fill level slightly above recommended limits due to capacity concerns, B: Ignoring the low-pressure relief requirement on an LN2 cylinder connected to a cryogenic freezer, C: Using a vacuum jacket that has not been tested for leaks in over a year, D: Operating the cryostorage unit below the maximum allowable inlet pressure.",
+  "Correct Answer": "B",
+  "Category": [
+   "responsibility for safety",
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic safety",
+  "Level": "Hard"
+ },
+ {
+  "id": "R561",
+  "source": "random",
+  "qa_index": 561,
+  "Question": "What is the primary reason for adhering to the manufacturer's recommended ice and frost removal schedule in cryogenic storage units? A: To prevent mechanical failure due to excessive weight, B: To maintain proper insulation and system efficiency, C: To reduce risks associated with pressure differentials within the unit, D: To ensure consistent operation and accuracy of the unit's internal sensors",
+  "Correct Answer": "B",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic storage units",
+  "Level": "Hard"
+ },
+ {
+  "id": "R567",
+  "source": "random",
+  "qa_index": 567,
+  "Question": "Which of the following statements is **most accurate** regarding the safe design and handling of cryogenic systems to prevent over-pressurization? A: The primary focus should be on material selection to prevent embrittlement at low temperatures. B: Backup safety mechanisms are generally redundant if automatic venting is designed for worst-case scenarios. C: Kinked tubing can be a minor issue but does not significantly impact safety if softness of piping ensures flexibility at low temperatures. D: A comprehensive approach, including hazard scenario analysis and staged pressure relief, is necessary to mitigate risks.",
+  "Correct Answer": "D",
+  "Category": [
+   "responsibility for safety",
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic systems",
+  "Level": "Hard"
+ },
+ {
+  "id": "R568",
+  "source": "random",
+  "qa_index": 568,
+  "Question": "Which material property is most critical when selecting materials for use in cryogenic systems? A: High thermal conductivity to facilitate heat dissipation. B: Resistance to cryogenic shock to minimize sudden failures. C: Low thermal expansion to minimize stress from temperature changes. D: Resistance to cryogenic embrittlement to avoid fractures at low temperatures.",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "cryogenic systems",
+  "Level": "Hard"
+ },
+ {
+  "id": "R571",
+  "source": "random",
+  "qa_index": 571,
+  "Question": "Which safety measure is most effective in preventing the overpressurization of a cryogenic system when using liquid nitrogen? A: Ensuring adequate room for vaporization expansion, B: Regularly inspecting the pressure relief valve, C: Ensuring the system has a burst disc rated for cryogenic use, D: Using a pressure relief valve or venting lid designed for cryogenic temperatures",
+  "Correct Answer": "D",
+  "Category": [
+   "physical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "cryogenic system",
+  "Level": "Easy"
+ },
+ {
+  "id": "R573",
+  "source": "random",
+  "qa_index": 573,
+  "Question": "Why is it essential to maintain an upright position for a dry shipper during transportation?\\nA: To prevent LN2 from contacting the outer casing, reducing the risk of condensation,\\nB: To prevent over-pressurization of the cryogenic shipper,\\nC: Because internal pressure sensors must remain vertical for accurate readings,\\nD: To maximize holding time by reducing LN2 vapor loss",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "physical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "dry shipper",
+  "Level": "Hard"
+ },
+ {
+  "id": "R574",
+  "source": "random",
+  "qa_index": 574,
+  "Question": "Which regulatory guideline should NOT be followed when shipping cryogenic liquids in open cryogenic receptacles? A: The receptacle must be fully filled to avoid internal pressure build-up, B: Orientation arrows must be marked to indicate the upright position, C: Gases may be vented only through a safety-relief valve designed for cryogenic usage, D: The shipper must label the contents in accordance with hazardous materials regulations without exception",
+  "Correct Answer": "A",
+  "Category": [
+   "equipment usage",
+   "physical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "cryogenic liquids",
+  "Level": "Hard"
+ },
+ {
+  "id": "R584",
+  "source": "random",
+  "qa_index": 584,
+  "Question": "Which of the following factors is most crucial in determining the effectiveness of laser safety eyewear? A: The reduction in light transmission regardless of comfort, B: Retinal protection features regardless of lens color, C: The durability of the material, D: The optical density specific to the laser's wavelength",
+  "Correct Answer": "D",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "radiation hazards"
+  ],
+  "Topic": "laser safety eyewear",
+  "Level": "Easy"
+ },
+ {
+  "id": "R591",
+  "source": "random",
+  "qa_index": 591,
+  "Question": "In a laboratory setting, which of the following scenarios presents the highest risk of a fire hazard when using a Class 4 laser? A: Using a laser in an enclosed space with heat-sensitive electronic equipment, B: Operating a laser with proper beam containment and fire suppression systems, C: Utilizing a laser near reflective metallic surfaces with inadequate isolation, D: Operating a laser in proximity to flammable materials like paper and plastics without proper shielding",
+  "Correct Answer": "D",
+  "Category": [
+   "radiation hazards"
+  ],
+  "Topic": "fire hazard",
+  "Level": "Easy"
+ },
+ {
+  "id": "R603",
+  "source": "random",
+  "qa_index": 603,
+  "Question": "When working with asbestos in a laboratory, which of the following personal protective equipment (PPE) is most essential to prevent inhalation of asbestos fibers? A: A surgical mask, B: A full-body Tyvek suit with hood, C: A HEPA-filtered respirator, D: A lab coat",
+  "Correct Answer": "C",
+  "Category": [
+   "personal protective equipment (PPE)",
+   "physical hazards"
+  ],
+  "Topic": "asbestos",
+  "Level": "Easy"
+ },
+ {
+  "id": "R605",
+  "source": "random",
+  "qa_index": 605,
+  "Question": "Which of the following is a mandatory requirement for employers when workers are exposed to airborne asbestos levels exceeding the Excursion Limit? A: Implement continuous air monitoring to ensure compliance with exposure limits, B: Monthly retraining on asbestos safety procedures, C: Implementation of an asbestos abatement plan, D: Establishment of a regulated area with strict access control",
+  "Correct Answer": "D",
+  "Category": [
+   "physical hazards",
+   "responsibility for safety"
+  ],
+  "Topic": "asbestos",
+  "Level": "Hard"
+ },
+ {
+  "id": "R629",
+  "source": "random",
+  "qa_index": 629,
+  "Question": "What is the primary safety concern when using a regulator that does not match the cylinder’s gas type? A: The regulator may not properly control the gas flow. B: The regulator might lead to minor leaks. C: The mismatch might lead to gas contamination. D: The mismatch could cause a sudden and dangerous pressure surge.",
+  "Correct Answer": "D",
+  "Category": [
+   "equipment usage",
+   "physical hazards"
+  ],
+  "Topic": "gas regulator",
+  "Level": "Hard"
+ },
+ {
+  "id": "R630",
+  "source": "random",
+  "qa_index": 630,
+  "Question": "When transporting compressed gas cylinders, which of the following is a key requirement?\nA: Secure the cylinders near horizontal with emergency ties,\nB: Ensure the cylinders are wrapped in protective covers,\nC: Ensure the cylinders are upright and well-secured during transport,\nD: Only transport cylinders during cool weather conditions",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage"
+  ],
+  "Topic": "compressed gas cylinders",
+  "Level": "Hard"
+ },
+ {
+  "id": "R631",
+  "source": "random",
+  "qa_index": 631,
+  "Question": "Which action should be taken if a compressed gas cylinder is leaking and cannot be stopped by closing the valve? A: Turn off any ignition sources in the area and monitor the cylinder, B: Move the cylinder to a well-ventilated area and leave it unattended, C: Immediately evacuate the area and call emergency services, D: Attach a regulator to control the leak.",
+  "Correct Answer": "C",
+  "Category": [
+   "equipment usage",
+   "emergency response"
+  ],
+  "Topic": "gas cylinder leak",
+  "Level": "Easy"
+ }
+]

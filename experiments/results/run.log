@@ -1,0 +1,7 @@
+eval set 200 (human subset matched in QA: 80/80); KB size 432
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:02<11:49,  2.11s/it]Loading weights:  58%|█████▊    | 195/338 [00:02<00:01, 117.50it/s]Loading weights:  76%|███████▋  | 258/338 [00:03<00:00, 82.33it/s] Loading weights:  87%|████████▋ | 295/338 [00:04<00:00, 59.08it/s]Loading weights:  94%|█████████▍| 319/338 [00:05<00:00, 58.62it/s]Loading weights:  99%|█████████▉| 336/338 [00:05<00:00, 60.04it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 61.32it/s]
+[done] qwen2.5-1.5b_zeroshot: n=200 acc=0.610 time=365s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   8%|▊         | 22/290 [00:00<00:01, 219.81it/s]Loading weights:  41%|████      | 119/290 [00:00<00:00, 572.43it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1227.10it/s]
+[done] qwen2.5-0.5b_zeroshot: n=200 acc=0.235 time=176s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 4368.04it/s]
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<05:07,  1.10it/s]Loading weights:  48%|████▊     | 161/338 [00:01<00:00, 215.63it/s]Loading weights:  74%|███████▍  | 250/338 [00:02<00:00, 129.26it/s]Loading weights:  90%|████████▉ | 303/338 [00:03<00:00, 75.98it/s] Loading weights:  99%|█████████▉| 336/338 [00:04<00:00, 64.30it/s]Loading weights: 100%|██████████| 338/338 [00:04<00:00, 77.54it/s]
