@@ -1,0 +1,29 @@
+[15:44:34 +  0.0m] env {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "transformers": "5.20.2", "datasets": "4.8.5", "huggingface_hub": "1.33.0", "group": "C", "smoke": 0, "gpus": ["Tesla T4 (14.6 GiB)", "Tesla T4 (14.6 GiB)"]}
+[15:44:37 +  0.1m] items 632; human-baseline subset 80
+[15:44:52 +  0.3m] retrieval ready; 422 topics to write hints for
+[15:44:52 +  0.3m] teacher hints reused from /kaggle/input/notebooks/<user>/labsafety-defer-a/hints_teacher.json
+[15:45:51 +  1.3m] qwen3-4b: ready (Qwen/Qwen3-4B, float16) after 59s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[15:46:24 +  1.9m]   qwen3-4b zeroshot: acc=0.706 n=632 mean letter mass=1.000 mean tokens=117 (33s)
+[15:48:49 +  4.3m]   qwen3-4b rag: acc=0.661 n=632 mean letter mass=1.000 mean tokens=515 (145s)
+[15:50:51 +  6.3m]   qwen3-4b teacher_hint: acc=0.695 n=632 mean letter mass=1.000 mean tokens=378 (122s)
+[15:52:14 +  7.7m]   hints 64/422
+[15:53:23 +  8.9m]   hints 128/422
+[15:54:47 + 10.2m]   hints 192/422
+[15:55:56 + 11.4m]   hints 256/422
+[15:57:20 + 12.8m]   hints 320/422
+[15:58:29 + 14.0m]   hints 384/422
+[15:59:12 + 14.7m]   qwen3-4b: self hints for 422 topics in 501s
+[16:01:04 + 16.5m]   qwen3-4b self_hint: acc=0.715 n=632 mean letter mass=1.000 mean tokens=367 (112s)
+[16:03:19 + 18.8m] qwen3-8b: ready (Qwen/Qwen3-8B, float16) after 134s; letter ids {'A': [32, 362], 'B': [33, 425], 'C': [34, 356], 'D': [35, 422]}
+[16:04:16 + 19.7m]   qwen3-8b zeroshot: acc=0.718 n=632 mean letter mass=1.000 mean tokens=117 (56s)
+[16:08:30 + 24.0m]   qwen3-8b rag: acc=0.669 n=632 mean letter mass=1.000 mean tokens=515 (254s)
+[16:12:07 + 27.6m]   qwen3-8b teacher_hint: acc=0.706 n=632 mean letter mass=1.000 mean tokens=378 (217s)
+[16:13:51 + 29.3m]   hints 64/422
+[16:15:20 + 30.8m]   hints 128/422
+[16:17:05 + 32.5m]   hints 192/422
+[16:18:34 + 34.0m]   hints 256/422
+[16:20:18 + 35.8m]   hints 320/422
+[16:21:48 + 37.3m]   hints 384/422
+[16:22:46 + 38.2m]   qwen3-8b: self hints for 422 topics in 640s
+[16:26:15 + 41.7m]   qwen3-8b self_hint: acc=0.712 n=632 mean letter mass=1.000 mean tokens=373 (208s)
+[16:26:16 + 41.7m] ALL DONE

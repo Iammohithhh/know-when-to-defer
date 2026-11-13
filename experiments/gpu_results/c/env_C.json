@@ -1,0 +1,79 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "datasets": "4.8.5",
+  "huggingface_hub": "1.33.0",
+  "group": "C",
+  "smoke": 0,
+  "gpus": [
+   "Tesla T4 (14.6 GiB)",
+   "Tesla T4 (14.6 GiB)"
+  ]
+ },
+ "times_s": {
+  "qwen3-4b__zeroshot": 33.0,
+  "qwen3-4b__rag": 145.1,
+  "qwen3-4b__teacher_hint": 122.1,
+  "qwen3-4b__selfhint_generation": 501.2,
+  "qwen3-4b__self_hint": 111.9,
+  "qwen3-8b__zeroshot": 56.4,
+  "qwen3-8b__rag": 254.3,
+  "qwen3-8b__teacher_hint": 216.9,
+  "qwen3-8b__selfhint_generation": 639.7,
+  "qwen3-8b__self_hint": 208.5
+ },
+ "models": {
+  "qwen3-4b": {
+   "hf_id": "Qwen/Qwen3-4B",
+   "params_b": 4.0,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "single"
+  },
+  "qwen3-8b": {
+   "hf_id": "Qwen/Qwen3-8B",
+   "params_b": 8.2,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     425
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     422
+    ]
+   },
+   "device_map": "{'model.embed_tokens': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0"
+  }
+ },
+ "elapsed_min": 41.7
+}
