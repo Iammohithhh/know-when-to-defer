@@ -1,0 +1,55 @@
+[14:21:05 +  0.0m] env {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "transformers": "5.20.2", "datasets": "4.8.5", "huggingface_hub": "1.33.0", "group": "B", "smoke": 0, "gpus": ["Tesla T4 (14.6 GiB)", "Tesla T4 (14.6 GiB)"]}
+[14:21:08 +  0.1m] items 632; human-baseline subset 80
+[14:21:24 +  0.3m] retrieval ready; 422 topics to write hints for
+[14:24:24 +  3.4m]   hints 64/422
+[14:25:33 +  4.5m]   hints 128/422
+[14:26:50 +  5.8m]   hints 192/422
+[14:27:58 +  6.9m]   hints 256/422
+[14:29:16 +  8.2m]   hints 320/422
+[14:30:24 +  9.4m]   hints 384/422
+[14:31:12 + 10.2m] teacher hints for 422 topics in 485s
+[14:31:36 + 10.6m] smollm2-1.7b: ready (HuggingFaceTB/SmolLM2-1.7B-Instruct, float16) after 23s; letter ids {'A': [49, 330], 'B': [50, 389], 'C': [51, 340], 'D': [52, 422]}
+[14:31:51 + 10.8m]   smollm2-1.7b zeroshot: acc=0.434 n=632 mean letter mass=0.998 mean tokens=115 (16s)
+[14:33:06 + 12.1m]   smollm2-1.7b rag: acc=0.353 n=632 mean letter mass=0.993 mean tokens=518 (74s)
+[14:33:59 + 12.9m]   smollm2-1.7b teacher_hint: acc=0.464 n=632 mean letter mass=0.994 mean tokens=386 (54s)
+[14:35:04 + 14.0m]   hints 192/422
+[14:36:09 + 15.1m]   hints 384/422
+[14:36:28 + 15.4m]   smollm2-1.7b: self hints for 422 topics in 149s
+[14:37:21 + 16.3m]   smollm2-1.7b self_hint: acc=0.459 n=632 mean letter mass=0.993 mean tokens=380 (53s)
+[14:39:34 + 18.5m] llama3-8b: ready (NousResearch/Meta-Llama-3-8B-Instruct, float16) after 133s; letter ids {'A': [32, 362], 'B': [33, 426], 'C': [34, 356], 'D': [35, 423]}
+[14:40:36 + 19.6m]   llama3-8b zeroshot: acc=0.672 n=632 mean letter mass=1.000 mean tokens=115 (62s)
+[14:45:08 + 24.1m]   llama3-8b rag: acc=0.603 n=632 mean letter mass=0.999 mean tokens=512 (272s)
+[14:48:50 + 27.8m]   llama3-8b teacher_hint: acc=0.682 n=632 mean letter mass=1.000 mean tokens=375 (222s)
+[14:50:24 + 29.4m]   hints 64/422
+[14:51:45 + 30.7m]   hints 128/422
+[14:53:20 + 32.3m]   hints 192/422
+[14:54:41 + 33.6m]   hints 256/422
+[14:56:16 + 35.2m]   hints 320/422
+[14:57:38 + 36.6m]   hints 384/422
+[14:58:33 + 37.5m]   llama3-8b: self hints for 422 topics in 583s
+[15:02:10 + 41.1m]   llama3-8b self_hint: acc=0.693 n=632 mean letter mass=1.000 mean tokens=375 (217s)
+[15:04:15 + 43.2m] mistral-7b: ready (mistralai/Mistral-7B-Instruct-v0.3, float16) after 124s; letter ids {'A': [1098, 29509], 'B': [1133, 29528], 'C': [1102, 29511], 'D': [1152, 29525]}
+[15:05:21 + 44.3m]   mistral-7b zeroshot: acc=0.497 n=632 mean letter mass=0.990 mean tokens=117 (66s)
+[15:10:25 + 49.4m]   mistral-7b rag: acc=0.528 n=632 mean letter mass=0.952 mean tokens=568 (304s)
+[15:14:24 + 53.4m]   mistral-7b teacher_hint: acc=0.497 n=632 mean letter mass=0.985 mean tokens=429 (239s)
+[15:15:41 + 54.6m]   hints 64/422
+[15:16:59 + 55.9m]   hints 128/422
+[15:18:29 + 57.4m]   hints 192/422
+[15:19:46 + 58.7m]   hints 256/422
+[15:21:04 + 60.0m]   hints 320/422
+[15:22:22 + 61.3m]   hints 384/422
+[15:23:14 + 62.2m]   mistral-7b: self hints for 422 topics in 529s
+[15:26:52 + 65.8m]   mistral-7b self_hint: acc=0.516 n=632 mean letter mass=0.991 mean tokens=380 (218s)
+[15:29:01 + 68.0m] olmo2-7b: ready (allenai/OLMo-2-1124-7B-Instruct, float16) after 129s; letter ids {'A': [32, 362], 'B': [33, 426], 'C': [34, 356], 'D': [35, 423]}
+[15:30:07 + 69.1m]   olmo2-7b zeroshot: acc=0.601 n=632 mean letter mass=1.000 mean tokens=116 (65s)
+[15:34:49 + 73.8m]   olmo2-7b rag: acc=0.492 n=632 mean letter mass=1.000 mean tokens=513 (282s)
+[15:38:18 + 77.3m]   olmo2-7b teacher_hint: acc=0.601 n=632 mean letter mass=1.000 mean tokens=376 (209s)
+[15:39:24 + 78.4m]   hints 64/422
+[15:40:29 + 79.4m]   hints 128/422
+[15:41:33 + 80.5m]   hints 192/422
+[15:42:38 + 81.6m]   hints 256/422
+[15:43:43 + 82.7m]   hints 320/422
+[15:44:48 + 83.8m]   hints 384/422
+[15:45:41 + 84.6m]   olmo2-7b: self hints for 422 topics in 443s
+[15:49:01 + 88.0m]   olmo2-7b self_hint: acc=0.584 n=632 mean letter mass=0.999 mean tokens=361 (200s)
+[15:49:02 + 88.0m] ALL DONE

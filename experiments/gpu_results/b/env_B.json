@@ -1,0 +1,138 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "transformers": "5.20.2",
+  "datasets": "4.8.5",
+  "huggingface_hub": "1.33.0",
+  "group": "B",
+  "smoke": 0,
+  "gpus": [
+   "Tesla T4 (14.6 GiB)",
+   "Tesla T4 (14.6 GiB)"
+  ]
+ },
+ "times_s": {
+  "teacher_hint_generation": 484.8,
+  "smollm2-1.7b__zeroshot": 15.5,
+  "smollm2-1.7b__rag": 74.1,
+  "smollm2-1.7b__teacher_hint": 53.8,
+  "smollm2-1.7b__selfhint_generation": 148.6,
+  "smollm2-1.7b__self_hint": 52.8,
+  "llama3-8b__zeroshot": 62.3,
+  "llama3-8b__rag": 271.7,
+  "llama3-8b__teacher_hint": 221.7,
+  "llama3-8b__selfhint_generation": 582.9,
+  "llama3-8b__self_hint": 216.9,
+  "mistral-7b__zeroshot": 66.2,
+  "mistral-7b__rag": 304.3,
+  "mistral-7b__teacher_hint": 239.2,
+  "mistral-7b__selfhint_generation": 529.2,
+  "mistral-7b__self_hint": 218.4,
+  "olmo2-7b__zeroshot": 65.4,
+  "olmo2-7b__rag": 281.6,
+  "olmo2-7b__teacher_hint": 209.3,
+  "olmo2-7b__selfhint_generation": 443.2,
+  "olmo2-7b__self_hint": 199.8
+ },
+ "models": {
+  "smollm2-1.7b": {
+   "hf_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+   "params_b": 1.7,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     49,
+     330
+    ],
+    "B": [
+     50,
+     389
+    ],
+    "C": [
+     51,
+     340
+    ],
+    "D": [
+     52,
+     422
+    ]
+   },
+   "device_map": "single"
+  },
+  "llama3-8b": {
+   "hf_id": "NousResearch/Meta-Llama-3-8B-Instruct",
+   "params_b": 8.0,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     426
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     423
+    ]
+   },
+   "device_map": "{'model.embed_tokens': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0"
+  },
+  "mistral-7b": {
+   "hf_id": "mistralai/Mistral-7B-Instruct-v0.3",
+   "params_b": 7.2,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     1098,
+     29509
+    ],
+    "B": [
+     1133,
+     29528
+    ],
+    "C": [
+     1102,
+     29511
+    ],
+    "D": [
+     1152,
+     29525
+    ]
+   },
+   "device_map": "{'model.embed_tokens': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0"
+  },
+  "olmo2-7b": {
+   "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
+   "params_b": 7.3,
+   "dtype": "float16",
+   "letter_ids": {
+    "A": [
+     32,
+     362
+    ],
+    "B": [
+     33,
+     426
+    ],
+    "C": [
+     34,
+     356
+    ],
+    "D": [
+     35,
+     423
+    ]
+   },
+   "device_map": "{'model.embed_tokens': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0"
+  }
+ },
+ "elapsed_min": 88.0
+}
