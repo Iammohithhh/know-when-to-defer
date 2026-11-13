@@ -1,0 +1,16 @@
+{
+ "qwen2.5-0.5b": {
+  "n": 200,
+  "cpu_acc": 0.235,
+  "gpu_acc": 0.235,
+  "prediction_agreement": 1.0,
+  "max_abs_prob_diff": 0.021831214427947998
+ },
+ "qwen2.5-1.5b": {
+  "n": 200,
+  "cpu_acc": 0.61,
+  "gpu_acc": 0.61,
+  "prediction_agreement": 1.0,
+  "max_abs_prob_diff": 0.030712395906448364
+ }
+}
