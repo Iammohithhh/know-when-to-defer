@@ -1,0 +1,13 @@
+{
+  "id": "rahulsingh177/labsafety-defer-b",
+  "title": "labsafety-defer-b",
+  "code_file": "labsafety_gpu.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}
