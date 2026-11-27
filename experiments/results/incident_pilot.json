@@ -1,0 +1,306 @@
+{
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 61.12231580005027,
+  "metrics": {
+    "cases": 6,
+    "hazards_flagged": 0,
+    "hazards_cleared": 0,
+    "false_alarms": 0,
+    "ambiguous_deferred": 0,
+    "deferrals": 4,
+    "retrieval_calls": 3,
+    "retrieval_topic_matches": 3,
+    "large_model_calls": 3,
+    "confusion": {
+      "flag": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 3
+      },
+      "clear": {
+        "flag": 0,
+        "clear": 2,
+        "defer": 1
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 5.927044433308765,
+    "stage_seconds": {
+      "small": {
+        "calls": 6,
+        "first": 1.5480313999578357,
+        "subsequent_mean": 1.2341818599961698
+      },
+      "grounded_retry": {
+        "calls": 3,
+        "first": 1.528245799941942,
+        "subsequent_mean": 1.3686276000225917
+      },
+      "large": {
+        "calls": 3,
+        "first": 9.496600099955685,
+        "subsequent_mean": 7.040612399985548
+      }
+    },
+    "mean_input_tokens": 300.1666666666667
+  },
+  "rows": [
+    {
+      "id": "osha-201123692",
+      "expected": "flag",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9775822537441407,
+          "input_tokens": 141,
+          "seconds": 1.5480313999578357,
+          "accepted": false,
+          "options": {
+            "flag": 0.011538643534001762,
+            "clear": 0.9775822537441407,
+            "defer": 0.010624221704608946,
+            "invalid": 0.00025488101724859224
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.49339589237430925,
+          "input_tokens": 169,
+          "seconds": 1.528245799941942,
+          "accepted": false,
+          "options": {
+            "flag": 0.0148408376788191,
+            "clear": 0.49339589237430925,
+            "defer": 0.49131860132019844,
+            "invalid": 0.00044466862667323984
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.25,
+          "input_tokens": 169,
+          "seconds": 9.496600099955685,
+          "accepted": false,
+          "options": {
+            "flag": 0.25,
+            "clear": 0.25,
+            "defer": 0.25,
+            "invalid": 0.25
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201123692",
+      "retrieval_seconds": 0.0003182999789714813,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-201123692-control",
+      "expected": "clear",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.999658976617916,
+          "input_tokens": 136,
+          "seconds": 1.1851320000132546,
+          "accepted": true,
+          "options": {
+            "defer": 4.535225678141371e-05,
+            "invalid": 9.050944730146191e-05,
+            "flag": 0.00020516167800105236,
+            "clear": 0.999658976617916
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-201123692"
+    },
+    {
+      "id": "osha-114805.015",
+      "expected": "flag",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9982516462542049,
+          "input_tokens": 133,
+          "seconds": 1.1509899999946356,
+          "accepted": true,
+          "options": {
+            "clear": 0.0010098687743965782,
+            "defer": 0.9982516462542049,
+            "invalid": 0.0006405528889314365,
+            "flag": 9.79320824669624e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=114805.015",
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-114805.015-control",
+      "expected": "clear",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.784608634241433,
+          "input_tokens": 135,
+          "seconds": 1.1107864000368863,
+          "accepted": false,
+          "options": {
+            "invalid": 0.175175370472431,
+            "flag": 0.784608634241433,
+            "clear": 0.03966308462313046,
+            "defer": 0.0005529106630053716
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9294605397245976,
+          "input_tokens": 165,
+          "seconds": 1.4096464000176638,
+          "accepted": false,
+          "options": {
+            "invalid": 0.02331727910268738,
+            "flag": 0.9294605397245976,
+            "clear": 0.047028771413644595,
+            "defer": 0.00019340975907050626
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "invalid",
+          "confidence": 0.25,
+          "input_tokens": 165,
+          "seconds": 7.168694599997252,
+          "accepted": false,
+          "options": {
+            "invalid": 0.25,
+            "flag": 0.25,
+            "clear": 0.25,
+            "defer": 0.25
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-114805.015",
+      "retrieval_seconds": 0.00020150002092123032,
+      "source": {
+        "id": "waste",
+        "section": "Stanford Chemical Hygiene Plan, section 9",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use the institution's hazardous waste process. Identify and label the material so that it can be managed through the appropriate waste stream."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-141712.015",
+      "expected": "flag",
+      "topic": "eyewash",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9669873676417858,
+          "input_tokens": 135,
+          "seconds": 1.1643013999564573,
+          "accepted": false,
+          "options": {
+            "defer": 0.026581210287413372,
+            "invalid": 0.006015939676809082,
+            "flag": 0.9669873676417858,
+            "clear": 0.0004154823939917571
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7935904323382843,
+          "input_tokens": 157,
+          "seconds": 1.3276088000275195,
+          "accepted": false,
+          "options": {
+            "defer": 0.20249729856771845,
+            "invalid": 0.003771961775527714,
+            "flag": 0.7935904323382843,
+            "clear": 0.0001403073184695905
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.25,
+          "input_tokens": 157,
+          "seconds": 6.912530199973844,
+          "accepted": false,
+          "options": {
+            "defer": 0.25,
+            "invalid": 0.25,
+            "flag": 0.25,
+            "clear": 0.25
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=141712.015",
+      "retrieval_seconds": 0.00013459997717291117,
+      "source": {
+        "id": "eyewash",
+        "section": "Stanford EH&S location walk-through, emergency exits and equipment",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+        "hint": "Keep emergency exits, exit paths, eyewash and shower stations clear and accessible."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-141712.015-control",
+      "expected": "clear",
+      "topic": "eyewash",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999230321313991,
+          "input_tokens": 139,
+          "seconds": 1.5596994999796152,
+          "accepted": true,
+          "options": {
+            "flag": 2.936430579244042e-05,
+            "clear": 0.9999230321313991,
+            "defer": 2.326712559838933e-05,
+            "invalid": 2.4336437210072913e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-141712.015"
+    }
+  ]
+}

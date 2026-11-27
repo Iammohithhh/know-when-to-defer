@@ -1,0 +1,22 @@
+| set | system | checks | answered | wrong | deferred | hazards_flagged | hazards_cleared | controls_cleared | false_alarms | small_calls | large_calls | lookups | mean_input_tokens | mean_seconds_per_check |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| checklist | small | 40 | 12 | 0 | 28 | 1/16 | 0 | 11/19 | 0 | 40 | 0 | 0 | 121.5 | 0.7 |
+| checklist | large | 40 | 28 | 0 | 12 | 9/16 | 0 | 19/19 | 0 | 0 | 40 | 0 | 121.5 | 3.85 |
+| checklist | rag_always | 40 | 8 | 0 | 32 | 1/16 | 0 | 7/19 | 0 | 40 | 0 | 40 | 226.6 | 1.32 |
+| checklist | cascade | 40 | 28 | 0 | 12 | 10/16 | 0 | 18/19 | 0 | 40 | 24 | 25 | 402.5 | 5.59 |
+| incidents | small | 6 | 2 | 0 | 4 | 0/3 | 0 | 2/3 | 0 | 6 | 0 | 0 | 136.5 | 0.82 |
+| incidents | large | 6 | 4 | 1 | 2 | 1/3 | 0 | 2/3 | 1 | 0 | 6 | 0 | 136.5 | 4.55 |
+| incidents | rag_always | 6 | 1 | 0 | 5 | 0/3 | 0 | 1/3 | 0 | 6 | 0 | 6 | 270.3 | 1.44 |
+| incidents | cascade | 6 | 4 | 1 | 2 | 1/3 | 0 | 2/3 | 1 | 6 | 3 | 3 | 372.8 | 5.58 |
+| incidents_followup | small | 12 | 4 | 1 | 8 | 2/6 | 0 | 1/6 | 1 | 12 | 0 | 0 | 132.2 | 0.96 |
+| incidents_followup | large | 12 | 9 | 1 | 3 | 4/6 | 0 | 4/6 | 1 | 0 | 12 | 0 | 132.2 | 5.15 |
+| incidents_followup | rag_always | 12 | 4 | 1 | 8 | 2/6 | 0 | 1/6 | 1 | 12 | 0 | 12 | 294.2 | 1.9 |
+| incidents_followup | cascade | 12 | 9 | 2 | 3 | 3/6 | 0 | 4/6 | 2 | 12 | 7 | 8 | 488.5 | 8.07 |
+| scenarios | small | 120 | 11 | 3 | 109 | 0/60 | 2 | 8/60 | 1 | 120 | 0 | 0 | 230.8 | 1.7 |
+| scenarios | large | 120 | 68 | 13 | 52 | 23/60 | 3 | 32/60 | 10 | 0 | 120 | 0 | 230.8 | 9.45 |
+| scenarios | rag_always | 120 | 7 | 3 | 113 | 2/60 | 0 | 2/60 | 3 | 120 | 0 | 120 | 373.1 | 3.31 |
+| scenarios | cascade | 120 | 73 | 15 | 47 | 24/60 | 4 | 34/60 | 11 | 120 | 105 | 109 | 900.8 | 15.43 |
+| cas | small | 169 | 3 | 0 | 166 | 3/169 | 0 | - | 0 | 169 | 0 | 0 | 142.7 | 0.8 |
+| cas | large | 169 | 66 | 1 | 103 | 65/169 | 1 | - | 0 | 0 | 169 | 0 | 142.7 | 4.93 |
+| cas | rag_always | 169 | 2 | 0 | 167 | 2/169 | 0 | - | 0 | 169 | 0 | 169 | 297.4 | 1.88 |
+| cas | cascade | 169 | 29 | 12 | 140 | 17/169 | 12 | - | 0 | 169 | 162 | 166 | 724.3 | 18.33 |

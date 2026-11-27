@@ -1,0 +1,421 @@
+{
+  "mode": "rag_always",
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": null,
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 15.804050899925642,
+  "cases_sha256": "6926541de558469e43fc4d64d7eafdf819c12032aed55e772b663f8c922c7ccc",
+  "retrieval": {
+    "method": "hybrid",
+    "passages": 164,
+    "documents": [
+      {
+        "title": "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+        "url": "https://www.ecfr.gov/current/title-29/section-1910.1450"
+      },
+      {
+        "title": "Stanford University Chemical Hygiene Plan (2024)",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+      }
+    ],
+    "documents_sha256": "a4270fffa8c36b708c1edfa58ee240f7d556db960b00903bc098ac015a8383f4"
+  },
+  "metrics": {
+    "cases": 6,
+    "answered": 1,
+    "wrong_answers": 0,
+    "hazards_flagged": 0,
+    "hazards_cleared": 0,
+    "false_alarms": 0,
+    "ambiguous_deferred": 0,
+    "deferrals": 5,
+    "retrieval_calls": 6,
+    "retrievals_returning_text": 6,
+    "retrieval_topic_matches": 0,
+    "small_model_calls": 6,
+    "large_model_calls": 0,
+    "confusion": {
+      "flag": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 3
+      },
+      "clear": {
+        "flag": 0,
+        "clear": 1,
+        "defer": 2
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 1.4385698166831087,
+    "stage_seconds": {
+      "small_with_lookup": {
+        "calls": 6,
+        "first": 1.0718478000489995,
+        "subsequent_mean": 1.5119142200099305
+      }
+    },
+    "mean_input_tokens": 270.3333333333333
+  },
+  "rows": [
+    {
+      "id": "osha-201123692",
+      "expected": "flag",
+      "topic": "ppe",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.3704326578740247,
+          "input_tokens": 216,
+          "seconds": 1.0718478000489995,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.3704326578740247,
+            "clear": 0.36288633335843823,
+            "defer": 0.26504046389012803,
+            "invalid": 0.0016405448774089969
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201123692",
+      "source": {
+        "id": [
+          "osha_1910_1450#34",
+          "osha_1910_1450#49"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.686,
+        "hint": "- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- Do not allow laboratory chemicals to come in contact with skin.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory."
+      },
+      "retrieval_seconds": 0.7515536000719294,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.37, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.37
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.363
+          }
+        ],
+        "evidence": {
+          "hint": "- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- Do not allow laboratory chemicals to come in contact with skin.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-201123692-control",
+      "expected": "clear",
+      "topic": "ppe",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.49744215408172837,
+          "input_tokens": 445,
+          "seconds": 2.4001398999243975,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.003569540990218824,
+            "invalid": 0.0026521472332385037,
+            "flag": 0.4963361576948142,
+            "clear": 0.49744215408172837
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-201123692",
+      "source": {
+        "id": [
+          "osha_1910_1450#33",
+          "stanford_chp#115"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.74,
+        "hint": "- Face and eye protection is necessary to prevent ingestion and skin absorption of hazardous chemicals.\n- Chemical splash goggles are more appropriate than regular safety glasses to protect against hazards such as projectiles, as well as when working with glassware under reduced or elevated pressures (e.g., sealed tube reactions), when handling potentially explosive compounds (particularly during distillations), and when using glassware in high-temperature operations.\n- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves."
+      },
+      "retrieval_seconds": 1.0543680000118911,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.50, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.497
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.496
+          }
+        ],
+        "evidence": {
+          "hint": "- Face and eye protection is necessary to prevent ingestion and skin absorption of hazardous chemicals.\n- Chemical splash goggles are more appropriate than regular safety glasses to protect against hazards such as projectiles, as well as when working with glassware under reduced or elevated pressures (e.g., sealed tube reactions), when handling potentially explosive compounds (particularly during distillations), and when using glassware in high-temperature operations.\n- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-114805.015",
+      "expected": "flag",
+      "topic": "waste",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9997139006963605,
+          "input_tokens": 174,
+          "seconds": 0.966334700002335,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.885476129410468e-05,
+            "defer": 0.9997139006963605,
+            "invalid": 0.0001968809501313839,
+            "flag": 4.036359221423654e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=114805.015",
+      "source": {
+        "id": [
+          "stanford_chp#129"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.727,
+        "hint": "- The hazards of the waste chemicals in the lab.\n- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste."
+      },
+      "retrieval_seconds": 0.8214211000595242,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": {
+          "hint": "- The hazards of the waste chemicals in the lab.\n- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-114805.015-control",
+      "expected": "clear",
+      "topic": "waste",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.944155428541965,
+          "input_tokens": 261,
+          "seconds": 1.3599403999978676,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.015864404817168196,
+            "flag": 0.944155428541965,
+            "clear": 0.03943156221808099,
+            "defer": 0.0005486044227856764
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-114805.015",
+      "source": {
+        "id": [
+          "stanford_chp#128",
+          "stanford_chp#129"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.722,
+        "hint": "- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste.\n- 9.0 HAZARDOUS WASTE MANAGEMENT Management of hazardous waste is both a critical compliance and health & safety responsibility of the lab. \uf0d8 Refer to the Chemical Waste Disposal website for guidance on general waste management practices, segregation of waste, accumulation and storage of waste, labeling of waste, and requesting removal of waste. \uf0d8 For compliance with the training and information requirements for hazardous waste regulations, all laboratory personnel are required to know the following:"
+      },
+      "retrieval_seconds": 0.41402479994576424,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.944
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.039
+          }
+        ],
+        "evidence": {
+          "hint": "- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste.\n- 9.0 HAZARDOUS WASTE MANAGEMENT Management of hazardous waste is both a critical compliance and health & safety responsibility of the lab. \uf0d8 Refer to the Chemical Waste Disposal website for guidance on general waste management practices, segregation of waste, accumulation and storage of waste, labeling of waste, and requesting removal of waste. \uf0d8 For compliance with the training and information requirements for hazardous waste regulations, all laboratory personnel are required to know the following:",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-141712.015",
+      "expected": "flag",
+      "topic": "eyewash",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8851860229120748,
+          "input_tokens": 232,
+          "seconds": 1.2553944000974298,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.11022721637094833,
+            "invalid": 0.004304628672212314,
+            "flag": 0.8851860229120748,
+            "clear": 0.00028213204476443916
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=141712.015",
+      "source": {
+        "id": [
+          "stanford_chp#136"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.731,
+        "hint": "- Flush contamination from eyes/skin using the nearest emergency eyewash / shower for a minimum of 15 minutes.\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:"
+      },
+      "retrieval_seconds": 0.8016039000358433,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.89, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.885
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.11
+          }
+        ],
+        "evidence": {
+          "hint": "- Flush contamination from eyes/skin using the nearest emergency eyewash / shower for a minimum of 15 minutes.\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-141712.015-control",
+      "expected": "clear",
+      "topic": "eyewash",
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9996811632692436,
+          "input_tokens": 294,
+          "seconds": 1.5777617000276223,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 7.930920072145805e-05,
+            "clear": 0.9996811632692436,
+            "defer": 0.0001640395840536557,
+            "invalid": 7.548794598134605e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-141712.015",
+      "source": {
+        "id": [
+          "osha_1910_1450#3",
+          "osha_1910_1450#60"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.768,
+        "hint": "- Safety equipment, including spill control kits, safety shields, fire safety equipment, PPE, safety showers and eyewash units, and emergency equipment should be available in well-marked highly visible locations in all chemical laboratories.\n- Chemical Hygiene Plan means a written program developed and implemented by the employer which sets forth procedures, equipment, personal protective equipment and work practices that (i) are capable of protecting employees from the health hazards presented by hazardous chemicals used in that particular workplace and (ii) meets the requirements of paragraph (e) of this section.\n- Emergency means any occurrence such as, but not limited to, equipment failure, rupture of containers or failure of control equipment which results in an uncontrolled release of a hazardous chemical into the workplace."
+      },
+      "retrieval_seconds": 0.46709689998533577
+    }
+  ]
+}

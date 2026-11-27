@@ -1,0 +1,2398 @@
+{
+  "mode": "rag_always",
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": null,
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 79.21137230005115,
+  "cases_sha256": "f390313a029c6ecbea9fded55688aeb1b4fed91ce0d6775a8b0bda6f3e3ea3c8",
+  "retrieval": {
+    "method": "hybrid",
+    "passages": 164,
+    "documents": [
+      {
+        "title": "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+        "url": "https://www.ecfr.gov/current/title-29/section-1910.1450"
+      },
+      {
+        "title": "Stanford University Chemical Hygiene Plan (2024)",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+      }
+    ],
+    "documents_sha256": "a4270fffa8c36b708c1edfa58ee240f7d556db960b00903bc098ac015a8383f4"
+  },
+  "metrics": {
+    "cases": 40,
+    "answered": 8,
+    "wrong_answers": 0,
+    "hazards_flagged": 1,
+    "hazards_cleared": 0,
+    "false_alarms": 0,
+    "ambiguous_deferred": 5,
+    "deferrals": 32,
+    "retrieval_calls": 40,
+    "retrievals_returning_text": 40,
+    "retrieval_topic_matches": null,
+    "small_model_calls": 40,
+    "large_model_calls": 0,
+    "confusion": {
+      "flag": {
+        "flag": 1,
+        "clear": 0,
+        "defer": 15
+      },
+      "clear": {
+        "flag": 0,
+        "clear": 7,
+        "defer": 12
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 5
+      }
+    },
+    "mean_scoring_seconds": 1.316249812510796,
+    "stage_seconds": {
+      "small_with_lookup": {
+        "calls": 40,
+        "first": 1.1308912000386044,
+        "subsequent_mean": 1.3210025974459803
+      }
+    },
+    "mean_input_tokens": 226.575
+  },
+  "rows": [
+    {
+      "id": "check-15",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9927109368554993,
+          "input_tokens": 207,
+          "seconds": 1.1308912000386044,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.005838234125913051,
+            "clear": 0.0013908636684557374,
+            "defer": 0.9927109368554993,
+            "invalid": 5.996535013197062e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#37",
+          "osha_1910_1450#43",
+          "osha_1910_1450#73"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.606,
+        "hint": "- Only appropriately trained hazmat responders may respond to stop a leaking gas cylinder under this situation.\n- The Laboratory Facility General Laboratory Design Considerations Wet chemical spaces and those with a higher degree of hazard should be separated from other spaces by a wall or protective barrier wherever possible.\n- (f) Air pressure should be negative with respect to the rest of the building."
+      },
+      "retrieval_seconds": 0.5021227999823168,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.993
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.006
+          }
+        ],
+        "evidence": {
+          "hint": "- Only appropriately trained hazmat responders may respond to stop a leaking gas cylinder under this situation.\n- The Laboratory Facility General Laboratory Design Considerations Wet chemical spaces and those with a higher degree of hazard should be separated from other spaces by a wall or protective barrier wherever possible.\n- (f) Air pressure should be negative with respect to the rest of the building.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-09",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9705093547702613,
+          "input_tokens": 163,
+          "seconds": 0.9898876000661403,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0040965955825087025,
+            "invalid": 0.013818748664137362,
+            "flag": 0.9705093547702613,
+            "clear": 0.011575300983092542
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#11",
+          "osha_1910_1450#48",
+          "osha_1910_1450#61"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.601,
+        "hint": "- Remove the needle and discard it immediately after use in the appropriate sharps containers.\n- (3) Termination of monitoring.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials."
+      },
+      "retrieval_seconds": 0.36958019994199276,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.971
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.012
+          }
+        ],
+        "evidence": {
+          "hint": "- Remove the needle and discard it immediately after use in the appropriate sharps containers.\n- (3) Termination of monitoring.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-37",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.5600948743550931,
+          "input_tokens": 223,
+          "seconds": 1.2142018000595272,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.4207352274520272,
+            "defer": 0.5600948743550931,
+            "invalid": 0.0064090813133912995,
+            "flag": 0.012760816879488473
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#49",
+          "stanford_chp#125"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.644,
+        "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- When transporting chemicals between rooms or buildings, use a handheld bottle carrier that protects the bottle from damage and acts as secondary containment.\n- Controlled Substances In addition to the requirements detailed in Section A above, Controlled Substances must be stored in a securely locked, substantially constructed cabinet, located where access is limited to those individuals with controlled substances authorization."
+      },
+      "retrieval_seconds": 0.49248679995071143,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.56, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.56
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.421
+          }
+        ],
+        "evidence": {
+          "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- When transporting chemicals between rooms or buildings, use a handheld bottle carrier that protects the bottle from damage and acts as secondary containment.\n- Controlled Substances In addition to the requirements detailed in Section A above, Controlled Substances must be stored in a securely locked, substantially constructed cabinet, located where access is limited to those individuals with controlled substances authorization.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-06",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.802478498999382,
+          "input_tokens": 227,
+          "seconds": 1.1228837000671774,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.03064574350759431,
+            "flag": 0.1646864116766818,
+            "clear": 0.802478498999382,
+            "defer": 0.0021893458163419434
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#132",
+          "stanford_chp#141"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.643,
+        "hint": "- Also, any lab-owned equipment may require specialized training to prevent equipment damage.\n- Recordkeeping of Safety Training All health and safety training records are to be maintained by the PI / Laboratory Supervisor or designee for at least one year. \u2022 For documenting SOP review by laboratory personnel, see the form Documenting SOP Review and PI Approval.\n- 12.4 Recordkeeping of Medical Records / Access to Medical Records Medical records will be maintained by the SUOHC for the duration of the employee's employment plus 30 years."
+      },
+      "retrieval_seconds": 0.3589898000936955,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.80, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.802
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.165
+          }
+        ],
+        "evidence": {
+          "hint": "- Also, any lab-owned equipment may require specialized training to prevent equipment damage.\n- Recordkeeping of Safety Training All health and safety training records are to be maintained by the PI / Laboratory Supervisor or designee for at least one year. \u2022 For documenting SOP review by laboratory personnel, see the form Documenting SOP Review and PI Approval.\n- 12.4 Recordkeeping of Medical Records / Access to Medical Records Medical records will be maintained by the SUOHC for the duration of the employee's employment plus 30 years.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-25",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.6033891812816388,
+          "input_tokens": 235,
+          "seconds": 1.2685861999634653,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.38547945900746916,
+            "invalid": 0.009022192117549732,
+            "flag": 0.6033891812816388,
+            "clear": 0.0021091675933423413
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#136",
+          "stanford_chp#137"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.682,
+        "hint": "- Small Spills - cleaned up by lab personnel In the event of a minor spill or release that can be cleaned up by local personnel using readily available equipment (absorbent, available from EH&S in Small Spill Kit):\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:"
+      },
+      "retrieval_seconds": 0.46464799996465445,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.60, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.603
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.385
+          }
+        ],
+        "evidence": {
+          "hint": "- Small Spills - cleaned up by lab personnel In the event of a minor spill or release that can be cleaned up by local personnel using readily available equipment (absorbent, available from EH&S in Small Spill Kit):\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-05",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.6195909507285544,
+          "input_tokens": 235,
+          "seconds": 1.2595442000310868,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.6195909507285544,
+            "clear": 0.1004006638957903,
+            "defer": 0.27921778498752,
+            "invalid": 0.0007906003881353161
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#59",
+          "osha_1910_1450#61"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.582,
+        "hint": "- For unattended operations, laboratory lights should be left on, and signs should be posted to identify the nature of the experiment and the hazardous substances in use.\n- Any exposure monitoring results must be provided to affected laboratory staff within 15 working days after receipt of the results (29 CFR 1910.1450(d)(4)).\n- Spills and Accidents Before beginning an experiment, know your facility's policies and procedures for how to handle an accidental release of a hazardous substance, a spill or a fire."
+      },
+      "retrieval_seconds": 0.2686053999932483,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.62, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.62
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.279
+          }
+        ],
+        "evidence": {
+          "hint": "- For unattended operations, laboratory lights should be left on, and signs should be posted to identify the nature of the experiment and the hazardous substances in use.\n- Any exposure monitoring results must be provided to affected laboratory staff within 15 working days after receipt of the results (29 CFR 1910.1450(d)(4)).\n- Spills and Accidents Before beginning an experiment, know your facility's policies and procedures for how to handle an accidental release of a hazardous substance, a spill or a fire.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-07",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.969016748992192,
+          "input_tokens": 237,
+          "seconds": 1.2778572000097483,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0007670499645327484,
+            "flag": 0.0213258075667532,
+            "clear": 0.008890393476522011,
+            "defer": 0.969016748992192
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#22",
+          "osha_1910_1450#36",
+          "stanford_chp#114"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.595,
+        "hint": "- (e) Chemical hoods should be maintained, monitored and routinely tested for proper performance.\n- Performance Verification of Engineering Controls and Safety Equipment To assure that primary engineering controls and safety equipment provide proper and adequate performance, the University provides performance verification checks on a routine basis as identified in the document Performance Verification of Engineering Controls and Safety Equipment.\n- (1) The employer shall establish and maintain for each employee an accurate record of any measurements taken to monitor employee exposures and any medical consultation and examinations including tests or written opinions required by this standard."
+      },
+      "retrieval_seconds": 1.0885424999287352,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.969
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.021
+          }
+        ],
+        "evidence": {
+          "hint": "- (e) Chemical hoods should be maintained, monitored and routinely tested for proper performance.\n- Performance Verification of Engineering Controls and Safety Equipment To assure that primary engineering controls and safety equipment provide proper and adequate performance, the University provides performance verification checks on a routine basis as identified in the document Performance Verification of Engineering Controls and Safety Equipment.\n- (1) The employer shall establish and maintain for each employee an accurate record of any measurements taken to monitor employee exposures and any medical consultation and examinations including tests or written opinions required by this standard.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-39",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9996512115239152,
+          "input_tokens": 189,
+          "seconds": 1.0319267000304535,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.00015439458475668616,
+            "defer": 0.9996512115239152,
+            "invalid": 7.065762438348855e-05,
+            "flag": 0.0001237362669445814
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#48",
+          "osha_1910_1450#54",
+          "osha_1910_1450#55"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.674,
+        "hint": "- (d) Labels on containers used for storing hazardous chemicals must include the chemical identification and appropriate hazard warnings.\n- Waste containers should be clearly labeled and kept sealed when not in use.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use."
+      },
+      "retrieval_seconds": 0.3427667999640107,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": {
+          "hint": "- (d) Labels on containers used for storing hazardous chemicals must include the chemical identification and appropriate hazard warnings.\n- Waste containers should be clearly labeled and kept sealed when not in use.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-01",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.5115463764214869,
+          "input_tokens": 235,
+          "seconds": 1.3384454000042751,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.008231664334135375,
+            "clear": 0.5115463764214869,
+            "defer": 0.4798974887584786,
+            "invalid": 0.0003244704858990764
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#127",
+          "stanford_chp#141"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.68,
+        "hint": "- 12.4 Recordkeeping of Medical Records / Access to Medical Records Medical records will be maintained by the SUOHC for the duration of the employee's employment plus 30 years.\n- Employees must have access to medical records within 15 days of request to EH&S, per Cal/OSHA 8 CCR 3204, Access to Employee Records.\n- 8.1 Laboratory Self-Inspection Requirements Laboratories must be self-inspected as indicated per the guidance provided in the document Lab Inspections."
+      },
+      "retrieval_seconds": 0.4114833000348881,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.51, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.512
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.48
+          }
+        ],
+        "evidence": {
+          "hint": "- 12.4 Recordkeeping of Medical Records / Access to Medical Records Medical records will be maintained by the SUOHC for the duration of the employee's employment plus 30 years.\n- Employees must have access to medical records within 15 days of request to EH&S, per Cal/OSHA 8 CCR 3204, Access to Employee Records.\n- 8.1 Laboratory Self-Inspection Requirements Laboratories must be self-inspected as indicated per the guidance provided in the document Lab Inspections.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-12",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.74716572884614,
+          "input_tokens": 193,
+          "seconds": 1.1345896000275388,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0007109559533183995,
+            "invalid": 0.0018044840886494518,
+            "flag": 0.2503188311118921,
+            "clear": 0.74716572884614
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#14",
+          "osha_1910_1450#61",
+          "osha_1910_1450#64"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.657,
+        "hint": "- Remove the needle and discard it immediately after use in the appropriate sharps containers.\n- (j) Hands should be washed with soap and water immediately after working with any laboratory chemicals, even if gloves have been worn.\n- (B) Use of containment devices such as fume hoods or glove boxes;"
+      },
+      "retrieval_seconds": 0.369808999937959,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.75, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.747
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.25
+          }
+        ],
+        "evidence": {
+          "hint": "- Remove the needle and discard it immediately after use in the appropriate sharps containers.\n- (j) Hands should be washed with soap and water immediately after working with any laboratory chemicals, even if gloves have been worn.\n- (B) Use of containment devices such as fume hoods or glove boxes;",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-30",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8637342933526219,
+          "input_tokens": 399,
+          "seconds": 2.3880448000272736,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.8637342933526219,
+            "defer": 0.0011861991706009984,
+            "invalid": 0.0005115050170524219,
+            "flag": 0.1345680024597248
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#34",
+          "stanford_chp#115"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.671,
+        "hint": "- Select gloves carefully to ensure that they are impervious to the chemicals being used and are of correct thickness to allow reasonable dexterity while also ensuring adequate barrier protection.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.\n- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves."
+      },
+      "retrieval_seconds": 1.1322049000300467,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.86, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.864
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.135
+          }
+        ],
+        "evidence": {
+          "hint": "- Select gloves carefully to ensure that they are impervious to the chemicals being used and are of correct thickness to allow reasonable dexterity while also ensuring adequate barrier protection.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.\n- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-32",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8895312284683254,
+          "input_tokens": 226,
+          "seconds": 1.3105457000201568,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.02076773733756016,
+            "flag": 0.08757048956154327,
+            "clear": 0.8895312284683254,
+            "defer": 0.0021305446325710227
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#3",
+          "osha_1910_1450#15",
+          "osha_1910_1450#82"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.705,
+        "hint": "- Chemical Hygiene Plan means a written program developed and implemented by the employer which sets forth procedures, equipment, personal protective equipment and work practices that (i) are capable of protecting employees from the health hazards presented by hazardous chemicals used in that particular workplace and (ii) meets the requirements of paragraph (e) of this section.\n- (a) Materials for the development of the Chemical Hygiene Plan:\n- (ii) The location and availability of the employer's Chemical Hygiene Plan;"
+      },
+      "retrieval_seconds": 0.8162599999923259,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.89, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.89
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.088
+          }
+        ],
+        "evidence": {
+          "hint": "- Chemical Hygiene Plan means a written program developed and implemented by the employer which sets forth procedures, equipment, personal protective equipment and work practices that (i) are capable of protecting employees from the health hazards presented by hazardous chemicals used in that particular workplace and (ii) meets the requirements of paragraph (e) of this section.\n- (a) Materials for the development of the Chemical Hygiene Plan:\n- (ii) The location and availability of the employer's Chemical Hygiene Plan;",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-35",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.5653827415227531,
+          "input_tokens": 273,
+          "seconds": 1.3769805000629276,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0008651946823250015,
+            "invalid": 0.10887438154453456,
+            "flag": 0.3248776822503874,
+            "clear": 0.5653827415227531
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#11",
+          "osha_1910_1450#19",
+          "stanford_chp#140"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.687,
+        "hint": "- (C) Any medical condition which may be revealed in the course of the examination which may place the employee at increased risk as a result of exposure to a hazardous chemical found in the workplace; and (D) A statement that the employee has been informed by the physician of the results of the consultation or medical examination and any medical condition that may require further examination or treatment.\n- (3) Termination of monitoring.\n- SUOHC will document and provide as appropriate the following: \u2022 Examination and test results. \u2022 Any medical condition that may place employee at increased risk from work place hazardous chemicals. \u2022 Statement that employee has been informed of the results. \u2022 The written report shall not reveal any specific findings of diagnoses unrelated to occupational exposure."
+      },
+      "retrieval_seconds": 0.4024336999282241,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.57, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.565
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.325
+          }
+        ],
+        "evidence": {
+          "hint": "- (C) Any medical condition which may be revealed in the course of the examination which may place the employee at increased risk as a result of exposure to a hazardous chemical found in the workplace; and (D) A statement that the employee has been informed by the physician of the results of the consultation or medical examination and any medical condition that may require further examination or treatment.\n- (3) Termination of monitoring.\n- SUOHC will document and provide as appropriate the following: \u2022 Examination and test results. \u2022 Any medical condition that may place employee at increased risk from work place hazardous chemicals. \u2022 Statement that employee has been informed of the results. \u2022 The written report shall not reveal any specific findings of diagnoses unrelated to occupational exposure.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-24",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9998892614010995,
+          "input_tokens": 183,
+          "seconds": 1.0778465999756008,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 1.6558643241039605e-05,
+            "clear": 0.9998892614010995,
+            "defer": 4.893580643291295e-05,
+            "invalid": 4.5244149226826665e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#48"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.709,
+        "hint": "- (a) Chemicals should be separated and stored according to hazard category and compatibility.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials.\n- (d) Labels on containers used for storing hazardous chemicals must include the chemical identification and appropriate hazard warnings."
+      },
+      "retrieval_seconds": 0.3491787000093609
+    },
+    {
+      "id": "check-36",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.977173657330819,
+          "input_tokens": 164,
+          "seconds": 0.9946437000762671,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0013121428511133771,
+            "flag": 0.021369321082194446,
+            "clear": 0.977173657330819,
+            "defer": 0.00014487873587322984
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#42",
+          "osha_1910_1450#56",
+          "osha_1910_1450#57"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.619,
+        "hint": "- (c) Promote good housekeeping practices in the laboratory or work area.\n- Elements of an inspection:\n- (c) Issues resolved during the inspection should be noted."
+      },
+      "retrieval_seconds": 0.42735660006292164,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.977
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.021
+          }
+        ],
+        "evidence": {
+          "hint": "- (c) Promote good housekeeping practices in the laboratory or work area.\n- Elements of an inspection:\n- (c) Issues resolved during the inspection should be noted.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-27",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.645058980959359,
+          "input_tokens": 394,
+          "seconds": 2.323254599934444,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.03423822054376914,
+            "defer": 0.645058980959359,
+            "invalid": 0.02333054771186686,
+            "flag": 0.2973722507850048
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#34",
+          "osha_1910_1450#64",
+          "stanford_chp#115"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.743,
+        "hint": "- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.\n- (j) Hands should be washed with soap and water immediately after working with any laboratory chemicals, even if gloves have been worn."
+      },
+      "retrieval_seconds": 1.3707424000604078,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.65, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.645
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.297
+          }
+        ],
+        "evidence": {
+          "hint": "- 3.3 Personal Protective Equipment In addition to both engineering and administrative exposure controls, personal protective equipment (PPE) may be necessary to ensure an adequate margin of safety in case of incidental/accidental chemical release or contact. \uf0d8 See Stanford University\u2019s Personal Protective Equipment (PPE) Program which contains information on: \u2022 PPE Quick Guide \u2022 Laboratory PPE Assessment Tool \u2022 PPE Training Guidance In general, the appropriate streetwear and PPE in laboratories with chemicals includes: \u2022 Long pants, skirt, dress, or other clothing that covers the legs down to the top of the shoes. \u2022 Hair that falls below the shoulder pulled back. \u2022 Headgear or headwear (e.g., hats, scarves) made of natural fibers or flame- resistant fabrics. \u2022 Lab coats (Flame resistant lab coats for work with pyrophorics, water reactive chemicals, flammable gases, or > 4L of flammable liquids). \u2022 Safety eyewear such as safety glasses, goggles, or goggles plus a face shield when there is a risk of splash. \u2022 Appropriate chemical-resistant gloves.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.\n- (j) Hands should be washed with soap and water immediately after working with any laboratory chemicals, even if gloves have been worn.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-23",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.8518301885748255,
+          "input_tokens": 180,
+          "seconds": 1.1352853999705985,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.044418815132042815,
+            "clear": 0.10350916876535722,
+            "defer": 0.8518301885748255,
+            "invalid": 0.00024182752777446735
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#48"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.646,
+        "hint": "- (a) Chemicals should be separated and stored according to hazard category and compatibility.\n- (b) SDS and label information should be followed for storage requirements.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials."
+      },
+      "retrieval_seconds": 0.35039299994241446,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.85, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.852
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.104
+          }
+        ],
+        "evidence": {
+          "hint": "- (a) Chemicals should be separated and stored according to hazard category and compatibility.\n- (b) SDS and label information should be followed for storage requirements.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-21",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9953916655689866,
+          "input_tokens": 214,
+          "seconds": 1.252627299982123,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0038522325357849075,
+            "invalid": 0.0006791804749151199,
+            "flag": 0.9953916655689866,
+            "clear": 7.692142031321811e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "source": {
+        "id": [
+          "osha_1910_1450#49",
+          "osha_1910_1450#54"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.564,
+        "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations."
+      },
+      "retrieval_seconds": 0.5205078000435606
+    },
+    {
+      "id": "check-17",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9995253303060557,
+          "input_tokens": 299,
+          "seconds": 1.9496210999786854,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.293701170934566e-05,
+            "defer": 0.9995253303060557,
+            "invalid": 0.00015498530575398548,
+            "flag": 0.00025674737648089397
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#96",
+          "stanford_chp#132",
+          "stanford_chp#133"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.694,
+        "hint": "- 10.3 Work Conducted Autonomously or Independently \u2022 PI/Laboratory Supervisors shall provide access to the CHP and any individual Laboratory Safety Plan, if one is developed, to persons working autonomously or performing independent research before they undertake work in Stanford University laboratories. \u2022 Persons working autonomously are responsible for ensuring that they have any other training that is appropriate to the work they conduct in Stanford University laboratories and shall fulfill all the responsibilities set forth in Sections 1.4.B and 1.4.C, including providing appropriate oversight, training, and safety information to any laboratory personnel they supervise or direct.\n- Review of any individual Laboratory Safety Plan. b.\n- Added Duties of Laboratory Personnel Working Autonomously In addition to the above responsibilities, laboratory personnel working autonomously or performing independent research are also responsible for:"
+      },
+      "retrieval_seconds": 0.5912028999300674,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": {
+          "hint": "- 10.3 Work Conducted Autonomously or Independently \u2022 PI/Laboratory Supervisors shall provide access to the CHP and any individual Laboratory Safety Plan, if one is developed, to persons working autonomously or performing independent research before they undertake work in Stanford University laboratories. \u2022 Persons working autonomously are responsible for ensuring that they have any other training that is appropriate to the work they conduct in Stanford University laboratories and shall fulfill all the responsibilities set forth in Sections 1.4.B and 1.4.C, including providing appropriate oversight, training, and safety information to any laboratory personnel they supervise or direct.\n- Review of any individual Laboratory Safety Plan. b.\n- Added Duties of Laboratory Personnel Working Autonomously In addition to the above responsibilities, laboratory personnel working autonomously or performing independent research are also responsible for:",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-02",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9892664163115789,
+          "input_tokens": 424,
+          "seconds": 2.646315599908121,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.000801465456583245,
+            "flag": 0.009747928138577472,
+            "clear": 0.9892664163115789,
+            "defer": 0.00018419009326054537
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#114",
+          "stanford_chp#127"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.595,
+        "hint": "- 8.0 LABORATORY INSPECTIONS Laboratory inspections are an essential function to identify and address potential health and safety deficiencies and to fulfill regulatory compliance requirements.\n- Performance Verification of Engineering Controls and Safety Equipment To assure that primary engineering controls and safety equipment provide proper and adequate performance, the University provides performance verification checks on a routine basis as identified in the document Performance Verification of Engineering Controls and Safety Equipment.\n- Performance standards for the testing and certification of engineering controls are available: \u2022 Commissioning of Exposure Control Devices \u2022 Fume Hood Testing and Performance Standards \u2022 Gas Cabinet Testing and Performance \u2022 Biosafety Cabinet Testing and Performance Standards 3.2 Administrative Controls Administrative controls for minimizing exposures to hazardous chemicals include: \u2022 Substituting in less hazardous chemicals (e.g., using proprietary detergents instead of chromic acid for cleaning glassware; or, using toluene instead of benzene for liquid-liquid extraction or chromatography). \u2022 Isolating or enclosing an experiment within a closed system (e.g., glove box, sealed chamber). \u2022 Micro-scaling the size of the experiment to reduce the amount of chemical usage. \u2022 Scale up reactions in small steps and evaluate safety issues after each step to fully understand the reactive properties of the reactants and solvents, which may not have been evident at a smaller scale. \u2022 Do not eat, drink, smoke, apply cosmetics, or store food in areas where chemicals are used or stored. \u2022 Wash hands frequently and before eating."
+      },
+      "retrieval_seconds": 1.0296459000092,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.989
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.01
+          }
+        ],
+        "evidence": {
+          "hint": "- 8.0 LABORATORY INSPECTIONS Laboratory inspections are an essential function to identify and address potential health and safety deficiencies and to fulfill regulatory compliance requirements.\n- Performance Verification of Engineering Controls and Safety Equipment To assure that primary engineering controls and safety equipment provide proper and adequate performance, the University provides performance verification checks on a routine basis as identified in the document Performance Verification of Engineering Controls and Safety Equipment.\n- Performance standards for the testing and certification of engineering controls are available: \u2022 Commissioning of Exposure Control Devices \u2022 Fume Hood Testing and Performance Standards \u2022 Gas Cabinet Testing and Performance \u2022 Biosafety Cabinet Testing and Performance Standards 3.2 Administrative Controls Administrative controls for minimizing exposures to hazardous chemicals include: \u2022 Substituting in less hazardous chemicals (e.g., using proprietary detergents instead of chromic acid for cleaning glassware; or, using toluene instead of benzene for liquid-liquid extraction or chromatography). \u2022 Isolating or enclosing an experiment within a closed system (e.g., glove box, sealed chamber). \u2022 Micro-scaling the size of the experiment to reduce the amount of chemical usage. \u2022 Scale up reactions in small steps and evaluate safety issues after each step to fully understand the reactive properties of the reactants and solvents, which may not have been evident at a smaller scale. \u2022 Do not eat, drink, smoke, apply cosmetics, or store food in areas where chemicals are used or stored. \u2022 Wash hands frequently and before eating.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-28",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.7627859128289396,
+          "input_tokens": 222,
+          "seconds": 1.3271200000308454,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.00024208107648527179,
+            "invalid": 0.0005908075901578144,
+            "flag": 0.2363811985044172,
+            "clear": 0.7627859128289396
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#44",
+          "osha_1910_1450#48",
+          "osha_1910_1450#60"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.579,
+        "hint": "- Safety Equipment and Utilities (a) An adequate number and placement of safety showers, eyewash units, and fire extinguishers should be provided for the laboratory.\n- Safety equipment, including spill control kits, safety shields, fire safety equipment, PPE, safety showers and eyewash units, and emergency equipment should be available in well-marked highly visible locations in all chemical laboratories.\n- (g) Proper protective equipment and handling and storage procedures should be in place before receiving a shipment."
+      },
+      "retrieval_seconds": 0.605669500073418,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.76, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.763
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.236
+          }
+        ],
+        "evidence": {
+          "hint": "- Safety Equipment and Utilities (a) An adequate number and placement of safety showers, eyewash units, and fire extinguishers should be provided for the laboratory.\n- Safety equipment, including spill control kits, safety shields, fire safety equipment, PPE, safety showers and eyewash units, and emergency equipment should be available in well-marked highly visible locations in all chemical laboratories.\n- (g) Proper protective equipment and handling and storage procedures should be in place before receiving a shipment.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-08",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9931720729482534,
+          "input_tokens": 178,
+          "seconds": 1.3216766000259668,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 3.498825007252339e-05,
+            "clear": 0.9931720729482534,
+            "defer": 0.006749535268776993,
+            "invalid": 4.340353289696329e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#52",
+          "osha_1910_1450#54"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.689,
+        "hint": "- Collection and Storage of Waste:\n- Waste containers should be clearly labeled and kept sealed when not in use.\n- (c) If chemicals from commercial sources are repackaged into transfer vessels, the new containers should be labeled with all essential information on the original container."
+      },
+      "retrieval_seconds": 0.2216743000317365,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.993
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.007
+          }
+        ],
+        "evidence": {
+          "hint": "- Collection and Storage of Waste:\n- Waste containers should be clearly labeled and kept sealed when not in use.\n- (c) If chemicals from commercial sources are repackaged into transfer vessels, the new containers should be labeled with all essential information on the original container.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-10",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9802072453325268,
+          "input_tokens": 240,
+          "seconds": 1.501072600018233,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.005930572093226014,
+            "flag": 0.013423693630659645,
+            "clear": 0.9802072453325268,
+            "defer": 0.0004384889435877143
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#126"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.684,
+        "hint": "- 7.2 Chemical Inventory A.\n- All Hazardous Chemicals A chemical inventory must be maintained for all chemicals stored in the laboratory as required by the California Health and Safety Code - Sec.\n- Additional benefits for maintaining an up-to-date inventory include: \u2022 Ability to identify unneeded materials that can be culled from laboratory storage, reducing overall chemical laboratory risks. \u2022 Can better rely on the inventory to find needed materials, possibly avoiding unnecessary redundant purchases. \u2022 Reduce compliance risks pertaining to the County\u2019s hazardous materials storage and reporting requirements. \u2022 Aid in identification of the relative hazards of the chemicals in the inventory."
+      },
+      "retrieval_seconds": 0.5765720000490546,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.98
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.013
+          }
+        ],
+        "evidence": {
+          "hint": "- 7.2 Chemical Inventory A.\n- All Hazardous Chemicals A chemical inventory must be maintained for all chemicals stored in the laboratory as required by the California Health and Safety Code - Sec.\n- Additional benefits for maintaining an up-to-date inventory include: \u2022 Ability to identify unneeded materials that can be culled from laboratory storage, reducing overall chemical laboratory risks. \u2022 Can better rely on the inventory to find needed materials, possibly avoiding unnecessary redundant purchases. \u2022 Reduce compliance risks pertaining to the County\u2019s hazardous materials storage and reporting requirements. \u2022 Aid in identification of the relative hazards of the chemicals in the inventory.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-31",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9997740645416368,
+          "input_tokens": 159,
+          "seconds": 0.9550683000124991,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.955860092558243e-05,
+            "defer": 0.9997740645416368,
+            "invalid": 4.3447488318894455e-05,
+            "flag": 0.0001629293691186308
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#56",
+          "osha_1910_1450#78"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.58,
+        "hint": "- (2) Emergency safety equipment.\n- The following safety elements should be met: a.\n- Elements of an inspection:"
+      },
+      "retrieval_seconds": 0.75151910004206,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": {
+          "hint": "- (2) Emergency safety equipment.\n- The following safety elements should be met: a.\n- Elements of an inspection:",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-34",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9994315188031769,
+          "input_tokens": 257,
+          "seconds": 1.6362819001078606,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.0001296246644441657,
+            "clear": 0.9994315188031769,
+            "defer": 0.0002996326841585156,
+            "invalid": 0.0001392238482205881
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#48",
+          "stanford_chp#119",
+          "stanford_chp#128"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.665,
+        "hint": "- (c) Maintain existing labels on incoming containers of chemicals and other materials.\n- PI/Laboratory Supervisor completes the form Documenting SOP Review and PI Approval, b.\n- 9.0 HAZARDOUS WASTE MANAGEMENT Management of hazardous waste is both a critical compliance and health & safety responsibility of the lab. \uf0d8 Refer to the Chemical Waste Disposal website for guidance on general waste management practices, segregation of waste, accumulation and storage of waste, labeling of waste, and requesting removal of waste. \uf0d8 For compliance with the training and information requirements for hazardous waste regulations, all laboratory personnel are required to know the following:"
+      },
+      "retrieval_seconds": 0.6010033000493422
+    },
+    {
+      "id": "check-38",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9579610651769466,
+          "input_tokens": 223,
+          "seconds": 1.2131279999157414,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.00022142034093890447,
+            "invalid": 0.0014734994474939226,
+            "flag": 0.04034401503462076,
+            "clear": 0.9579610651769466
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#11",
+          "stanford_chp#126"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.608,
+        "hint": "- 7.2 Chemical Inventory A.\n- Additional benefits for maintaining an up-to-date inventory include: \u2022 Ability to identify unneeded materials that can be culled from laboratory storage, reducing overall chemical laboratory risks. \u2022 Can better rely on the inventory to find needed materials, possibly avoiding unnecessary redundant purchases. \u2022 Reduce compliance risks pertaining to the County\u2019s hazardous materials storage and reporting requirements. \u2022 Aid in identification of the relative hazards of the chemicals in the inventory.\n- (4) Employee notification of monitoring results."
+      },
+      "retrieval_seconds": 0.5274664000608027,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.96, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.958
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.04
+          }
+        ],
+        "evidence": {
+          "hint": "- 7.2 Chemical Inventory A.\n- Additional benefits for maintaining an up-to-date inventory include: \u2022 Ability to identify unneeded materials that can be culled from laboratory storage, reducing overall chemical laboratory risks. \u2022 Can better rely on the inventory to find needed materials, possibly avoiding unnecessary redundant purchases. \u2022 Reduce compliance risks pertaining to the County\u2019s hazardous materials storage and reporting requirements. \u2022 Aid in identification of the relative hazards of the chemicals in the inventory.\n- (4) Employee notification of monitoring results.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-33",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.6084934797996929,
+          "input_tokens": 202,
+          "seconds": 1.1167432999936864,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.00026488677189127923,
+            "defer": 0.39000149428225334,
+            "invalid": 0.0012401391461625143,
+            "flag": 0.6084934797996929
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#54",
+          "osha_1910_1450#65"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.646,
+        "hint": "- (l) Food, beverages, cups, and other drinking and eating utensils should not be stored in areas where hazardous chemicals are handled or stored.\n- (m) Laboratory refrigerators, ice chests, cold rooms, and ovens should not be used for food storage or preparation.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations."
+      },
+      "retrieval_seconds": 0.4132248000241816,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.61, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.608
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.39
+          }
+        ],
+        "evidence": {
+          "hint": "- (l) Food, beverages, cups, and other drinking and eating utensils should not be stored in areas where hazardous chemicals are handled or stored.\n- (m) Laboratory refrigerators, ice chests, cold rooms, and ovens should not be used for food storage or preparation.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-40",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9176890731089943,
+          "input_tokens": 162,
+          "seconds": 0.8515738999703899,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.07998252536732753,
+            "flag": 0.9176890731089943,
+            "clear": 0.001878109085511313,
+            "defer": 0.000450292438166794
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#129"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.702,
+        "hint": "- The hazards of the waste chemicals in the lab.\n- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste."
+      },
+      "retrieval_seconds": 0.4481307999230921,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.92, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.918
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.002
+          }
+        ],
+        "evidence": {
+          "hint": "- The hazards of the waste chemicals in the lab.\n- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-11",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9547941131149571,
+          "input_tokens": 297,
+          "seconds": 1.6618060000473633,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0016056697060468491,
+            "invalid": 0.042606969347421836,
+            "flag": 0.9547941131149571,
+            "clear": 0.0009932478315741852
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#1",
+          "osha_1910_1450#43",
+          "stanford_chp#112"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.592,
+        "hint": "- The Laboratory Facility General Laboratory Design Considerations Wet chemical spaces and those with a higher degree of hazard should be separated from other spaces by a wall or protective barrier wherever possible.\n- If the lab transfers newly synthesized chemicals to another user outside of the university or if any adverse health or environmental effects are observed by laboratory personnel working with newly synthesized chemicals, contact EH&S at 650-723-0448 for assistance.\n- (A) Procedures using chemically-impregnated test media such as Dip-and-Read tests where a reagent strip is dipped into the specimen to be tested and the results are interpreted by comparing the color reaction to a color chart supplied by the manufacturer of the test strip; and (B) Commercially prepared kits such as those used in performing pregnancy tests in which all of the reagents needed to conduct the test are contained in the kit."
+      },
+      "retrieval_seconds": 0.6186301000416279,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.95, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.955
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.002
+          }
+        ],
+        "evidence": {
+          "hint": "- The Laboratory Facility General Laboratory Design Considerations Wet chemical spaces and those with a higher degree of hazard should be separated from other spaces by a wall or protective barrier wherever possible.\n- If the lab transfers newly synthesized chemicals to another user outside of the university or if any adverse health or environmental effects are observed by laboratory personnel working with newly synthesized chemicals, contact EH&S at 650-723-0448 for assistance.\n- (A) Procedures using chemically-impregnated test media such as Dip-and-Read tests where a reagent strip is dipped into the specimen to be tested and the results are interpreted by comparing the color reaction to a color chart supplied by the manufacturer of the test strip; and (B) Commercially prepared kits such as those used in performing pregnancy tests in which all of the reagents needed to conduct the test are contained in the kit.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-26",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9997200373405183,
+          "input_tokens": 177,
+          "seconds": 1.0491178999654949,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.00018906614675171538,
+            "clear": 0.9997200373405183,
+            "defer": 4.7121491877050306e-05,
+            "invalid": 4.3775020853061296e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#48",
+          "osha_1910_1450#54"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.584,
+        "hint": "- Waste containers should be clearly labeled and kept sealed when not in use.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations.\n- (c) Maintain existing labels on incoming containers of chemicals and other materials."
+      },
+      "retrieval_seconds": 0.3869989999802783
+    },
+    {
+      "id": "check-29",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9182013115945266,
+          "input_tokens": 177,
+          "seconds": 1.0155324001098052,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.05042688517549334,
+            "flag": 0.9182013115945266,
+            "clear": 0.0306213634389216,
+            "defer": 0.0007504397910585139
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#54",
+          "osha_1910_1450#55"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.637,
+        "hint": "- Waste containers should be clearly labeled and kept sealed when not in use.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use."
+      },
+      "retrieval_seconds": 0.36730530008208007,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.92, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.918
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.031
+          }
+        ],
+        "evidence": {
+          "hint": "- Waste containers should be clearly labeled and kept sealed when not in use.\n- Waste containers should be stored in a designated location that does not interfere with normal laboratory operations.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-04",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9979903225541604,
+          "input_tokens": 222,
+          "seconds": 1.1860630000010133,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9979903225541604,
+            "defer": 0.0013394416612395425,
+            "invalid": 0.0001495366396971528,
+            "flag": 0.0005206991449028324
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#56",
+          "stanford_chp#128"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.67,
+        "hint": "- Inspection Program Maintenance and regular inspection of laboratory equipment are essential parts of the laboratory safety program.\n- Elements of an inspection:\n- 8.2 EH&S Laboratory Quality Assurance Visits Using a risk-based approach, EH&S conducts visits of laboratories to assist labs in assessing their implementation and compliance with core health and safety issues, including but not limited to: storage, use, and disposal of higher hazard chemicals; correct management of controlled substances; and select agent toxins."
+      },
+      "retrieval_seconds": 0.6595326999668032
+    },
+    {
+      "id": "check-20",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9992408356034642,
+          "input_tokens": 222,
+          "seconds": 1.2494907000800595,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.0004918724943012256,
+            "clear": 0.9992408356034642,
+            "defer": 0.00017799672221764578,
+            "invalid": 8.929518001712799e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#34",
+          "osha_1910_1450#64",
+          "stanford_chp#137"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.632,
+        "hint": "- Small Spills - cleaned up by lab personnel In the event of a minor spill or release that can be cleaned up by local personnel using readily available equipment (absorbent, available from EH&S in Small Spill Kit):\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory.\n- (j) Hands should be washed with soap and water immediately after working with any laboratory chemicals, even if gloves have been worn."
+      },
+      "retrieval_seconds": 0.47660120006185025
+    },
+    {
+      "id": "check-22",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9065582662051925,
+          "input_tokens": 241,
+          "seconds": 1.350576899945736,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.00032581903269856665,
+            "invalid": 0.0002672712641198734,
+            "flag": 0.9065582662051925,
+            "clear": 0.09284864349798896
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#35",
+          "osha_1910_1450#37"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.713,
+        "hint": "- Provide Laboratory Ventilation The best way to prevent exposure to airborne substances is to prevent their escape into the working atmosphere by the use of hoods and other ventilation devices.\n- To determine the best choice for laboratory ventilation using engineering controls for personal protection, employers are referred to Table 9.3 of the 2011 edition of \u201cPrudent Practices.\u201d Laboratory chemical hoods are the most important components used to protect laboratory personnel from exposure to hazardous chemicals.\n- (c) Local exhaust ventilation devices should be appropriate to the materials and operations in the laboratory."
+      },
+      "retrieval_seconds": 0.40055450005456805,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.91, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.907
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.093
+          }
+        ],
+        "evidence": {
+          "hint": "- Provide Laboratory Ventilation The best way to prevent exposure to airborne substances is to prevent their escape into the working atmosphere by the use of hoods and other ventilation devices.\n- To determine the best choice for laboratory ventilation using engineering controls for personal protection, employers are referred to Table 9.3 of the 2011 edition of \u201cPrudent Practices.\u201d Laboratory chemical hoods are the most important components used to protect laboratory personnel from exposure to hazardous chemicals.\n- (c) Local exhaust ventilation devices should be appropriate to the materials and operations in the laboratory.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-18",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.99955580065809,
+          "input_tokens": 230,
+          "seconds": 1.3194123998982832,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.99955580065809,
+            "defer": 0.00028182817355886387,
+            "invalid": 5.3096754766682586e-05,
+            "flag": 0.00010927441358452363
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#44",
+          "osha_1910_1450#56",
+          "stanford_chp#114"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.639,
+        "hint": "- Performance Verification of Engineering Controls and Safety Equipment To assure that primary engineering controls and safety equipment provide proper and adequate performance, the University provides performance verification checks on a routine basis as identified in the document Performance Verification of Engineering Controls and Safety Equipment.\n- Inspection Program Maintenance and regular inspection of laboratory equipment are essential parts of the laboratory safety program.\n- Safety Equipment and Utilities (a) An adequate number and placement of safety showers, eyewash units, and fire extinguishers should be provided for the laboratory."
+      },
+      "retrieval_seconds": 1.2857629000209272
+    },
+    {
+      "id": "check-19",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8755730809657877,
+          "input_tokens": 193,
+          "seconds": 1.168831399991177,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.1195601247594601,
+            "flag": 0.8755730809657877,
+            "clear": 0.004188351864997971,
+            "defer": 0.0006784424097543544
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#51",
+          "osha_1910_1450#52",
+          "osha_1910_1450#55"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.652,
+        "hint": "- Waste Management A waste management plan should be in place before work begins on any laboratory activity.\n- (b) When transporting chemicals outside of the laboratory or between stockrooms and laboratories, the transport container should be break-resistant.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use."
+      },
+      "retrieval_seconds": 0.4858539999695495,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.88, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.876
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.004
+          }
+        ],
+        "evidence": {
+          "hint": "- Waste Management A waste management plan should be in place before work begins on any laboratory activity.\n- (b) When transporting chemicals outside of the laboratory or between stockrooms and laboratories, the transport container should be break-resistant.\n- (e) Waste containers should be clearly labeled and kept sealed when not in use.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-14",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.5889968482323391,
+          "input_tokens": 161,
+          "seconds": 0.9080613000551239,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 8.376522693150063e-05,
+            "invalid": 0.00011273822402665605,
+            "flag": 0.5889968482323391,
+            "clear": 0.4108066483167026
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#56",
+          "osha_1910_1450#57"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.656,
+        "hint": "- Inspection Program Maintenance and regular inspection of laboratory equipment are essential parts of the laboratory safety program.\n- Elements of an inspection:\n- (c) Issues resolved during the inspection should be noted."
+      },
+      "retrieval_seconds": 1.0859169999603182,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.59, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.589
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.411
+          }
+        ],
+        "evidence": {
+          "hint": "- Inspection Program Maintenance and regular inspection of laboratory equipment are essential parts of the laboratory safety program.\n- Elements of an inspection:\n- (c) Issues resolved during the inspection should be noted.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-16",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9990831278323055,
+          "input_tokens": 192,
+          "seconds": 1.1013518000254408,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.0002449391430052888,
+            "clear": 0.9990831278323055,
+            "defer": 0.0005533925839363525,
+            "invalid": 0.00011854044075306072
+          }
+        }
+      },
+      "decision": "clear",
+      "source": {
+        "id": [
+          "osha_1910_1450#49",
+          "stanford_chp#126"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.692,
+        "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- 7.2 Chemical Inventory A.\n- All Hazardous Chemicals A chemical inventory must be maintained for all chemicals stored in the laboratory as required by the California Health and Safety Code - Sec."
+      },
+      "retrieval_seconds": 0.8294106000103056
+    },
+    {
+      "id": "check-03",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8610795091193331,
+          "input_tokens": 197,
+          "seconds": 1.3113711000187322,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.007261720830766458,
+            "flag": 0.13142266106310596,
+            "clear": 0.8610795091193331,
+            "defer": 0.00023610898679445112
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "stanford_chp#137"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.591,
+        "hint": "- Small Spills - cleaned up by lab personnel In the event of a minor spill or release that can be cleaned up by local personnel using readily available equipment (absorbent, available from EH&S in Small Spill Kit):\n- Clean up using absorbent pads.\n- Put the contaminated absorbent pads in a labeled hazardous waste container."
+      },
+      "retrieval_seconds": 0.7323805999476463,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.86, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.861
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.131
+          }
+        ],
+        "evidence": {
+          "hint": "- Small Spills - cleaned up by lab personnel In the event of a minor spill or release that can be cleaned up by local personnel using readily available equipment (absorbent, available from EH&S in Small Spill Kit):\n- Clean up using absorbent pads.\n- Put the contaminated absorbent pads in a labeled hazardous waste container.",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "check-13",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small_with_lookup": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.8545626089011301,
+          "input_tokens": 211,
+          "seconds": 1.181734099984169,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.0007319634194302927,
+            "defer": 0.8545626089011301,
+            "invalid": 0.00452122837801602,
+            "flag": 0.14018419930142378
+          }
+        }
+      },
+      "decision": "defer",
+      "source": {
+        "id": [
+          "osha_1910_1450#48",
+          "osha_1910_1450#49"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.64,
+        "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- (g) Proper protective equipment and handling and storage procedures should be in place before receiving a shipment."
+      },
+      "retrieval_seconds": 0.39694439992308617,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.85, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.855
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.14
+          }
+        ],
+        "evidence": {
+          "hint": "- (h) Open shelves used for chemical storage should be secured to the wall and contain 3/4 -inch lips.\n- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- (g) Proper protective equipment and handling and storage procedures should be in place before receiving a shipment.",
+          "section": [
+            "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+          ],
+          "url": [
+            "https://www.ecfr.gov/current/title-29/section-1910.1450"
+          ]
+        }
+      }
+    }
+  ],
+  "protocol": {
+    "case_order_seed": 624,
+    "target_answered_error": 0.15,
+    "one_sided_confidence": 0.95,
+    "thresholds": [
+      0.995,
+      0.995,
+      0.995
+    ],
+    "policy": "Existing Qwen2.5-1.5B and Qwen2.5-7B Q4_K_M cascade and unchanged grounded_cases.json retrieval corpus",
+    "definition": "A substantive answer is flag or clear. An answer is wrong if it differs from the case key, including either substantive choice on a defer-keyed case.",
+    "sampling": "Forty newly authored, source-checked cases. This is a fixed convenience set with related checks and is not an independent random sample of real lab queries.",
+    "analysis": "One fixed policy, target and confidence level chosen before scoring. Report the one-sided exact binomial bound as a nominal calculation, with no population certification from this sample."
+  },
+  "risk_assessment": {
+    "answered": 8,
+    "wrong": 0,
+    "coverage": 0.2,
+    "wrong_given_answer": 0.0,
+    "one_sided_exact_upper_error": 0.3123439780663678,
+    "nominal_bound_at_or_below_target": false,
+    "prespecified_configuration": false
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "model": ".cache/defer/qwen25-15b-hf",
+  "epochs": 1,
+  "examples": 224,
+  "explicit_abstention_labels": 107,
+  "training_data_sha256": "0bcf22820bc78d9839b5b713af2293d5ee75ef511fd89d97ac0ff4e91a0509c5",
+  "eval_batch_size": 8,
+  "train_microbatch": 4,
+  "note": "Abstention training labels use frozen 1.5B errors on development topics.",
+  "device": "xpu",
+  "runs": {
+    "frozen": {
+      "mean_training_loss": null,
+      "temperature": 3.175894377791084,
+      "test_items": 206,
+      "explicit_abstentions": 5,
+      "accuracy": 0.6747572815533981,
+      "metrics": {
+        "raw": {
+          "ece_including_abstentions_as_nongold": 0.23768302957409793,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 201,
+              "wrong": 62,
+              "coverage": 0.9757281553398058,
+              "wrong_given_answer": 0.30845771144278605
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 179,
+              "wrong": 51,
+              "coverage": 0.8689320388349514,
+              "wrong_given_answer": 0.2849162011173184
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 163,
+              "wrong": 42,
+              "coverage": 0.7912621359223301,
+              "wrong_given_answer": 0.25766871165644173
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 148,
+              "wrong": 36,
+              "coverage": 0.7184466019417476,
+              "wrong_given_answer": 0.24324324324324326
+            }
+          ]
+        },
+        "scaled": {
+          "ece_including_abstentions_as_nongold": 0.07371119330230265,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 201,
+              "wrong": 62,
+              "coverage": 0.9757281553398058,
+              "wrong_given_answer": 0.30845771144278605
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 83,
+              "wrong": 15,
+              "coverage": 0.4029126213592233,
+              "wrong_given_answer": 0.18072289156626506
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 35,
+              "wrong": 1,
+              "coverage": 0.16990291262135923,
+              "wrong_given_answer": 0.02857142857142857
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 3,
+              "wrong": 0,
+              "coverage": 0.014563106796116505,
+              "wrong_given_answer": 0.0
+            }
+          ]
+        }
+      },
+      "empirical_calibration_targets": {
+        "0.1": {
+          "cutoff": 0.8579617142677307,
+          "calibration_answers": 6,
+          "test_answers": 8,
+          "test_errors": 0,
+          "test_error_rate": 0.0
+        },
+        "0.15": {
+          "cutoff": 0.7772238850593567,
+          "calibration_answers": 29,
+          "test_answers": 43,
+          "test_errors": 5,
+          "test_error_rate": 0.11627906976744186
+        },
+        "0.2": {
+          "cutoff": 0.6784464716911316,
+          "calibration_answers": 72,
+          "test_answers": 92,
+          "test_errors": 17,
+          "test_error_rate": 0.18478260869565216
+        }
+      },
+      "seconds": 67.01739109994378
+    },
+    "ordinary": {
+      "mean_training_loss": 1.3333595714612525,
+      "temperature": 0.6842339704372193,
+      "test_items": 206,
+      "explicit_abstentions": 0,
+      "accuracy": 0.6407766990291263,
+      "metrics": {
+        "raw": {
+          "ece_including_abstentions_as_nongold": 0.13323595338654748,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 206,
+              "wrong": 74,
+              "coverage": 1.0,
+              "wrong_given_answer": 0.3592233009708738
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 22,
+              "wrong": 0,
+              "coverage": 0.10679611650485436,
+              "wrong_given_answer": 0.0
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 8,
+              "wrong": 0,
+              "coverage": 0.038834951456310676,
+              "wrong_given_answer": 0.0
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 0,
+              "wrong": 0,
+              "coverage": 0.0,
+              "wrong_given_answer": null
+            }
+          ]
+        },
+        "scaled": {
+          "ece_including_abstentions_as_nongold": 0.06982870530156257,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 206,
+              "wrong": 74,
+              "coverage": 1.0,
+              "wrong_given_answer": 0.3592233009708738
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 69,
+              "wrong": 4,
+              "coverage": 0.33495145631067963,
+              "wrong_given_answer": 0.057971014492753624
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 33,
+              "wrong": 1,
+              "coverage": 0.16019417475728157,
+              "wrong_given_answer": 0.030303030303030304
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 11,
+              "wrong": 0,
+              "coverage": 0.05339805825242718,
+              "wrong_given_answer": 0.0
+            }
+          ]
+        }
+      },
+      "empirical_calibration_targets": {
+        "0.1": {
+          "cutoff": 0.6498950719833374,
+          "calibration_answers": 64,
+          "test_answers": 75,
+          "test_errors": 6,
+          "test_error_rate": 0.08
+        },
+        "0.15": {
+          "cutoff": 0.6190477013587952,
+          "calibration_answers": 77,
+          "test_answers": 85,
+          "test_errors": 10,
+          "test_error_rate": 0.11764705882352941
+        },
+        "0.2": {
+          "cutoff": 0.5437102317810059,
+          "calibration_answers": 96,
+          "test_answers": 110,
+          "test_errors": 24,
+          "test_error_rate": 0.21818181818181817
+        }
+      },
+      "seconds": 215.34421779995319
+    },
+    "abstention": {
+      "mean_training_loss": 1.1874944191553627,
+      "temperature": 2.8074218703629934,
+      "test_items": 206,
+      "explicit_abstentions": 92,
+      "accuracy": 0.4563106796116505,
+      "metrics": {
+        "raw": {
+          "ece_including_abstentions_as_nongold": 0.22003143476051035,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 114,
+              "wrong": 20,
+              "coverage": 0.5533980582524272,
+              "wrong_given_answer": 0.17543859649122806
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 69,
+              "wrong": 5,
+              "coverage": 0.33495145631067963,
+              "wrong_given_answer": 0.07246376811594203
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 43,
+              "wrong": 4,
+              "coverage": 0.2087378640776699,
+              "wrong_given_answer": 0.09302325581395349
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 12,
+              "wrong": 0,
+              "coverage": 0.05825242718446602,
+              "wrong_given_answer": 0.0
+            }
+          ]
+        },
+        "scaled": {
+          "ece_including_abstentions_as_nongold": 0.2255610835205004,
+          "operating_points": [
+            {
+              "cutoff": 0,
+              "answered": 114,
+              "wrong": 20,
+              "coverage": 0.5533980582524272,
+              "wrong_given_answer": 0.17543859649122806
+            },
+            {
+              "cutoff": 0.7,
+              "answered": 0,
+              "wrong": 0,
+              "coverage": 0.0,
+              "wrong_given_answer": null
+            },
+            {
+              "cutoff": 0.8,
+              "answered": 0,
+              "wrong": 0,
+              "coverage": 0.0,
+              "wrong_given_answer": null
+            },
+            {
+              "cutoff": 0.9,
+              "answered": 0,
+              "wrong": 0,
+              "coverage": 0.0,
+              "wrong_given_answer": null
+            }
+          ]
+        }
+      },
+      "empirical_calibration_targets": {
+        "0.1": {
+          "cutoff": 0.40359851717948914,
+          "calibration_answers": 64,
+          "test_answers": 78,
+          "test_errors": 6,
+          "test_error_rate": 0.07692307692307693
+        },
+        "0.15": {
+          "cutoff": 0.3595968186855316,
+          "calibration_answers": 80,
+          "test_answers": 102,
+          "test_errors": 14,
+          "test_error_rate": 0.13725490196078433
+        },
+        "0.2": {
+          "cutoff": 0.3172670006752014,
+          "calibration_answers": 96,
+          "test_answers": 110,
+          "test_errors": 17,
+          "test_error_rate": 0.15454545454545454
+        }
+      },
+      "seconds": 267.2463929000078
+    }
+  }
+}

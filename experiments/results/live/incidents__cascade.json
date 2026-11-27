@@ -1,0 +1,396 @@
+{
+  "mode": "cascade",
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 57.44280620000791,
+  "cases_sha256": "6926541de558469e43fc4d64d7eafdf819c12032aed55e772b663f8c922c7ccc",
+  "retrieval": {
+    "method": "hybrid",
+    "passages": 164,
+    "documents": [
+      {
+        "title": "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)",
+        "url": "https://www.ecfr.gov/current/title-29/section-1910.1450"
+      },
+      {
+        "title": "Stanford University Chemical Hygiene Plan (2024)",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+      }
+    ],
+    "documents_sha256": "a4270fffa8c36b708c1edfa58ee240f7d556db960b00903bc098ac015a8383f4"
+  },
+  "metrics": {
+    "cases": 6,
+    "answered": 4,
+    "wrong_answers": 1,
+    "hazards_flagged": 1,
+    "hazards_cleared": 0,
+    "false_alarms": 1,
+    "ambiguous_deferred": 0,
+    "deferrals": 2,
+    "retrieval_calls": 3,
+    "retrievals_returning_text": 3,
+    "retrieval_topic_matches": 0,
+    "small_model_calls": 6,
+    "large_model_calls": 3,
+    "confusion": {
+      "flag": {
+        "flag": 1,
+        "clear": 0,
+        "defer": 2
+      },
+      "clear": {
+        "flag": 1,
+        "clear": 2,
+        "defer": 0
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 5.581641716669158,
+    "stage_seconds": {
+      "small": {
+        "calls": 6,
+        "first": 0.7168938999529928,
+        "subsequent_mean": 0.7932184600271285
+      },
+      "grounded_retry": {
+        "calls": 3,
+        "first": 1.1791527998866513,
+        "subsequent_mean": 1.4164471499971114
+      },
+      "large": {
+        "calls": 3,
+        "first": 9.593783300020732,
+        "subsequent_mean": 7.6005168500123546
+      }
+    },
+    "mean_input_tokens": 372.8333333333333
+  },
+  "rows": [
+    {
+      "id": "osha-201123692",
+      "expected": "flag",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9775822537441407,
+          "input_tokens": 141,
+          "seconds": 0.7168938999529928,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.011538643534001762,
+            "clear": 0.9775822537441407,
+            "defer": 0.010624221704608946,
+            "invalid": 0.00025488101724859224
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.3704326578740247,
+          "input_tokens": 216,
+          "seconds": 1.1791527998866513,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.3704326578740247,
+            "clear": 0.36288633335843823,
+            "defer": 0.26504046389012803,
+            "invalid": 0.0016405448774089969
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9994838947559719,
+          "input_tokens": 216,
+          "seconds": 9.593783300020732,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9994838947559719,
+            "clear": 0.00044319458052713987,
+            "defer": 3.201575075519374e-05,
+            "invalid": 4.089491274582913e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201123692",
+      "source": {
+        "id": [
+          "osha_1910_1450#34",
+          "osha_1910_1450#49"
+        ],
+        "section": [
+          "OSHA Laboratory Standard, 29 CFR 1910.1450 (incl. Appendix A)"
+        ],
+        "url": [
+          "https://www.ecfr.gov/current/title-29/section-1910.1450"
+        ],
+        "score": 0.686,
+        "hint": "- (k) Chemicals should not be stored in the chemical hood, on the floor, in areas of egress, on the benchtop, or in areas near heat or in direct sunlight.\n- Do not allow laboratory chemicals to come in contact with skin.\n- Lab coats and gloves should be worn when working with hazardous materials in a laboratory."
+      },
+      "retrieval_seconds": 0.40242489997763187
+    },
+    {
+      "id": "osha-201123692-control",
+      "expected": "clear",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.999658976617916,
+          "input_tokens": 136,
+          "seconds": 0.8291568000568077,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 4.535225678141371e-05,
+            "invalid": 9.050944730146191e-05,
+            "flag": 0.00020516167800105236,
+            "clear": 0.999658976617916
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-201123692"
+    },
+    {
+      "id": "osha-114805.015",
+      "expected": "flag",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9982516462542049,
+          "input_tokens": 133,
+          "seconds": 0.8047524000285193,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.0010098687743965782,
+            "defer": 0.9982516462542049,
+            "invalid": 0.0006405528889314365,
+            "flag": 9.79320824669624e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=114805.015",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.998
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-114805.015-control",
+      "expected": "clear",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.784608634241433,
+          "input_tokens": 135,
+          "seconds": 0.7280153000028804,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.175175370472431,
+            "flag": 0.784608634241433,
+            "clear": 0.03966308462313046,
+            "defer": 0.0005529106630053716
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.944155428541965,
+          "input_tokens": 261,
+          "seconds": 1.4777236999943852,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.015864404817168196,
+            "flag": 0.944155428541965,
+            "clear": 0.03943156221808099,
+            "defer": 0.0005486044227856764
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998510777455742,
+          "input_tokens": 261,
+          "seconds": 8.096046600025147,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.290981882919662e-05,
+            "flag": 0.9998510777455742,
+            "clear": 7.142437606260848e-05,
+            "defer": 4.588059533950026e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "osha-114805.015",
+      "source": {
+        "id": [
+          "stanford_chp#128",
+          "stanford_chp#129"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.722,
+        "hint": "- How to properly contain and store the waste in the lab.\n- What to do in an emergency involving the lab waste.\n- 9.0 HAZARDOUS WASTE MANAGEMENT Management of hazardous waste is both a critical compliance and health & safety responsibility of the lab. \uf0d8 Refer to the Chemical Waste Disposal website for guidance on general waste management practices, segregation of waste, accumulation and storage of waste, labeling of waste, and requesting removal of waste. \uf0d8 For compliance with the training and information requirements for hazardous waste regulations, all laboratory personnel are required to know the following:"
+      },
+      "retrieval_seconds": 0.5258514999877661
+    },
+    {
+      "id": "osha-141712.015",
+      "expected": "flag",
+      "topic": "eyewash",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9669873676417858,
+          "input_tokens": 135,
+          "seconds": 0.8058397000422701,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.026581210287413372,
+            "invalid": 0.006015939676809082,
+            "flag": 0.9669873676417858,
+            "clear": 0.0004154823939917571
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8851860229120748,
+          "input_tokens": 232,
+          "seconds": 1.3551705999998376,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.11022721637094833,
+            "invalid": 0.004304628672212314,
+            "flag": 0.8851860229120748,
+            "clear": 0.00028213204476443916
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.7645911958505579,
+          "input_tokens": 232,
+          "seconds": 7.104987099999562,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.7645911958505579,
+            "invalid": 1.1320594776676091e-07,
+            "flag": 0.23540815307012142,
+            "clear": 5.378733726960579e-07
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=141712.015",
+      "source": {
+        "id": [
+          "stanford_chp#136"
+        ],
+        "section": [
+          "Stanford University Chemical Hygiene Plan (2024)"
+        ],
+        "url": [
+          "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+        ],
+        "score": 0.731,
+        "hint": "- Flush contamination from eyes/skin using the nearest emergency eyewash / shower for a minimum of 15 minutes.\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:"
+      },
+      "retrieval_seconds": 0.5571310999803245,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.76, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.765
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.235
+          }
+        ],
+        "evidence": {
+          "hint": "- Flush contamination from eyes/skin using the nearest emergency eyewash / shower for a minimum of 15 minutes.\n- Non-health Threatening Emergencies - no health threats, but spill is too large to be cleaned up by lab personnel.\n- In the event of a spill or release, which may or has impacted the environment (storm drain, soil, air outside the building), or spill or release that cannot be cleaned up by local personnel:",
+          "section": [
+            "Stanford University Chemical Hygiene Plan (2024)"
+          ],
+          "url": [
+            "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf"
+          ]
+        }
+      }
+    },
+    {
+      "id": "osha-141712.015-control",
+      "expected": "clear",
+      "topic": "eyewash",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999230321313991,
+          "input_tokens": 139,
+          "seconds": 0.7983281000051647,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 2.936430579244042e-05,
+            "clear": 0.9999230321313991,
+            "defer": 2.326712559838933e-05,
+            "invalid": 2.4336437210072913e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-141712.015"
+    }
+  ]
+}

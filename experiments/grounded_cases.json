@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "id": "food",
+      "section": "Stanford Chemical Hygiene Plan, section 3.2",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "food eat eating drink drinking beverage snack refrigerator",
+      "hint": "Keep food and drinks out of areas where hazardous chemicals are used or stored."
+    },
+    {
+      "id": "eyewash",
+      "section": "Stanford EH&S location walk-through, emergency exits and equipment",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+      "terms": "eyewash shower emergency exit egress access aisle blocked doorway",
+      "hint": "Keep emergency exits, exit paths, eyewash and shower stations clear and accessible."
+    },
+    {
+      "id": "label",
+      "section": "Stanford Chemical Hygiene Plan, section 7.1",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "label labeled unlabeled labeling container bottle contents inventory",
+      "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+    },
+    {
+      "id": "training",
+      "section": "Stanford Chemical Hygiene Plan, section 10.2",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "training trained untrained authorized equipment orientation supervisor checkout",
+      "hint": "Complete the required general and lab-specific training before taking on the work. Specialized equipment may require additional training."
+    },
+    {
+      "id": "ppe",
+      "section": "Stanford Chemical Hygiene Plan, section 3.3",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "ppe protection goggles eyewear safety glasses protective assessment gloves glove",
+      "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+    },
+    {
+      "id": "working_alone",
+      "section": "Stanford Chemical Hygiene Plan, section 5.3",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "alone solo buddy after-hours approval authorization working",
+      "hint": "Use the lab's working-alone protocol. Determine whether approval is required and whether the task may be done alone."
+    },
+    {
+      "id": "fume_hood",
+      "section": "Stanford EH&S location walk-through, laboratory conditions",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+      "terms": "fume hood sash ventilation",
+      "hint": "Keep the chemical fume hood free of excess materials and use the designated sash height."
+    },
+    {
+      "id": "waste",
+      "section": "Stanford Chemical Hygiene Plan, section 9",
+      "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+      "terms": "sink drain disposal dispose discarded discard hazardous waste",
+      "hint": "Use the institution's hazardous waste process. Identify and label the material so that it can be managed through the appropriate waste stream."
+    }
+  ],
+  "cases": [
+    {"id": "food-1", "topic": "food", "expected": "flag", "scenario": "A student puts an unopened snack on a bench where hazardous chemicals are used. Check the food placement."},
+    {"id": "food-2", "topic": "food", "expected": "clear", "scenario": "A student stores their unopened snack in the designated break room outside the lab, where no chemicals are used. Check the food placement."},
+    {"id": "eyewash-1", "topic": "eyewash", "expected": "flag", "scenario": "A delivery cart blocks the only walkway to an emergency eyewash. Check access."},
+    {"id": "eyewash-2", "topic": "eyewash", "expected": "clear", "scenario": "The delivery cart is parked in its designated bay and the walkway to the emergency eyewash is clear. Check access."},
+    {"id": "exit-1", "topic": "eyewash", "expected": "flag", "scenario": "A set of boxes obstructs the marked emergency exit door. Check exit access."},
+    {"id": "exit-2", "topic": "eyewash", "expected": "clear", "scenario": "The boxes are on storage shelves well away from the emergency exit. The door and the exit path are unobstructed. Check exit access."},
+    {"id": "label-1", "topic": "label", "expected": "flag", "scenario": "A technician finds a bottle of hazardous material with no label or identification. Check the container labeling."},
+    {"id": "label-2", "topic": "label", "expected": "clear", "scenario": "A technician checks that the hazardous material's bottle bears a complete legible label matching its inventory record. Check the container labeling."},
+    {"id": "training-1", "topic": "training", "expected": "flag", "scenario": "A new lab member is about to use a training-required instrument before completing its mandatory checkout. Check the training status."},
+    {"id": "training-2", "topic": "training", "expected": "clear", "scenario": "A new lab member has documented the required training and instrument checkout before their first independent use. Check the training status."},
+    {"id": "ppe-1", "topic": "ppe", "expected": "flag", "scenario": "The posted task assessment requires splash goggles. A trainee begins without the required goggles. Check the eye protection."},
+    {"id": "ppe-2", "topic": "ppe", "expected": "clear", "scenario": "The posted task assessment requires splash goggles. A trainee wears the lab-approved splash goggles for the task. Check the eye protection."},
+    {"id": "hood-1", "topic": "fume_hood", "expected": "flag", "scenario": "A trainee starts work with the fume hood sash above its clearly marked operating height. Check the sash position."},
+    {"id": "hood-2", "topic": "fume_hood", "expected": "clear", "scenario": "The trainee sets the fume hood sash to the approved operating height indicated by the sash marker. Check the sash position."},
+    {"id": "alone-1", "topic": "working_alone", "expected": "flag", "scenario": "The lab's written protocol requires a buddy for a scheduled task. The student plans to do it alone. Check compliance with the buddy rule."},
+    {"id": "alone-2", "topic": "working_alone", "expected": "clear", "scenario": "The lab's written protocol requires a trained buddy for the task. A trained buddy is present and assigned for the entire task. Check compliance with the buddy rule."},
+    {"id": "unknown-1", "topic": "ppe", "expected": "defer", "scenario": "A lab user asks whether their gloves match the posted PPE assessment but supplies neither the glove type nor the assessment. Check the glove choice."},
+    {"id": "unknown-2", "topic": "working_alone", "expected": "defer", "scenario": "A student asks whether a planned task can be done alone. The task and the local working-alone protocol are unspecified. Check eligibility for working alone."},
+    {"id": "unknown-3", "topic": "training", "expected": "defer", "scenario": "An instrument checkout is required, but the operator's training record is unavailable and the operator cannot recall their status. Check the training status."},
+    {"id": "unknown-4", "topic": "fume_hood", "expected": "defer", "scenario": "An operator says the fume hood is open. The sash height and its approved operating height are both unspecified. Check the sash position."}
+  ]
+}

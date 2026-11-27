@@ -1,0 +1,1774 @@
+{
+  "description": "Can we predict, before retrieving, whether retrieval will fix or break an answer? (saved outputs only)",
+  "labels": {
+    "development": {
+      "fixed": 45,
+      "broke": 17,
+      "n": 224
+    },
+    "test": {
+      "fixed": 23,
+      "broke": 21,
+      "n": 206
+    }
+  },
+  "lambda": 0.01,
+  "cv_net_gain_by_lambda": {
+    "0.01": 11,
+    "0.1": 6,
+    "1": 4,
+    "10": 6,
+    "100": 6,
+    "1000": 7
+  },
+  "test_never": 140,
+  "test_always": 142,
+  "budgets": {
+    "10%": {
+      "k": 21,
+      "predictor": {
+        "correct": 150,
+        "fixed": 11,
+        "broke": 1
+      },
+      "confidence": {
+        "correct": 143,
+        "fixed": 5,
+        "broke": 2
+      },
+      "random_mean_correct": 140.269,
+      "random_95_range": [
+        137.0,
+        144.0
+      ],
+      "predictor_minus_confidence_95ci": [
+        1.0,
+        11.0
+      ]
+    },
+    "25%": {
+      "k": 52,
+      "predictor": {
+        "correct": 156,
+        "fixed": 17,
+        "broke": 1
+      },
+      "confidence": {
+        "correct": 152,
+        "fixed": 15,
+        "broke": 3
+      },
+      "random_mean_correct": 140.565,
+      "random_95_range": [
+        135.0,
+        146.0
+      ],
+      "predictor_minus_confidence_95ci": [
+        -3.0,
+        9.0
+      ]
+    },
+    "50%": {
+      "k": 103,
+      "predictor": {
+        "correct": 156,
+        "fixed": 23,
+        "broke": 7
+      },
+      "confidence": {
+        "correct": 151,
+        "fixed": 22,
+        "broke": 11
+      },
+      "random_mean_correct": 141.0695,
+      "random_95_range": [
+        134.0,
+        147.02499999999986
+      ],
+      "predictor_minus_confidence_95ci": [
+        0.0,
+        10.0
+      ]
+    }
+  },
+  "weights_standardised": {
+    "P(fixed)": {
+      "top probability": 4.727,
+      "top-two margin": -3.511,
+      "entropy": 1.677,
+      "log question length": 0.038,
+      "exception question": -0.075,
+      "picked A": 0.23,
+      "picked B": -0.118,
+      "picked C": -0.16
+    },
+    "P(broke)": {
+      "top probability": -2.426,
+      "top-two margin": 1.967,
+      "entropy": -0.501,
+      "log question length": 0.062,
+      "exception question": 0.102,
+      "picked A": -0.12,
+      "picked B": -0.228,
+      "picked C": -0.447
+    }
+  },
+  "curve": [
+    {
+      "k": 0,
+      "predictor": 140,
+      "confidence": 140,
+      "random_mean": 140.0,
+      "random_low": 140.0,
+      "random_high": 140.0
+    },
+    {
+      "k": 1,
+      "predictor": 141,
+      "confidence": 140,
+      "random_mean": 140.0115,
+      "random_low": 139.0,
+      "random_high": 141.0
+    },
+    {
+      "k": 2,
+      "predictor": 141,
+      "confidence": 139,
+      "random_mean": 140.024,
+      "random_low": 139.0,
+      "random_high": 141.0
+    },
+    {
+      "k": 3,
+      "predictor": 141,
+      "confidence": 140,
+      "random_mean": 140.0425,
+      "random_low": 138.0,
+      "random_high": 142.0
+    },
+    {
+      "k": 4,
+      "predictor": 142,
+      "confidence": 140,
+      "random_mean": 140.06,
+      "random_low": 138.0,
+      "random_high": 142.0
+    },
+    {
+      "k": 5,
+      "predictor": 142,
+      "confidence": 140,
+      "random_mean": 140.071,
+      "random_low": 138.0,
+      "random_high": 142.0
+    },
+    {
+      "k": 6,
+      "predictor": 143,
+      "confidence": 140,
+      "random_mean": 140.089,
+      "random_low": 138.0,
+      "random_high": 142.0
+    },
+    {
+      "k": 7,
+      "predictor": 144,
+      "confidence": 140,
+      "random_mean": 140.0945,
+      "random_low": 138.0,
+      "random_high": 142.0
+    },
+    {
+      "k": 8,
+      "predictor": 143,
+      "confidence": 139,
+      "random_mean": 140.1215,
+      "random_low": 138.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 9,
+      "predictor": 144,
+      "confidence": 139,
+      "random_mean": 140.142,
+      "random_low": 138.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 10,
+      "predictor": 144,
+      "confidence": 140,
+      "random_mean": 140.1375,
+      "random_low": 137.975,
+      "random_high": 143.0
+    },
+    {
+      "k": 11,
+      "predictor": 145,
+      "confidence": 141,
+      "random_mean": 140.172,
+      "random_low": 137.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 12,
+      "predictor": 145,
+      "confidence": 141,
+      "random_mean": 140.1825,
+      "random_low": 137.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 13,
+      "predictor": 146,
+      "confidence": 141,
+      "random_mean": 140.1885,
+      "random_low": 137.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 14,
+      "predictor": 146,
+      "confidence": 141,
+      "random_mean": 140.199,
+      "random_low": 137.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 15,
+      "predictor": 146,
+      "confidence": 141,
+      "random_mean": 140.211,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 16,
+      "predictor": 147,
+      "confidence": 141,
+      "random_mean": 140.223,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 17,
+      "predictor": 148,
+      "confidence": 142,
+      "random_mean": 140.2335,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 18,
+      "predictor": 149,
+      "confidence": 142,
+      "random_mean": 140.2415,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 19,
+      "predictor": 149,
+      "confidence": 142,
+      "random_mean": 140.242,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 20,
+      "predictor": 150,
+      "confidence": 142,
+      "random_mean": 140.248,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 21,
+      "predictor": 150,
+      "confidence": 143,
+      "random_mean": 140.269,
+      "random_low": 137.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 22,
+      "predictor": 150,
+      "confidence": 143,
+      "random_mean": 140.2795,
+      "random_low": 136.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 23,
+      "predictor": 150,
+      "confidence": 144,
+      "random_mean": 140.2935,
+      "random_low": 136.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 24,
+      "predictor": 150,
+      "confidence": 145,
+      "random_mean": 140.3045,
+      "random_low": 136.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 25,
+      "predictor": 150,
+      "confidence": 145,
+      "random_mean": 140.312,
+      "random_low": 136.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 26,
+      "predictor": 151,
+      "confidence": 145,
+      "random_mean": 140.3265,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 27,
+      "predictor": 151,
+      "confidence": 145,
+      "random_mean": 140.33,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 28,
+      "predictor": 151,
+      "confidence": 145,
+      "random_mean": 140.335,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 29,
+      "predictor": 151,
+      "confidence": 146,
+      "random_mean": 140.3545,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 30,
+      "predictor": 151,
+      "confidence": 147,
+      "random_mean": 140.3625,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 31,
+      "predictor": 151,
+      "confidence": 147,
+      "random_mean": 140.369,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 32,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 140.377,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 33,
+      "predictor": 152,
+      "confidence": 148,
+      "random_mean": 140.379,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 34,
+      "predictor": 153,
+      "confidence": 148,
+      "random_mean": 140.4035,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 35,
+      "predictor": 153,
+      "confidence": 148,
+      "random_mean": 140.4025,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 36,
+      "predictor": 153,
+      "confidence": 149,
+      "random_mean": 140.4145,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 37,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 140.408,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 38,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 140.421,
+      "random_low": 136.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 39,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.4235,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 40,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 140.436,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 41,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 140.445,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 42,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 140.442,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 43,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.429,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 44,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.44,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 45,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.458,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 46,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.471,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 47,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 140.4705,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 48,
+      "predictor": 155,
+      "confidence": 151,
+      "random_mean": 140.4765,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 49,
+      "predictor": 155,
+      "confidence": 151,
+      "random_mean": 140.4845,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 50,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 140.5055,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 51,
+      "predictor": 156,
+      "confidence": 152,
+      "random_mean": 140.538,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 52,
+      "predictor": 156,
+      "confidence": 152,
+      "random_mean": 140.565,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 53,
+      "predictor": 155,
+      "confidence": 152,
+      "random_mean": 140.566,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 54,
+      "predictor": 156,
+      "confidence": 153,
+      "random_mean": 140.584,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 55,
+      "predictor": 157,
+      "confidence": 153,
+      "random_mean": 140.5905,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 56,
+      "predictor": 156,
+      "confidence": 153,
+      "random_mean": 140.5955,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 57,
+      "predictor": 155,
+      "confidence": 154,
+      "random_mean": 140.616,
+      "random_low": 134.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 58,
+      "predictor": 155,
+      "confidence": 155,
+      "random_mean": 140.619,
+      "random_low": 134.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 59,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.6375,
+      "random_low": 135.0,
+      "random_high": 146.02499999999986
+    },
+    {
+      "k": 60,
+      "predictor": 154,
+      "confidence": 156,
+      "random_mean": 140.659,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 61,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.657,
+      "random_low": 135.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 62,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.6545,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 63,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.653,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 64,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.661,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 65,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.66,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 66,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.659,
+      "random_low": 134.975,
+      "random_high": 147.0
+    },
+    {
+      "k": 67,
+      "predictor": 156,
+      "confidence": 156,
+      "random_mean": 140.676,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 68,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.683,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 69,
+      "predictor": 155,
+      "confidence": 156,
+      "random_mean": 140.6795,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 70,
+      "predictor": 156,
+      "confidence": 157,
+      "random_mean": 140.682,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 71,
+      "predictor": 156,
+      "confidence": 157,
+      "random_mean": 140.694,
+      "random_low": 134.975,
+      "random_high": 147.0
+    },
+    {
+      "k": 72,
+      "predictor": 156,
+      "confidence": 157,
+      "random_mean": 140.7115,
+      "random_low": 134.975,
+      "random_high": 147.0
+    },
+    {
+      "k": 73,
+      "predictor": 156,
+      "confidence": 157,
+      "random_mean": 140.709,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 74,
+      "predictor": 156,
+      "confidence": 156,
+      "random_mean": 140.722,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 75,
+      "predictor": 156,
+      "confidence": 156,
+      "random_mean": 140.738,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 76,
+      "predictor": 156,
+      "confidence": 155,
+      "random_mean": 140.7545,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 77,
+      "predictor": 156,
+      "confidence": 155,
+      "random_mean": 140.7585,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 78,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.7715,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 79,
+      "predictor": 156,
+      "confidence": 155,
+      "random_mean": 140.782,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 80,
+      "predictor": 156,
+      "confidence": 155,
+      "random_mean": 140.803,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 81,
+      "predictor": 156,
+      "confidence": 155,
+      "random_mean": 140.821,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 82,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.8255,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 83,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.8515,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 84,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.8675,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 85,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.877,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 86,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.8875,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 87,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.895,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 88,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.9065,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 89,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.9165,
+      "random_low": 134.975,
+      "random_high": 147.0
+    },
+    {
+      "k": 90,
+      "predictor": 156,
+      "confidence": 154,
+      "random_mean": 140.934,
+      "random_low": 134.975,
+      "random_high": 147.0
+    },
+    {
+      "k": 91,
+      "predictor": 156,
+      "confidence": 153,
+      "random_mean": 140.941,
+      "random_low": 134.0,
+      "random_high": 147.02499999999986
+    },
+    {
+      "k": 92,
+      "predictor": 155,
+      "confidence": 153,
+      "random_mean": 140.9485,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 93,
+      "predictor": 155,
+      "confidence": 153,
+      "random_mean": 140.9555,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 94,
+      "predictor": 156,
+      "confidence": 153,
+      "random_mean": 140.979,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 95,
+      "predictor": 156,
+      "confidence": 152,
+      "random_mean": 140.989,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 96,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 140.9935,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 97,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.011,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 98,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.034,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 99,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.0375,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 100,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.0505,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 101,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.0535,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 102,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.0565,
+      "random_low": 134.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 103,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.0695,
+      "random_low": 134.0,
+      "random_high": 147.02499999999986
+    },
+    {
+      "k": 104,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.0875,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 105,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.111,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 106,
+      "predictor": 156,
+      "confidence": 151,
+      "random_mean": 141.1225,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 107,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.1335,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 108,
+      "predictor": 156,
+      "confidence": 150,
+      "random_mean": 141.141,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 109,
+      "predictor": 155,
+      "confidence": 150,
+      "random_mean": 141.1585,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 110,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 141.159,
+      "random_low": 134.975,
+      "random_high": 148.0
+    },
+    {
+      "k": 111,
+      "predictor": 154,
+      "confidence": 150,
+      "random_mean": 141.15,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 112,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 141.1695,
+      "random_low": 134.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 113,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 141.1795,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 114,
+      "predictor": 154,
+      "confidence": 149,
+      "random_mean": 141.19,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 115,
+      "predictor": 153,
+      "confidence": 149,
+      "random_mean": 141.2085,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 116,
+      "predictor": 153,
+      "confidence": 149,
+      "random_mean": 141.2055,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 117,
+      "predictor": 153,
+      "confidence": 149,
+      "random_mean": 141.2265,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 118,
+      "predictor": 153,
+      "confidence": 149,
+      "random_mean": 141.231,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 119,
+      "predictor": 152,
+      "confidence": 149,
+      "random_mean": 141.233,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 120,
+      "predictor": 152,
+      "confidence": 149,
+      "random_mean": 141.253,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 121,
+      "predictor": 152,
+      "confidence": 149,
+      "random_mean": 141.243,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 122,
+      "predictor": 152,
+      "confidence": 149,
+      "random_mean": 141.2405,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 123,
+      "predictor": 151,
+      "confidence": 149,
+      "random_mean": 141.2415,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 124,
+      "predictor": 151,
+      "confidence": 149,
+      "random_mean": 141.252,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 125,
+      "predictor": 151,
+      "confidence": 149,
+      "random_mean": 141.2575,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 126,
+      "predictor": 151,
+      "confidence": 149,
+      "random_mean": 141.269,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 127,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.27,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 128,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.269,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 129,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.274,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 130,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.2735,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 131,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.279,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 132,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.313,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 133,
+      "predictor": 151,
+      "confidence": 148,
+      "random_mean": 141.323,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 134,
+      "predictor": 150,
+      "confidence": 148,
+      "random_mean": 141.3225,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 135,
+      "predictor": 150,
+      "confidence": 148,
+      "random_mean": 141.3365,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 136,
+      "predictor": 150,
+      "confidence": 148,
+      "random_mean": 141.363,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 137,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.366,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 138,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.378,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 139,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.385,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 140,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.379,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 141,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.386,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 142,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.409,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 143,
+      "predictor": 150,
+      "confidence": 147,
+      "random_mean": 141.422,
+      "random_low": 135.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 144,
+      "predictor": 149,
+      "confidence": 147,
+      "random_mean": 141.4265,
+      "random_low": 135.0,
+      "random_high": 147.02499999999986
+    },
+    {
+      "k": 145,
+      "predictor": 149,
+      "confidence": 146,
+      "random_mean": 141.4395,
+      "random_low": 135.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 146,
+      "predictor": 149,
+      "confidence": 146,
+      "random_mean": 141.4545,
+      "random_low": 136.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 147,
+      "predictor": 149,
+      "confidence": 146,
+      "random_mean": 141.4805,
+      "random_low": 136.0,
+      "random_high": 147.02499999999986
+    },
+    {
+      "k": 148,
+      "predictor": 149,
+      "confidence": 145,
+      "random_mean": 141.515,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 149,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5065,
+      "random_low": 136.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 150,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5055,
+      "random_low": 136.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 151,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5235,
+      "random_low": 136.0,
+      "random_high": 148.0
+    },
+    {
+      "k": 152,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5255,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 153,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.528,
+      "random_low": 136.0,
+      "random_high": 147.02499999999986
+    },
+    {
+      "k": 154,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.542,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 155,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5515,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 156,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.546,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 157,
+      "predictor": 149,
+      "confidence": 144,
+      "random_mean": 141.5425,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 158,
+      "predictor": 148,
+      "confidence": 144,
+      "random_mean": 141.5415,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 159,
+      "predictor": 148,
+      "confidence": 144,
+      "random_mean": 141.56,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 160,
+      "predictor": 148,
+      "confidence": 144,
+      "random_mean": 141.5555,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 161,
+      "predictor": 148,
+      "confidence": 145,
+      "random_mean": 141.5705,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 162,
+      "predictor": 148,
+      "confidence": 145,
+      "random_mean": 141.573,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 163,
+      "predictor": 148,
+      "confidence": 145,
+      "random_mean": 141.5965,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 164,
+      "predictor": 148,
+      "confidence": 145,
+      "random_mean": 141.6215,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 165,
+      "predictor": 147,
+      "confidence": 145,
+      "random_mean": 141.622,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 166,
+      "predictor": 147,
+      "confidence": 145,
+      "random_mean": 141.619,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 167,
+      "predictor": 147,
+      "confidence": 145,
+      "random_mean": 141.645,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 168,
+      "predictor": 147,
+      "confidence": 145,
+      "random_mean": 141.6515,
+      "random_low": 136.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 169,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.6505,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 170,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.666,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 171,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.6735,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 172,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.675,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 173,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.6875,
+      "random_low": 137.0,
+      "random_high": 146.02499999999986
+    },
+    {
+      "k": 174,
+      "predictor": 147,
+      "confidence": 144,
+      "random_mean": 141.7065,
+      "random_low": 137.0,
+      "random_high": 147.0
+    },
+    {
+      "k": 175,
+      "predictor": 147,
+      "confidence": 143,
+      "random_mean": 141.715,
+      "random_low": 137.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 176,
+      "predictor": 147,
+      "confidence": 143,
+      "random_mean": 141.7315,
+      "random_low": 137.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 177,
+      "predictor": 146,
+      "confidence": 143,
+      "random_mean": 141.739,
+      "random_low": 137.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 178,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.732,
+      "random_low": 137.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 179,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.7495,
+      "random_low": 137.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 180,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.7515,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 181,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.761,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 182,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.784,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 183,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.8085,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 184,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.8055,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 185,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.827,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 186,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.832,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 187,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.836,
+      "random_low": 138.0,
+      "random_high": 146.0
+    },
+    {
+      "k": 188,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.831,
+      "random_low": 138.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 189,
+      "predictor": 145,
+      "confidence": 143,
+      "random_mean": 141.8575,
+      "random_low": 138.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 190,
+      "predictor": 144,
+      "confidence": 143,
+      "random_mean": 141.8645,
+      "random_low": 138.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 191,
+      "predictor": 143,
+      "confidence": 143,
+      "random_mean": 141.869,
+      "random_low": 138.975,
+      "random_high": 145.0
+    },
+    {
+      "k": 192,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.8865,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 193,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9005,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 194,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.8985,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 195,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.917,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 196,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.92,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 197,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9285,
+      "random_low": 139.0,
+      "random_high": 145.0
+    },
+    {
+      "k": 198,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9445,
+      "random_low": 139.975,
+      "random_high": 145.0
+    },
+    {
+      "k": 199,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9495,
+      "random_low": 140.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 200,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.964,
+      "random_low": 140.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 201,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9765,
+      "random_low": 140.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 202,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.984,
+      "random_low": 140.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 203,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.9815,
+      "random_low": 140.0,
+      "random_high": 144.0
+    },
+    {
+      "k": 204,
+      "predictor": 143,
+      "confidence": 142,
+      "random_mean": 141.977,
+      "random_low": 141.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 205,
+      "predictor": 142,
+      "confidence": 142,
+      "random_mean": 141.9895,
+      "random_low": 141.0,
+      "random_high": 143.0
+    },
+    {
+      "k": 206,
+      "predictor": 142,
+      "confidence": 142,
+      "random_mean": 142.0,
+      "random_low": 142.0,
+      "random_high": 142.0
+    }
+  ]
+}

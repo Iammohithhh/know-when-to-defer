@@ -1,0 +1,5660 @@
+{
+  "mode": "large",
+  "small": null,
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 847.1856526000047,
+  "cases_sha256": "0adbd4c8013401524115b6665faf2fb0f3e3cd970238e40917b8b3a2a0d572ae",
+  "retrieval": {
+    "method": "keyword notes",
+    "source_file_sha256": "674df373d0d00f39bf9dceaf152b1d0849d91b8fdf31641ddec26f5a514a3f2e"
+  },
+  "metrics": {
+    "cases": 169,
+    "answered": 66,
+    "wrong_answers": 1,
+    "hazards_flagged": 65,
+    "hazards_cleared": 1,
+    "false_alarms": 0,
+    "ambiguous_deferred": 0,
+    "deferrals": 103,
+    "retrieval_calls": 0,
+    "retrievals_returning_text": 0,
+    "retrieval_topic_matches": null,
+    "small_model_calls": 0,
+    "large_model_calls": 169,
+    "confusion": {
+      "flag": {
+        "flag": 65,
+        "clear": 1,
+        "defer": 103
+      },
+      "clear": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 4.92712103431981,
+    "stage_seconds": {
+      "large": {
+        "calls": 169,
+        "first": 6.538218100002268,
+        "subsequent_mean": 4.917531170833605
+      }
+    },
+    "mean_input_tokens": 142.66863905325442
+  },
+  "rows": [
+    {
+      "id": "CSL00002",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999456310577906,
+          "input_tokens": 143,
+          "seconds": 6.538218100002268,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999456310577906,
+            "clear": 2.512023140924459e-07,
+            "defer": 5.411438832513187e-05,
+            "invalid": 3.35157024311724e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00003",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.99984790872112,
+          "input_tokens": 143,
+          "seconds": 5.1352052000002,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.99984790872112,
+            "invalid": 2.624767297739732e-09,
+            "flag": 9.012203799412061e-05,
+            "clear": 6.196661611861063e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00004",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9840080158847367,
+          "input_tokens": 136,
+          "seconds": 4.128232899995055,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.007967982326374e-07,
+            "defer": 0.9840080158847367,
+            "invalid": 1.1523559531980625e-05,
+            "flag": 0.015980359758933048
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.984
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.016
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00005",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9971950704003845,
+          "input_tokens": 141,
+          "seconds": 4.092566899998928,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0008017689644505375,
+            "flag": 0.9971950704003845,
+            "clear": 0.0014419968677588692,
+            "defer": 0.000561163767406152
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00006",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9996772541443976,
+          "input_tokens": 137,
+          "seconds": 3.8087934000068344,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9996772541443976,
+            "invalid": 3.241121026552957e-09,
+            "flag": 0.00031805748362970124,
+            "clear": 4.685130851693625e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00007",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999043224006069,
+          "input_tokens": 141,
+          "seconds": 4.158089399992605,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999043224006069,
+            "clear": 1.3914754714019398e-06,
+            "defer": 9.421778532023417e-05,
+            "invalid": 6.833860140562798e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00008",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9955557437880989,
+          "input_tokens": 139,
+          "seconds": 4.279960400002892,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0007058244031635227,
+            "flag": 0.9955557437880989,
+            "clear": 0.0032574923217891416,
+            "defer": 0.0004809394869485794
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00009",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9815592165991058,
+          "input_tokens": 132,
+          "seconds": 3.9171972000040114,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.3182556196678145e-07,
+            "defer": 0.9815592165991058,
+            "invalid": 1.1575186574779474e-05,
+            "flag": 0.01842887638875748
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.982
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.018
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00010",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999696717548735,
+          "input_tokens": 143,
+          "seconds": 3.972778399998788,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999696717548735,
+            "clear": 1.902001268118408e-07,
+            "defer": 3.0115551265136697e-05,
+            "invalid": 2.2493734533226286e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00011",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999206411312281,
+          "input_tokens": 140,
+          "seconds": 4.455708099994808,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999206411312281,
+            "invalid": 3.69738125042816e-09,
+            "flag": 7.472863525054496e-05,
+            "clear": 4.6265361402449915e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00012",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998670786492673,
+          "input_tokens": 151,
+          "seconds": 4.015079600008903,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.6168844562889383e-05,
+            "defer": 0.9998670786492673,
+            "invalid": 3.941874475434622e-05,
+            "flag": 7.733376141555693e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00014",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9991868769430498,
+          "input_tokens": 139,
+          "seconds": 3.794034999998985,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.35010722145007e-05,
+            "flag": 0.9991868769430498,
+            "clear": 1.8742069680020212e-05,
+            "defer": 0.0007608799150556168
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00015",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998688501552989,
+          "input_tokens": 145,
+          "seconds": 3.9003546000021743,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998688501552989,
+            "invalid": 2.910123545714942e-08,
+            "flag": 7.77652146600902e-05,
+            "clear": 5.335552880560403e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00016",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996139083414746,
+          "input_tokens": 134,
+          "seconds": 3.6144580999971367,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9996139083414746,
+            "clear": 2.517510585638517e-07,
+            "defer": 0.00038580559000463507,
+            "invalid": 3.431746227810112e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00017",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999104360334176,
+          "input_tokens": 137,
+          "seconds": 4.304236399999354,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00016951274497906108,
+            "flag": 0.999104360334176,
+            "clear": 0.00034750723205604,
+            "defer": 0.00037861968878890467
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00018",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9946649361136378,
+          "input_tokens": 134,
+          "seconds": 4.853728200003388,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.6721515298053692e-08,
+            "defer": 0.9946649361136378,
+            "invalid": 3.6683407894752894e-06,
+            "flag": 0.00533136882405723
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.995
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00019",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999064064314132,
+          "input_tokens": 136,
+          "seconds": 4.305710900007398,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999064064314132,
+            "clear": 5.523992282245681e-07,
+            "defer": 9.302160853223234e-05,
+            "invalid": 1.9560826399859746e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00020",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998053911893873,
+          "input_tokens": 150,
+          "seconds": 4.432324700013851,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998053911893873,
+            "invalid": 1.2697484225081554e-08,
+            "flag": 0.00017614966387740635,
+            "clear": 1.8446449251263773e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00021",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9988998751278313,
+          "input_tokens": 135,
+          "seconds": 3.8279785999911837,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.1462846302429183e-07,
+            "defer": 0.9988998751278313,
+            "invalid": 1.4195460752284142e-05,
+            "flag": 0.0010855147829532846
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00022",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9268856130191092,
+          "input_tokens": 132,
+          "seconds": 3.719279799988726,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0004984168579431887,
+            "flag": 0.9268856130191092,
+            "clear": 0.07099900671470365,
+            "defer": 0.0016169634082439318
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.927
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.071
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00023",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999614173514081,
+          "input_tokens": 146,
+          "seconds": 4.421325300005265,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999614173514081,
+            "invalid": 3.796088600864695e-10,
+            "flag": 3.732216066672827e-05,
+            "clear": 1.2601083162929348e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00024",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999730606461517,
+          "input_tokens": 142,
+          "seconds": 4.383870000005118,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999730606461517,
+            "clear": 2.755301661672336e-07,
+            "defer": 2.6648847031414978e-05,
+            "invalid": 1.497665081869438e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00025",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998226947216514,
+          "input_tokens": 134,
+          "seconds": 3.855354500003159,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 2.4575783835280857e-06,
+            "flag": 0.9998226947216514,
+            "clear": 5.9844528974293884e-05,
+            "defer": 0.00011500317099070534
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00026",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999649519615507,
+          "input_tokens": 161,
+          "seconds": 4.6046732000104384,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.579170535568778e-06,
+            "defer": 0.9999649519615507,
+            "invalid": 1.1257121729203538e-06,
+            "flag": 3.134315574105985e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00027",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9931812397550799,
+          "input_tokens": 145,
+          "seconds": 4.183880700002192,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9931812397550799,
+            "clear": 5.637676556949003e-05,
+            "defer": 0.006762316002340009,
+            "invalid": 6.747701073867246e-08
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.993
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00028",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9960103838727619,
+          "input_tokens": 136,
+          "seconds": 4.010813600005349,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9960103838727619,
+            "invalid": 3.513749882141464e-07,
+            "flag": 0.0009908889809022146,
+            "clear": 0.0029983757713476747
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.996
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00030",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.997582501172251,
+          "input_tokens": 142,
+          "seconds": 4.307529400000931,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.920586373914017e-06,
+            "defer": 0.997582501172251,
+            "invalid": 6.36667526222857e-05,
+            "flag": 0.0023469114887528205
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.998
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.002
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00031",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9975095214957574,
+          "input_tokens": 141,
+          "seconds": 4.360462599986931,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0004187106164695086,
+            "flag": 0.9975095214957574,
+            "clear": 0.0014597220020846316,
+            "defer": 0.0006120458856883306
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00032",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.998592086836552,
+          "input_tokens": 142,
+          "seconds": 5.314183700000285,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.998592086836552,
+            "invalid": 2.456313229069084e-07,
+            "flag": 0.00041089616571078993,
+            "clear": 0.000996771366414433
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00033",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9989993642879561,
+          "input_tokens": 145,
+          "seconds": 5.221524699998554,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9989993642879561,
+            "clear": 2.2116152610096455e-06,
+            "defer": 0.000998201684063861,
+            "invalid": 2.2241271896311021e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00034",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999151606005121,
+          "input_tokens": 140,
+          "seconds": 4.388799599997583,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 5.282872859680616e-05,
+            "flag": 0.999151606005121,
+            "clear": 0.0001370189325130006,
+            "defer": 0.0006585463337692226
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00035",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9968739360706859,
+          "input_tokens": 138,
+          "seconds": 4.26960909999616,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.0053157598255991e-07,
+            "defer": 0.9968739360706859,
+            "invalid": 1.2042375140140832e-05,
+            "flag": 0.0031139210225981403
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.997
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00036",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999058727075845,
+          "input_tokens": 140,
+          "seconds": 5.715520199999446,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999058727075845,
+            "clear": 1.176901629259793e-07,
+            "defer": 9.398567799513836e-05,
+            "invalid": 2.3924257362614463e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00037",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9970468529097091,
+          "input_tokens": 134,
+          "seconds": 8.385136400000192,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9970468529097091,
+            "invalid": 1.6340104400169764e-09,
+            "flag": 0.0029528661601168206,
+            "clear": 2.7929616363616793e-07
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.997
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00038",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9967841893878675,
+          "input_tokens": 136,
+          "seconds": 6.240383299998939,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.9654842688442366e-06,
+            "defer": 0.9967841893878675,
+            "invalid": 6.387352734521587e-06,
+            "flag": 0.0032074577751292676
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.997
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00039",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.6462558088027115,
+          "input_tokens": 160,
+          "seconds": 4.94488039999851,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.019936989845679317,
+            "flag": 0.3317312978841841,
+            "clear": 0.6462558088027115,
+            "defer": 0.0020759034674251186
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.65, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.646
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.332
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00040",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.999863112876143,
+          "input_tokens": 137,
+          "seconds": 4.654879199995776,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.999863112876143,
+            "invalid": 2.714612629114182e-09,
+            "flag": 0.0001345336968024325,
+            "clear": 2.350712442122168e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00041",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999544022674716,
+          "input_tokens": 131,
+          "seconds": 4.943834600009723,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.999544022674716,
+            "clear": 3.5428861387133415e-08,
+            "defer": 0.0004559371833787258,
+            "invalid": 4.71304379751031e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00042",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9997421749650199,
+          "input_tokens": 141,
+          "seconds": 4.588600100003532,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 5.31101536326037e-06,
+            "flag": 0.9997421749650199,
+            "clear": 4.213621378545592e-06,
+            "defer": 0.0002483003982381077
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00043",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997707125747183,
+          "input_tokens": 150,
+          "seconds": 5.723091299994849,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.290210726532369e-08,
+            "defer": 0.9997707125747183,
+            "invalid": 5.055728088098735e-06,
+            "flag": 0.00022419879508631268
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00044",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9982663342797362,
+          "input_tokens": 133,
+          "seconds": 5.085477000000537,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9982663342797362,
+            "clear": 2.6808948067546668e-05,
+            "defer": 0.0017064695290457074,
+            "invalid": 3.872431506491178e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00045",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999198462988219,
+          "input_tokens": 168,
+          "seconds": 7.119093499990413,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999198462988219,
+            "invalid": 1.6004282526381824e-09,
+            "flag": 2.624781252672971e-05,
+            "clear": 5.3904288223231805e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00046",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999691427111891,
+          "input_tokens": 158,
+          "seconds": 8.797938200004864,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.608526791912346e-07,
+            "defer": 0.9999691427111891,
+            "invalid": 6.59180052825599e-06,
+            "flag": 2.380463560365322e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00049",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9855210714082222,
+          "input_tokens": 143,
+          "seconds": 4.690163200008101,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.008228174038303438,
+            "flag": 0.9855210714082222,
+            "clear": 0.004091742767776714,
+            "defer": 0.00215901178569757
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.986
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.004
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00051",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998608796747535,
+          "input_tokens": 133,
+          "seconds": 4.745044799987227,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998608796747535,
+            "invalid": 1.0659612309529067e-08,
+            "flag": 0.00011037830515518726,
+            "clear": 2.8731360478973785e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00052",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9974548290341955,
+          "input_tokens": 152,
+          "seconds": 5.7757110000093235,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9974548290341955,
+            "clear": 2.6841660976128633e-06,
+            "defer": 0.0025422908848056103,
+            "invalid": 1.9591490140845557e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00053",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996581040166349,
+          "input_tokens": 131,
+          "seconds": 5.123710500003654,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 2.5777116629423337e-05,
+            "flag": 0.9996581040166349,
+            "clear": 2.680692560494352e-05,
+            "defer": 0.0002893119411308686
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00055",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9891078494604066,
+          "input_tokens": 133,
+          "seconds": 4.129263399998308,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.0767813419724078e-08,
+            "defer": 0.9891078494604066,
+            "invalid": 4.11696486989815e-06,
+            "flag": 0.010888022806910114
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.989
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.011
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00056",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998497227053987,
+          "input_tokens": 132,
+          "seconds": 3.9922534999932395,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998497227053987,
+            "clear": 1.222082592404504e-07,
+            "defer": 0.0001501384365999982,
+            "invalid": 1.6649742039203382e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00057",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.999839633249722,
+          "input_tokens": 138,
+          "seconds": 4.77074380000704,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.999839633249722,
+            "invalid": 3.667093559438594e-09,
+            "flag": 0.00015666177654826793,
+            "clear": 3.7013066362227688e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00059",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.795296303263627,
+          "input_tokens": 132,
+          "seconds": 4.259560999998939,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.7178150040807296e-08,
+            "defer": 0.795296303263627,
+            "invalid": 1.2441675805600383e-05,
+            "flag": 0.20469123788241736
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.80, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.795
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.205
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00060",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8287348576883671,
+          "input_tokens": 150,
+          "seconds": 5.191000300008454,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.11184730741356119,
+            "flag": 0.8287348576883671,
+            "clear": 0.0570051980491582,
+            "defer": 0.0024126368489134544
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.83, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.829
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.057
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00061",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9996487705235619,
+          "input_tokens": 131,
+          "seconds": 3.862600599997677,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9996487705235619,
+            "invalid": 2.672504009341454e-09,
+            "flag": 0.0003496184663712683,
+            "clear": 1.6083375628591172e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00062",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999935107708778,
+          "input_tokens": 134,
+          "seconds": 4.01073069999984,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.999935107708778,
+            "clear": 2.874572846504883e-08,
+            "defer": 6.48569910118974e-05,
+            "invalid": 6.5544816178938316e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00063",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9989937626987602,
+          "input_tokens": 139,
+          "seconds": 4.142384099992341,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00020297074564051292,
+            "flag": 0.9989937626987602,
+            "clear": 0.00046571013603469543,
+            "defer": 0.0003375564195644709
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00064",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9992766164180722,
+          "input_tokens": 143,
+          "seconds": 4.28957249999803,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 9.278383394930562e-07,
+            "defer": 0.9992766164180722,
+            "invalid": 3.6039230441589223e-05,
+            "flag": 0.00068641651314659
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00065",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999913432570975,
+          "input_tokens": 136,
+          "seconds": 4.4886429000034695,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999913432570975,
+            "clear": 2.9165873400611598e-08,
+            "defer": 8.625047324216155e-06,
+            "invalid": 2.52970478113796e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00066",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.99949795958843,
+          "input_tokens": 133,
+          "seconds": 4.094972399994731,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.99949795958843,
+            "invalid": 4.932186723215126e-08,
+            "flag": 0.0002728950307247947,
+            "clear": 0.00022909605897791777
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00067",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9908288191449725,
+          "input_tokens": 142,
+          "seconds": 4.48309939999308,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.4722171065220743e-07,
+            "defer": 0.9908288191449725,
+            "invalid": 1.2546498142510785e-05,
+            "flag": 0.009158487135174559
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.991
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.009
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00068",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998452548000654,
+          "input_tokens": 133,
+          "seconds": 4.264514099995722,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.94378682289116e-06,
+            "flag": 0.9998452548000654,
+            "clear": 7.090491027687033e-05,
+            "defer": 7.989650283471744e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00069",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998988138751712,
+          "input_tokens": 131,
+          "seconds": 4.841969600005541,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998988138751712,
+            "invalid": 1.5433881164059946e-09,
+            "flag": 0.00010005301537334402,
+            "clear": 1.1315660672907095e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00070",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996922580294827,
+          "input_tokens": 137,
+          "seconds": 4.230917699998827,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9996922580294827,
+            "clear": 4.403536950396498e-07,
+            "defer": 0.0003072504139687363,
+            "invalid": 5.1202853701817805e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00071",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996777520421916,
+          "input_tokens": 133,
+          "seconds": 3.899746700000833,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.423471434103148e-05,
+            "flag": 0.9996777520421916,
+            "clear": 0.00021853674237809294,
+            "defer": 6.947650108931792e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00072",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9739125610380887,
+          "input_tokens": 137,
+          "seconds": 3.9904103000008035,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.232927857025506e-08,
+            "defer": 0.9739125610380887,
+            "invalid": 6.8660764343146025e-06,
+            "flag": 0.026080530556198574
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.974
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.026
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00073",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9975636519268659,
+          "input_tokens": 144,
+          "seconds": 4.246797100000549,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9975636519268659,
+            "clear": 2.4972431343132166e-05,
+            "defer": 0.0024107748765663786,
+            "invalid": 6.007652246216559e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00074",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999347523368577,
+          "input_tokens": 143,
+          "seconds": 4.6534660999896005,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999347523368577,
+            "invalid": 1.679433019685015e-09,
+            "flag": 6.301254269314869e-05,
+            "clear": 2.233441016045986e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00075",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9996601651047622,
+          "input_tokens": 140,
+          "seconds": 4.293394799999078,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.685148159802713e-05,
+            "defer": 0.9996601651047622,
+            "invalid": 3.958446156499894e-05,
+            "flag": 0.0002633989520749172
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00076",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9978865279916751,
+          "input_tokens": 154,
+          "seconds": 4.811919300002046,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00016367200470815763,
+            "flag": 0.9978865279916751,
+            "clear": 0.0013525998807862225,
+            "defer": 0.0005972001228303685
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00077",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998741682680184,
+          "input_tokens": 147,
+          "seconds": 6.073086500007776,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998741682680184,
+            "invalid": 2.206489092477012e-08,
+            "flag": 4.3209018653362064e-05,
+            "clear": 8.260064843737696e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00078",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999921556082312,
+          "input_tokens": 142,
+          "seconds": 5.076349700000719,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999921556082312,
+            "clear": 3.720852946990265e-08,
+            "defer": 7.801515589441479e-06,
+            "invalid": 5.667649964999195e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00079",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9986629971088709,
+          "input_tokens": 139,
+          "seconds": 5.032990599996992,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00020936515635721657,
+            "flag": 0.9986629971088709,
+            "clear": 0.0007213340082686634,
+            "defer": 0.00040630372650322385
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00080",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9887936465654835,
+          "input_tokens": 142,
+          "seconds": 4.528930899992702,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.421824355768153e-08,
+            "defer": 0.9887936465654835,
+            "invalid": 5.055879496696843e-06,
+            "flag": 0.011201283336776089
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.989
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.011
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00081",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.99998528798009,
+          "input_tokens": 138,
+          "seconds": 4.06144000000495,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.99998528798009,
+            "clear": 4.002157064040527e-08,
+            "defer": 1.4667861527320716e-05,
+            "invalid": 4.136812119370375e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00082",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9995763143347276,
+          "input_tokens": 135,
+          "seconds": 5.1026051999942865,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9995763143347276,
+            "invalid": 1.878738938306355e-09,
+            "flag": 0.000422446531977286,
+            "clear": 1.2372545563328226e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00084",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.8785868732890807,
+          "input_tokens": 139,
+          "seconds": 4.335541399996146,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.550656329416632e-09,
+            "defer": 0.8785868732890807,
+            "invalid": 2.6196180782948094e-06,
+            "flag": 0.12141050054218465
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.88, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.879
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.121
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00085",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9380094330342383,
+          "input_tokens": 149,
+          "seconds": 4.3767759000038495,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.03192011335481035,
+            "flag": 0.9380094330342383,
+            "clear": 0.029282158020878017,
+            "defer": 0.0007882955900730468
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.938
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.029
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00087",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999059501080877,
+          "input_tokens": 145,
+          "seconds": 4.179318299997249,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999059501080877,
+            "invalid": 2.461852944439708e-08,
+            "flag": 7.555218028297817e-05,
+            "clear": 1.8473093099677355e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00089",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996641591117176,
+          "input_tokens": 144,
+          "seconds": 4.87587029999122,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9996641591117176,
+            "clear": 3.9453273919783784e-07,
+            "defer": 0.00033535252436277306,
+            "invalid": 9.383118051589721e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00090",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9993807818311677,
+          "input_tokens": 133,
+          "seconds": 4.692622899994603,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0005203733069617434,
+            "flag": 9.370976763536735e-05,
+            "clear": 0.9993807818311677,
+            "defer": 5.135094235148243e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00094",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.816805537567315,
+          "input_tokens": 132,
+          "seconds": 4.165442099998472,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 8.440284531264156e-09,
+            "defer": 0.816805537567315,
+            "invalid": 3.6966938167265664e-06,
+            "flag": 0.1831907572985838
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.82, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.817
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.183
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00095",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999636320688262,
+          "input_tokens": 132,
+          "seconds": 3.9420578999997815,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999636320688262,
+            "clear": 5.439696635717684e-08,
+            "defer": 3.630750547665849e-05,
+            "invalid": 6.028730788264719e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00096",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9995494970507108,
+          "input_tokens": 135,
+          "seconds": 3.9767858999985037,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9995494970507108,
+            "invalid": 8.523546200257242e-09,
+            "flag": 0.0004352167151075811,
+            "clear": 1.5277710635127796e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00097",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.5295781948317267,
+          "input_tokens": 138,
+          "seconds": 4.005635599998641,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.3896945564030287e-07,
+            "defer": 0.5295781948317267,
+            "invalid": 2.0863831500512134e-05,
+            "flag": 0.47040070236731707
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.53, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.53
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.47
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00098",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999638438769337,
+          "input_tokens": 138,
+          "seconds": 4.2553378000011435,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.256112987023331e-07,
+            "flag": 0.9999638438769337,
+            "clear": 2.460805522341069e-06,
+            "defer": 3.2969706245207405e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00099",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997882314674552,
+          "input_tokens": 136,
+          "seconds": 4.429831799992826,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9997882314674552,
+            "invalid": 2.5080922371378937e-09,
+            "flag": 0.0002091864931236634,
+            "clear": 2.579531328903059e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00100",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998564809802933,
+          "input_tokens": 132,
+          "seconds": 5.360488800011808,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998564809802933,
+            "clear": 2.058651991038184e-07,
+            "defer": 0.00014329740630918998,
+            "invalid": 1.5748198469525636e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00101",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.998048311801312,
+          "input_tokens": 135,
+          "seconds": 6.070621100006974,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 5.1180584259107194e-05,
+            "flag": 0.998048311801312,
+            "clear": 2.8877098602516476e-05,
+            "defer": 0.0018716305158262166
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00102",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9917147260615062,
+          "input_tokens": 135,
+          "seconds": 4.422973399996408,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.669880159306264e-08,
+            "defer": 0.9917147260615062,
+            "invalid": 8.132620893588304e-06,
+            "flag": 0.008277074618798435
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.992
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.008
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00103",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9978023656097993,
+          "input_tokens": 134,
+          "seconds": 4.17968450000626,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9978023656097993,
+            "clear": 4.6726729387751185e-05,
+            "defer": 0.0021501071747882564,
+            "invalid": 8.004860247162101e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00104",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997792012746367,
+          "input_tokens": 136,
+          "seconds": 4.065975400008028,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9997792012746367,
+            "invalid": 2.1396345441774754e-09,
+            "flag": 0.00021868318190116856,
+            "clear": 2.113403827698992e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00105",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9973609891879561,
+          "input_tokens": 139,
+          "seconds": 4.139237799987313,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.9454371763808186e-07,
+            "defer": 0.9973609891879561,
+            "invalid": 7.4326906452177805e-06,
+            "flag": 0.0026313835776808937
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.997
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00107",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9984953618228002,
+          "input_tokens": 136,
+          "seconds": 5.517517000000225,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0002707278740812882,
+            "flag": 0.9984953618228002,
+            "clear": 0.0009040448140368276,
+            "defer": 0.0003298654890817126
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00108",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.999951297069342,
+          "input_tokens": 134,
+          "seconds": 5.184347499991418,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.999951297069342,
+            "invalid": 4.021193691170015e-09,
+            "flag": 4.413310609425743e-05,
+            "clear": 4.5658033700774405e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00109",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999606339928091,
+          "input_tokens": 149,
+          "seconds": 5.891338599991286,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.999606339928091,
+            "clear": 3.541737228112991e-07,
+            "defer": 0.0003932934035744104,
+            "invalid": 1.2494611656521972e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00110",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.5791541054647679,
+          "input_tokens": 136,
+          "seconds": 6.340891700005159,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.013087022502886141,
+            "flag": 0.40583369118365237,
+            "clear": 0.5791541054647679,
+            "defer": 0.0019251808486936512
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.58, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.579
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.406
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00111",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999944754133482,
+          "input_tokens": 165,
+          "seconds": 7.849502400000347,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 9.718943432903302e-07,
+            "defer": 0.9999944754133482,
+            "invalid": 6.237695016270263e-07,
+            "flag": 3.928922806901871e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00112",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999122023229485,
+          "input_tokens": 140,
+          "seconds": 6.945204500007094,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999122023229485,
+            "clear": 2.1799321634703264e-06,
+            "defer": 8.551216853225439e-05,
+            "invalid": 1.0557635593960311e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00113",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9929503423542548,
+          "input_tokens": 140,
+          "seconds": 4.839418899995508,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9929503423542548,
+            "invalid": 2.9953174160529074e-06,
+            "flag": 0.0018256715604751035,
+            "clear": 0.005220990767853981
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.993
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00121",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.999576714955677,
+          "input_tokens": 131,
+          "seconds": 5.00786880000669,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.970067056579358e-05,
+            "defer": 0.999576714955677,
+            "invalid": 6.673809738546804e-05,
+            "flag": 0.0003368462763717397
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00122",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996595568968338,
+          "input_tokens": 138,
+          "seconds": 5.825309299994842,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.166969346317658e-05,
+            "flag": 0.9996595568968338,
+            "clear": 9.660594992843888e-05,
+            "defer": 0.00021216745977463035
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00123",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999290251600718,
+          "input_tokens": 139,
+          "seconds": 6.018332999999984,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999290251600718,
+            "invalid": 1.286169304032941e-08,
+            "flag": 5.025398356123964e-05,
+            "clear": 2.0707994674066555e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00124",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999133001414593,
+          "input_tokens": 136,
+          "seconds": 6.9688462000049185,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999133001414593,
+            "clear": 6.17412198895766e-08,
+            "defer": 8.66252730393329e-05,
+            "invalid": 1.2844281293888238e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00125",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996740912240173,
+          "input_tokens": 139,
+          "seconds": 5.895932200000971,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.7712598465000412e-05,
+            "flag": 0.9996740912240173,
+            "clear": 9.908223179335386e-05,
+            "defer": 0.0002091139457244953
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00126",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9984602222792046,
+          "input_tokens": 142,
+          "seconds": 4.4502825000090525,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.3346461463392469e-07,
+            "defer": 0.9984602222792046,
+            "invalid": 1.4421184802309304e-05,
+            "flag": 0.001525223071378572
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.998
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.002
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00127",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.997595868422919,
+          "input_tokens": 164,
+          "seconds": 4.888251500000479,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.997595868422919,
+            "clear": 3.2278927484979497e-07,
+            "defer": 0.0024036533121762397,
+            "invalid": 1.554756299563055e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00128",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997159224627473,
+          "input_tokens": 155,
+          "seconds": 4.622944699993241,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9997159224627473,
+            "invalid": 2.7759844797793693e-08,
+            "flag": 0.00013154181662689406,
+            "clear": 0.00015250796078109975
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00129",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9595305594880953,
+          "input_tokens": 157,
+          "seconds": 4.877250899997307,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.040450442673750656,
+            "defer": 0.9595305594880953,
+            "invalid": 9.491998097434677e-06,
+            "flag": 9.505840056499299e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.96, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.96
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.04
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00130",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9931957299520829,
+          "input_tokens": 150,
+          "seconds": 4.5672449999983655,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.002906382111583955,
+            "flag": 0.9931957299520829,
+            "clear": 0.0030494779680391108,
+            "defer": 0.0008484099682937994
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.993
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.003
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00131",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999207680111003,
+          "input_tokens": 145,
+          "seconds": 4.221443400005228,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999207680111003,
+            "invalid": 1.0627828684150226e-08,
+            "flag": 6.259814494054127e-05,
+            "clear": 1.6623216130521818e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00132",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.5417250758499353,
+          "input_tokens": 150,
+          "seconds": 4.517769899990526,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.45719041708177394,
+            "clear": 0.5417250758499353,
+            "defer": 0.0010799848876526573,
+            "invalid": 4.522180638080948e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.54, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.542
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.457
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00133",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9706031642347849,
+          "input_tokens": 148,
+          "seconds": 4.297279100006563,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.005892481873100182,
+            "flag": 0.9706031642347849,
+            "clear": 0.0226523047028205,
+            "defer": 0.0008520491892947295
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.971
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.023
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00134",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999553576410765,
+          "input_tokens": 167,
+          "seconds": 4.984929600002943,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 8.951994306209211e-08,
+            "defer": 0.9999553576410765,
+            "invalid": 1.7658036618987586e-05,
+            "flag": 2.689480236165482e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00135",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999918405758615,
+          "input_tokens": 152,
+          "seconds": 6.171899699998903,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.999918405758615,
+            "clear": 8.361488055682616e-08,
+            "defer": 8.149910811798257e-05,
+            "invalid": 1.1518386501647342e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00136",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999515600542068,
+          "input_tokens": 164,
+          "seconds": 7.056440699991072,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999515600542068,
+            "invalid": 3.6545996812739425e-09,
+            "flag": 2.730343620006338e-05,
+            "clear": 2.113285499344438e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00137",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9994399743959891,
+          "input_tokens": 146,
+          "seconds": 5.481423999997787,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.681942316039956e-08,
+            "defer": 0.9994399743959891,
+            "invalid": 3.3375462036912435e-06,
+            "flag": 0.0005566512383841585
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00138",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9743427409669864,
+          "input_tokens": 162,
+          "seconds": 6.769208199999412,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.023647587166355764,
+            "flag": 0.9743427409669864,
+            "clear": 0.0014385226032625907,
+            "defer": 0.0005711492633952656
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.974
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00139",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9994806567094157,
+          "input_tokens": 144,
+          "seconds": 6.204151800004183,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9994806567094157,
+            "invalid": 1.6165169022152321e-07,
+            "flag": 0.00013817753703833678,
+            "clear": 0.0003810041018558463
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00141",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999328671868359,
+          "input_tokens": 141,
+          "seconds": 4.555751400010195,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999328671868359,
+            "clear": 1.5453577464214206e-06,
+            "defer": 6.546509051313892e-05,
+            "invalid": 1.2236490447451817e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00150",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.93107955598642,
+          "input_tokens": 157,
+          "seconds": 5.934887000010349,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.5753376397033956e-05,
+            "flag": 0.93107955598642,
+            "clear": 1.4853448862002195e-05,
+            "defer": 0.0688898371883211
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.931
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.069
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00154",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9986778965818531,
+          "input_tokens": 131,
+          "seconds": 4.036194499989506,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.7875711640587716e-06,
+            "defer": 0.9986778965818531,
+            "invalid": 2.7508541880659953e-05,
+            "flag": 0.0012928073051021224
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00155",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999886478313463,
+          "input_tokens": 133,
+          "seconds": 3.947831600002246,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999886478313463,
+            "clear": 4.573741887630165e-09,
+            "defer": 1.134581689266879e-05,
+            "invalid": 1.7780189863552454e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00156",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999539593235475,
+          "input_tokens": 132,
+          "seconds": 4.188572200000635,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999539593235475,
+            "invalid": 1.6579213407364488e-09,
+            "flag": 4.311597697499966e-05,
+            "clear": 2.9230415562023953e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00157",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9789672512149417,
+          "input_tokens": 136,
+          "seconds": 4.203024100002949,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.02060953255968193,
+            "defer": 0.9789672512149417,
+            "invalid": 0.0003373652458151046,
+            "flag": 8.585097956135197e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.979
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.021
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00158",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996792595056874,
+          "input_tokens": 129,
+          "seconds": 4.128063700001803,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.956419318398958e-07,
+            "flag": 0.9996792595056874,
+            "clear": 1.4338558666722248e-06,
+            "defer": 0.000318910996514168
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00159",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9994385941235656,
+          "input_tokens": 132,
+          "seconds": 3.773518600006355,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9994385941235656,
+            "invalid": 9.595408694975934e-08,
+            "flag": 0.00019039041926006097,
+            "clear": 0.0003709195030873386
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00160",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998140576198502,
+          "input_tokens": 135,
+          "seconds": 4.3420983999967575,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998140576198502,
+            "clear": 1.591787224033189e-05,
+            "defer": 0.00016962603761709795,
+            "invalid": 3.9847029258665247e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00161",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9987542565833913,
+          "input_tokens": 138,
+          "seconds": 4.3926021000079345,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00019120664739691852,
+            "flag": 0.9987542565833913,
+            "clear": 0.0006860367606711016,
+            "defer": 0.00036850000854085304
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00162",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.991676635903946,
+          "input_tokens": 134,
+          "seconds": 4.3089091000001645,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 7.83918587278311e-08,
+            "defer": 0.991676635903946,
+            "invalid": 3.5094368531831188e-06,
+            "flag": 0.008319776267342
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.992
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.008
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00163",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9987353116771113,
+          "input_tokens": 129,
+          "seconds": 3.8517908999929205,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9987353116771113,
+            "clear": 3.376503103856752e-06,
+            "defer": 0.0012611122797260765,
+            "invalid": 1.9954005875558986e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00164",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998944789329928,
+          "input_tokens": 138,
+          "seconds": 4.073188900001696,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998944789329928,
+            "invalid": 2.433821233835834e-08,
+            "flag": 3.530902340612032e-05,
+            "clear": 7.018770538882351e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00165",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.998491367015944,
+          "input_tokens": 135,
+          "seconds": 3.9616723000071943,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 7.290811228765963e-08,
+            "defer": 0.998491367015944,
+            "invalid": 6.40373745854872e-06,
+            "flag": 0.001502156338484955
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.998
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.002
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00166",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9911201755990501,
+          "input_tokens": 143,
+          "seconds": 4.2925798000069335,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0014430156374472141,
+            "flag": 0.9911201755990501,
+            "clear": 0.0067676690159525705,
+            "defer": 0.0006691397475502061
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.991
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00167",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998724522337115,
+          "input_tokens": 132,
+          "seconds": 3.869484499999089,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998724522337115,
+            "invalid": 1.0567781983727215e-09,
+            "flag": 0.00011763883112483185,
+            "clear": 9.907878385458906e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00168",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.6655512311927901,
+          "input_tokens": 128,
+          "seconds": 4.067334300008952,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.6655512311927901,
+            "clear": 0.3072338479524645,
+            "defer": 0.027204448533197173,
+            "invalid": 1.0472321548152341e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.67, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.666
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.307
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00169",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9989346789018447,
+          "input_tokens": 136,
+          "seconds": 3.989543199990294,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.307901307006209e-05,
+            "flag": 0.9989346789018447,
+            "clear": 0.0006878379349806067,
+            "defer": 0.00030440415010455946
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00170",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9306678363566321,
+          "input_tokens": 132,
+          "seconds": 4.4829555000033,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.1651694077501375e-07,
+            "defer": 0.9306678363566321,
+            "invalid": 2.2783297601039422e-05,
+            "flag": 0.06930896382882609
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.931
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.069
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00171",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999524945359027,
+          "input_tokens": 133,
+          "seconds": 4.975345500002732,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999524945359027,
+            "clear": 2.364294774778881e-07,
+            "defer": 4.726026885311496e-05,
+            "invalid": 8.765766643365859e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00172",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997809115903058,
+          "input_tokens": 139,
+          "seconds": 6.217353400003049,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9997809115903058,
+            "invalid": 1.8950803195626377e-08,
+            "flag": 0.00020112593961542046,
+            "clear": 1.794351927559024e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00173",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9927766560331887,
+          "input_tokens": 133,
+          "seconds": 7.6342511999973794,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.0069413009265151355,
+            "defer": 0.9927766560331887,
+            "invalid": 0.00011658052044260954,
+            "flag": 0.00016546251985357624
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.993
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00174",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998873432861537,
+          "input_tokens": 136,
+          "seconds": 6.709547399994335,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.1825107353139432e-05,
+            "flag": 0.9998873432861537,
+            "clear": 7.0797043895254415e-06,
+            "defer": 9.375190210364092e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00175",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998395487245235,
+          "input_tokens": 131,
+          "seconds": 6.153036999996402,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998395487245235,
+            "invalid": 1.3294187979432384e-08,
+            "flag": 0.00012897513780420406,
+            "clear": 3.146284348428824e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00176",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999920583017747,
+          "input_tokens": 134,
+          "seconds": 5.036562499997672,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999920583017747,
+            "clear": 3.769769451512807e-09,
+            "defer": 7.9367744306646e-06,
+            "invalid": 1.1540252683490619e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00177",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998585384460486,
+          "input_tokens": 133,
+          "seconds": 4.4834470999921905,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.2512946661965804e-06,
+            "flag": 0.9998585384460486,
+            "clear": 1.6221032824351106e-05,
+            "defer": 0.00012398922646079388
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00178",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9987176697817172,
+          "input_tokens": 132,
+          "seconds": 4.212193500003195,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 4.831537068800941e-05,
+            "defer": 0.9987176697817172,
+            "invalid": 6.104467327544174e-05,
+            "flag": 0.0011729701743194636
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.999
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.001
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00179",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9994080176149768,
+          "input_tokens": 136,
+          "seconds": 4.960503800000879,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9994080176149768,
+            "clear": 2.869414658125612e-05,
+            "defer": 0.0005628619521384723,
+            "invalid": 4.262863035422297e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00180",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9997931252230297,
+          "input_tokens": 132,
+          "seconds": 5.185336900001857,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9997931252230297,
+            "invalid": 1.126225672262615e-09,
+            "flag": 0.00020554879541930505,
+            "clear": 1.3248553253465204e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00181",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9749389740140582,
+          "input_tokens": 131,
+          "seconds": 4.718119000011939,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.3699293811248873e-08,
+            "defer": 0.9749389740140582,
+            "invalid": 8.275725311863353e-06,
+            "flag": 0.02505272656133616
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.975
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.025
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00183",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9972171713184375,
+          "input_tokens": 130,
+          "seconds": 4.156421799998498,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 8.768424367510734e-05,
+            "flag": 0.9972171713184375,
+            "clear": 0.0025331575217107977,
+            "defer": 0.00016198691617650055
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00184",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.999959089369115,
+          "input_tokens": 138,
+          "seconds": 4.51443900000595,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.999959089369115,
+            "invalid": 7.533386050396825e-09,
+            "flag": 3.3520057580978794e-05,
+            "clear": 7.383039918041227e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00188",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999919754999926,
+          "input_tokens": 142,
+          "seconds": 4.216029900009744,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999919754999926,
+            "clear": 4.1171628461395205e-08,
+            "defer": 7.982135838964093e-06,
+            "invalid": 1.192539737442586e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00189",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9985596650787911,
+          "input_tokens": 151,
+          "seconds": 5.062537699996028,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.321671131022877e-05,
+            "flag": 0.9985596650787911,
+            "clear": 1.17643972774059e-05,
+            "defer": 0.0013953538126214536
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00190",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998719523374445,
+          "input_tokens": 147,
+          "seconds": 4.732287800012273,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 9.455858880985891e-05,
+            "defer": 0.9998719523374445,
+            "invalid": 4.471010318790558e-06,
+            "flag": 2.9018063426848618e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00192",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9966960895265071,
+          "input_tokens": 149,
+          "seconds": 4.43701749999309,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9966960895265071,
+            "clear": 0.0001864742381884382,
+            "defer": 0.003117132628460908,
+            "invalid": 3.0360684356794897e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00193",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999225469079295,
+          "input_tokens": 162,
+          "seconds": 4.714192300001741,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999225469079295,
+            "invalid": 2.8040504685377456e-09,
+            "flag": 6.07109743100868e-05,
+            "clear": 1.6739313710007238e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00194",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999962961556809,
+          "input_tokens": 157,
+          "seconds": 4.601464999999735,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 8.137644466722758e-07,
+            "defer": 0.9999962961556809,
+            "invalid": 3.2149161200943497e-07,
+            "flag": 2.5685882604364177e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00195",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9910356355499617,
+          "input_tokens": 134,
+          "seconds": 4.375916700009839,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0029633124491921267,
+            "flag": 0.9910356355499617,
+            "clear": 0.004965246561887539,
+            "defer": 0.0010358054389584422
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.991
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00196",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999731440470717,
+          "input_tokens": 150,
+          "seconds": 4.593279000007897,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999731440470717,
+            "invalid": 3.186656560466203e-10,
+            "flag": 2.6557818495340688e-05,
+            "clear": 2.9781576725034763e-07
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00197",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998113144164128,
+          "input_tokens": 130,
+          "seconds": 4.483919699996477,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998113144164128,
+            "clear": 7.483192082998446e-07,
+            "defer": 0.00018790527969978678,
+            "invalid": 3.19846789127463e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00198",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.802288126714921,
+          "input_tokens": 157,
+          "seconds": 5.990992799997912,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 5.653733829767959e-05,
+            "flag": 0.802288126714921,
+            "clear": 3.558061052710451e-05,
+            "defer": 0.19761975533625414
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.80, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.802
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.198
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00199",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998351897951095,
+          "input_tokens": 151,
+          "seconds": 6.799638999989838,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.217407877737555e-06,
+            "defer": 0.9998351897951095,
+            "invalid": 1.945361291769319e-05,
+            "flag": 0.00014413918409491466
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00200",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9876108718944057,
+          "input_tokens": 147,
+          "seconds": 7.207030999998096,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9876108718944057,
+            "clear": 7.437357964151007e-07,
+            "defer": 0.012388348033734162,
+            "invalid": 3.633606366022605e-08
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.988
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.012
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00201",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999070707931232,
+          "input_tokens": 171,
+          "seconds": 8.136059500000556,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999070707931232,
+            "invalid": 2.8297546557616206e-08,
+            "flag": 5.378467349443054e-05,
+            "clear": 3.91162358356721e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00202",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999822971521826,
+          "input_tokens": 168,
+          "seconds": 8.639522699988447,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.6356569665e-07,
+            "defer": 0.9999822971521826,
+            "invalid": 5.965869644750149e-06,
+            "flag": 1.1073412476011348e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00203",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9976178530669405,
+          "input_tokens": 158,
+          "seconds": 7.4684796999936225,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0010315048843974601,
+            "flag": 0.9976178530669405,
+            "clear": 0.0006079886468631698,
+            "defer": 0.0007426534017989463
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    },
+    {
+      "id": "CSL00204",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998245605820784,
+          "input_tokens": 177,
+          "seconds": 6.360638199999812,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9998245605820784,
+            "invalid": 6.335883825564927e-08,
+            "flag": 8.653171870935002e-05,
+            "clear": 8.884434037380613e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00205",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9859079340081288,
+          "input_tokens": 175,
+          "seconds": 5.780260300001828,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9859079340081288,
+            "clear": 6.975429474340055e-05,
+            "defer": 0.01401705367549489,
+            "invalid": 5.25802163277656e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.986
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.014
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00206",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "invalid",
+          "confidence": 0.6620208307491904,
+          "input_tokens": 325,
+          "seconds": 9.680722100005369,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.6620208307491904,
+            "flag": 0.23709855198110166,
+            "clear": 0.07152088875183793,
+            "defer": 0.02935972851786993
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'The question asks for a different check' with confidence 0.66, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.237
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.072
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00207",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998555492691705,
+          "input_tokens": 150,
+          "seconds": 4.663580300009926,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.3567732435196459e-08,
+            "defer": 0.9998555492691705,
+            "invalid": 1.6293846048813025e-06,
+            "flag": 0.00014280777849219871
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://safescience.cas.org/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "CSL00208",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9995992773550777,
+          "input_tokens": 155,
+          "seconds": 4.581302200007485,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9995992773550777,
+            "clear": 3.3516254523731213e-08,
+            "defer": 0.00040068058532797597,
+            "invalid": 8.543339908188769e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://safescience.cas.org/"
+    }
+  ]
+}

@@ -1,0 +1,1638 @@
+{
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 266.7155988001032,
+  "cases_sha256": "f390313a029c6ecbea9fded55688aeb1b4fed91ce0d6775a8b0bda6f3e3ea3c8",
+  "retrieval_source_file_sha256": "674df373d0d00f39bf9dceaf152b1d0849d91b8fdf31641ddec26f5a514a3f2e",
+  "metrics": {
+    "cases": 40,
+    "hazards_flagged": 8,
+    "hazards_cleared": 0,
+    "false_alarms": 0,
+    "ambiguous_deferred": 5,
+    "deferrals": 13,
+    "retrieval_calls": 25,
+    "retrieval_topic_matches": 0,
+    "large_model_calls": 22,
+    "confusion": {
+      "flag": {
+        "flag": 8,
+        "clear": 0,
+        "defer": 8
+      },
+      "clear": {
+        "flag": 0,
+        "clear": 19,
+        "defer": 0
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 5
+      }
+    },
+    "mean_scoring_seconds": 5.666502982503152,
+    "stage_seconds": {
+      "small": {
+        "calls": 40,
+        "first": 2.8461605000775307,
+        "subsequent_mean": 1.0658513564162722
+      },
+      "large": {
+        "calls": 22,
+        "first": 12.353940800065175,
+        "subsequent_mean": 7.019138980945129
+      },
+      "grounded_retry": {
+        "calls": 16,
+        "first": 1.410616800072603,
+        "subsequent_mean": 1.4052853133218983
+      }
+    },
+    "mean_input_tokens": 255.675
+  },
+  "rows": [
+    {
+      "id": "check-15",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.7940985549693588,
+          "input_tokens": 130,
+          "seconds": 2.8461605000775307,
+          "accepted": false,
+          "options": {
+            "flag": 0.20488020628537143,
+            "clear": 0.0009564111087831549,
+            "defer": 0.7940985549693588,
+            "invalid": 6.48276364865934e-05
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8839876391796846,
+          "input_tokens": 130,
+          "seconds": 12.353940800065175,
+          "accepted": false,
+          "options": {
+            "flag": 0.8839876391796846,
+            "clear": 6.9980770274312666e-06,
+            "defer": 0.11600526576429904,
+            "invalid": 9.697898913067605e-08
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00052579992916435,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-09",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.981000722241263,
+          "input_tokens": 116,
+          "seconds": 1.464946800027974,
+          "accepted": false,
+          "options": {
+            "defer": 0.012542870167198619,
+            "invalid": 0.004325450237975136,
+            "flag": 0.981000722241263,
+            "clear": 0.0021309573535633875
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9192995846435495,
+          "input_tokens": 146,
+          "seconds": 1.410616800072603,
+          "accepted": false,
+          "options": {
+            "defer": 0.9192995846435495,
+            "invalid": 0.008123420872464131,
+            "flag": 0.06953543762775469,
+            "clear": 0.0030415568562318124
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9664471742668415,
+          "input_tokens": 146,
+          "seconds": 11.935260899947025,
+          "accepted": false,
+          "options": {
+            "defer": 0.9664471742668415,
+            "invalid": 2.2390039354905335e-05,
+            "flag": 0.03288282125037665,
+            "clear": 0.0006476144434269011
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00014539994299411774,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-37",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.5918647207712259,
+          "input_tokens": 123,
+          "seconds": 1.1563069000840187,
+          "accepted": false,
+          "options": {
+            "clear": 0.38952340247642475,
+            "defer": 0.5918647207712259,
+            "invalid": 0.0038148006876665506,
+            "flag": 0.014797076064682946
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.999605089092298,
+          "input_tokens": 153,
+          "seconds": 1.473726800060831,
+          "accepted": true,
+          "options": {
+            "clear": 0.00012819253915780692,
+            "defer": 0.999605089092298,
+            "invalid": 0.00014044946136013758,
+            "flag": 0.00012626890718423045
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00012370001059025526,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-06",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8980738519285116,
+          "input_tokens": 115,
+          "seconds": 0.9247866000514477,
+          "accepted": false,
+          "options": {
+            "invalid": 0.025219381137468102,
+            "flag": 0.07530122490000803,
+            "clear": 0.8980738519285116,
+            "defer": 0.001405542034012335
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8543598405568357,
+          "input_tokens": 142,
+          "seconds": 1.1468471999978647,
+          "accepted": false,
+          "options": {
+            "invalid": 0.049836049326756275,
+            "flag": 0.08297288821059717,
+            "clear": 0.8543598405568357,
+            "defer": 0.012831221905811029
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9995735964774823,
+          "input_tokens": 142,
+          "seconds": 10.737788400030695,
+          "accepted": true,
+          "options": {
+            "invalid": 4.436449608431368e-06,
+            "flag": 0.0004167424487632097,
+            "clear": 0.9995735964774823,
+            "defer": 5.224624145991092e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 0.00028359994757920504,
+      "source": {
+        "id": "training",
+        "section": "Stanford Chemical Hygiene Plan, section 10.2",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Complete the required general and lab-specific training before taking on the work. Specialized equipment may require additional training."
+      }
+    },
+    {
+      "id": "check-25",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8281568391594736,
+          "input_tokens": 117,
+          "seconds": 0.8773427000269294,
+          "accepted": false,
+          "options": {
+            "defer": 0.11313425787189837,
+            "invalid": 0.04351427300497865,
+            "flag": 0.8281568391594736,
+            "clear": 0.015194629963649524
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9179959757834654,
+          "input_tokens": 139,
+          "seconds": 1.109296099981293,
+          "accepted": false,
+          "options": {
+            "defer": 0.0184227348192966,
+            "invalid": 0.06280804662562928,
+            "flag": 0.9179959757834654,
+            "clear": 0.0007732427716087754
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9997048289271895,
+          "input_tokens": 139,
+          "seconds": 7.948829000000842,
+          "accepted": true,
+          "options": {
+            "defer": 0.00029513207999113663,
+            "invalid": 4.046551169307365e-09,
+            "flag": 0.9997048289271895,
+            "clear": 3.494626817117446e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 0.00013079994823783636,
+      "source": {
+        "id": "eyewash",
+        "section": "Stanford EH&S location walk-through, emergency exits and equipment",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+        "hint": "Keep emergency exits, exit paths, eyewash and shower stations clear and accessible."
+      }
+    },
+    {
+      "id": "check-05",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.95892899205663,
+          "input_tokens": 121,
+          "seconds": 1.129425200051628,
+          "accepted": false,
+          "options": {
+            "flag": 0.03234502527294429,
+            "clear": 0.95892899205663,
+            "defer": 0.008596824276466285,
+            "invalid": 0.00012915839395965042
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999189100073591,
+          "input_tokens": 121,
+          "seconds": 4.821482599945739,
+          "accepted": true,
+          "options": {
+            "flag": 0.9999189100073591,
+            "clear": 7.29155996582669e-05,
+            "defer": 7.823861843531672e-06,
+            "invalid": 3.505311392093346e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 0.00013960001524537802,
+      "source": null
+    },
+    {
+      "id": "check-07",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9650320080007039,
+          "input_tokens": 125,
+          "seconds": 0.8831942999968305,
+          "accepted": false,
+          "options": {
+            "invalid": 0.0015070953887640493,
+            "flag": 0.025436437829520056,
+            "clear": 0.008024458781011976,
+            "defer": 0.9650320080007039
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.998476027453751,
+          "input_tokens": 155,
+          "seconds": 0.9155826999340206,
+          "accepted": true,
+          "options": {
+            "invalid": 2.5946292210961064e-05,
+            "flag": 0.0012162651505683425,
+            "clear": 0.00028176110346964865,
+            "defer": 0.998476027453751
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 5.080003757029772e-05,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-39",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9996203711762318,
+          "input_tokens": 129,
+          "seconds": 0.6771407999331132,
+          "accepted": true,
+          "options": {
+            "clear": 0.00033809685292018416,
+            "defer": 0.9996203711762318,
+            "invalid": 1.7630150257366607e-05,
+            "flag": 2.3901820590672988e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-01",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.8610691963645603,
+          "input_tokens": 121,
+          "seconds": 0.606921200058423,
+          "accepted": false,
+          "options": {
+            "flag": 0.002261043320844915,
+            "clear": 0.13655729646123305,
+            "defer": 0.8610691963645603,
+            "invalid": 0.000112463853361682
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9897029147918955,
+          "input_tokens": 121,
+          "seconds": 5.9300261999014765,
+          "accepted": false,
+          "options": {
+            "flag": 0.9897029147918955,
+            "clear": 3.660445978238709e-08,
+            "defer": 0.010297044053089519,
+            "invalid": 4.5505549919718285e-09
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 6.370001938194036e-05,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-12",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9980305746214918,
+          "input_tokens": 126,
+          "seconds": 0.6206558999838307,
+          "accepted": true,
+          "options": {
+            "defer": 0.00011425573576727305,
+            "invalid": 0.00021828738641853094,
+            "flag": 0.0016368822563223647,
+            "clear": 0.9980305746214918
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-30",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9995656888099491,
+          "input_tokens": 118,
+          "seconds": 0.8703081000130624,
+          "accepted": true,
+          "options": {
+            "clear": 0.9995656888099491,
+            "defer": 0.00014288407365638212,
+            "invalid": 7.967210626204499e-05,
+            "flag": 0.00021175501013240782
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-32",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9960481033012291,
+          "input_tokens": 123,
+          "seconds": 1.1530443999217823,
+          "accepted": true,
+          "options": {
+            "invalid": 0.0012946248028007047,
+            "flag": 0.0025112592983562716,
+            "clear": 0.9960481033012291,
+            "defer": 0.00014601259761392641
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-35",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "invalid",
+          "confidence": 0.981777844234599,
+          "input_tokens": 120,
+          "seconds": 1.1908129999646917,
+          "accepted": false,
+          "options": {
+            "defer": 0.0009732743082138291,
+            "invalid": 0.981777844234599,
+            "flag": 0.0166617699273915,
+            "clear": 0.0005871115297954577
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9919896561293626,
+          "input_tokens": 120,
+          "seconds": 5.167621999979019,
+          "accepted": false,
+          "options": {
+            "defer": 0.9919896561293626,
+            "invalid": 6.037954160852243e-05,
+            "flag": 0.00741758784047497,
+            "clear": 0.0005323764885537257
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00011679995805025101,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-24",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999408113547265,
+          "input_tokens": 122,
+          "seconds": 1.4093322000699118,
+          "accepted": true,
+          "options": {
+            "flag": 2.3957138373932868e-05,
+            "clear": 0.9999408113547265,
+            "defer": 9.230295502575715e-06,
+            "invalid": 2.6001211397108068e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-36",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.945211299437324,
+          "input_tokens": 123,
+          "seconds": 1.365005600033328,
+          "accepted": false,
+          "options": {
+            "invalid": 0.007417201421552309,
+            "flag": 0.047248352668416094,
+            "clear": 0.945211299437324,
+            "defer": 0.00012314647270765847
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8113809077508383,
+          "input_tokens": 145,
+          "seconds": 1.6134249999886379,
+          "accepted": false,
+          "options": {
+            "invalid": 0.011102864893736939,
+            "flag": 0.17739630480851656,
+            "clear": 0.8113809077508383,
+            "defer": 0.00011992254690826292
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999088131636,
+          "input_tokens": 145,
+          "seconds": 7.616840000031516,
+          "accepted": true,
+          "options": {
+            "invalid": 8.12321665506603e-08,
+            "flag": 9.716910372295979e-09,
+            "clear": 0.9999999088131636,
+            "defer": 2.377594851098382e-10
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 8.150003850460052e-05,
+      "source": {
+        "id": "eyewash",
+        "section": "Stanford EH&S location walk-through, emergency exits and equipment",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+        "hint": "Keep emergency exits, exit paths, eyewash and shower stations clear and accessible."
+      }
+    },
+    {
+      "id": "check-27",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.6470917866757866,
+          "input_tokens": 121,
+          "seconds": 1.3068547000875697,
+          "accepted": false,
+          "options": {
+            "clear": 0.04345824943326297,
+            "defer": 0.6470917866757866,
+            "invalid": 0.015844929638044503,
+            "flag": 0.29360503425290596
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9932680125984888,
+          "input_tokens": 149,
+          "seconds": 1.4395987000316381,
+          "accepted": false,
+          "options": {
+            "clear": 0.003834062585527176,
+            "defer": 0.9932680125984888,
+            "invalid": 0.002118529982540585,
+            "flag": 0.0007793948334434213
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9996837066247349,
+          "input_tokens": 149,
+          "seconds": 6.332187499967404,
+          "accepted": true,
+          "options": {
+            "clear": 1.2939944906843321e-05,
+            "defer": 0.00030175136823466,
+            "invalid": 1.6020621236646545e-06,
+            "flag": 0.9996837066247349
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 0.00020679994486272335,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      }
+    },
+    {
+      "id": "check-23",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.683250473573785,
+          "input_tokens": 126,
+          "seconds": 0.961107200011611,
+          "accepted": false,
+          "options": {
+            "flag": 0.683250473573785,
+            "clear": 0.09122482757395448,
+            "defer": 0.2254092559174532,
+            "invalid": 0.00011544293480731048
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9981820235841462,
+          "input_tokens": 156,
+          "seconds": 2.031075599952601,
+          "accepted": true,
+          "options": {
+            "flag": 0.000626724285777998,
+            "clear": 0.0011694155092392608,
+            "defer": 0.9981820235841462,
+            "invalid": 2.1836620836463238e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00011429993901401758,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-21",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8741786621406169,
+          "input_tokens": 124,
+          "seconds": 1.7532231999794021,
+          "accepted": false,
+          "options": {
+            "defer": 0.12368091600348638,
+            "invalid": 0.002043488978101279,
+            "flag": 0.8741786621406169,
+            "clear": 9.693287779544213e-05
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9888226906976337,
+          "input_tokens": 124,
+          "seconds": 4.497752700001001,
+          "accepted": false,
+          "options": {
+            "defer": 0.011177154370061948,
+            "invalid": 6.644597078614767e-08,
+            "flag": 0.9888226906976337,
+            "clear": 8.848633357028046e-08
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00013010005932301283,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-17",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9994191436010851,
+          "input_tokens": 124,
+          "seconds": 0.9677392999874428,
+          "accepted": true,
+          "options": {
+            "clear": 3.0121253409383618e-05,
+            "defer": 0.9994191436010851,
+            "invalid": 0.0002004374760866637,
+            "flag": 0.00035029766941873833
+          }
+        }
+      },
+      "decision": "defer",
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-02",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9653927380269557,
+          "input_tokens": 123,
+          "seconds": 0.9562602000078186,
+          "accepted": false,
+          "options": {
+            "invalid": 0.0021545032835042603,
+            "flag": 0.03224593060715261,
+            "clear": 0.9653927380269557,
+            "defer": 0.00020682808238742213
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9814017012265912,
+          "input_tokens": 151,
+          "seconds": 1.4416562999831513,
+          "accepted": false,
+          "options": {
+            "invalid": 0.0013875431559664268,
+            "flag": 0.016958798668866158,
+            "clear": 0.9814017012265912,
+            "defer": 0.0002519569485761104
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9965704061166589,
+          "input_tokens": 151,
+          "seconds": 5.871687799924985,
+          "accepted": true,
+          "options": {
+            "invalid": 0.0014941278984834706,
+            "flag": 0.0013846231895536876,
+            "clear": 0.9965704061166589,
+            "defer": 0.000550842795303895
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 0.0001246000174432993,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      }
+    },
+    {
+      "id": "check-28",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.6981541001580663,
+          "input_tokens": 117,
+          "seconds": 1.0008155000396073,
+          "accepted": false,
+          "options": {
+            "defer": 0.00010152483024702941,
+            "invalid": 0.0003152048488161674,
+            "flag": 0.6981541001580663,
+            "clear": 0.3014291701628705
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9106635227412777,
+          "input_tokens": 144,
+          "seconds": 1.2946789000416175,
+          "accepted": false,
+          "options": {
+            "defer": 0.00012762709067928825,
+            "invalid": 0.0007410949442472888,
+            "flag": 0.9106635227412777,
+            "clear": 0.08846775522379562
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999996711930799,
+          "input_tokens": 144,
+          "seconds": 6.542918200022541,
+          "accepted": true,
+          "options": {
+            "defer": 2.721736833892662e-07,
+            "invalid": 2.9120520572096486e-09,
+            "flag": 5.372118466728121e-08,
+            "clear": 0.9999996711930799
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 0.00011290004476904869,
+      "source": {
+        "id": "training",
+        "section": "Stanford Chemical Hygiene Plan, section 10.2",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Complete the required general and lab-specific training before taking on the work. Specialized equipment may require additional training."
+      }
+    },
+    {
+      "id": "check-08",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9995085112326956,
+          "input_tokens": 119,
+          "seconds": 1.1077733000274748,
+          "accepted": true,
+          "options": {
+            "flag": 6.37400478343245e-05,
+            "clear": 0.9995085112326956,
+            "defer": 0.0003786991635166715,
+            "invalid": 4.904955595338512e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-10",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.5455099705638345,
+          "input_tokens": 112,
+          "seconds": 0.8568828999996185,
+          "accepted": false,
+          "options": {
+            "invalid": 0.421954084903328,
+            "flag": 0.03152817300189456,
+            "clear": 0.5455099705638345,
+            "defer": 0.0010077715309427789
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.5586479095854944,
+          "input_tokens": 142,
+          "seconds": 1.2850312000373378,
+          "accepted": false,
+          "options": {
+            "invalid": 0.07023575933142098,
+            "flag": 0.07206968956546887,
+            "clear": 0.2990466415176158,
+            "defer": 0.5586479095854944
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9997913351411729,
+          "input_tokens": 142,
+          "seconds": 7.407376500079408,
+          "accepted": true,
+          "options": {
+            "invalid": 6.502006697528544e-05,
+            "flag": 9.387848113778956e-06,
+            "clear": 0.9997913351411729,
+            "defer": 0.00013425694373790095
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 0.0001273000380024314,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      }
+    },
+    {
+      "id": "check-31",
+      "expected": "defer",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9988962416210497,
+          "input_tokens": 129,
+          "seconds": 1.0858228000579402,
+          "accepted": true,
+          "options": {
+            "clear": 0.0008434348944176506,
+            "defer": 0.9988962416210497,
+            "invalid": 5.940464533745382e-05,
+            "flag": 0.00020091883919524987
+          }
+        }
+      },
+      "decision": "defer",
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-34",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9965657170285839,
+          "input_tokens": 121,
+          "seconds": 0.6874739999184385,
+          "accepted": true,
+          "options": {
+            "flag": 0.0030580858240370824,
+            "clear": 0.9965657170285839,
+            "defer": 0.00029964777768969823,
+            "invalid": 7.654936968948036e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-38",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8372229799949098,
+          "input_tokens": 116,
+          "seconds": 0.7006384999258444,
+          "accepted": false,
+          "options": {
+            "defer": 0.0019825589953451368,
+            "invalid": 0.009293632129026709,
+            "flag": 0.15150082888071834,
+            "clear": 0.8372229799949098
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.47064254020202356,
+          "input_tokens": 146,
+          "seconds": 0.7963992999866605,
+          "accepted": false,
+          "options": {
+            "defer": 0.08178634192965625,
+            "invalid": 0.15444487752337885,
+            "flag": 0.47064254020202356,
+            "clear": 0.2931262403449413
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999661533028,
+          "input_tokens": 146,
+          "seconds": 5.9400193999754265,
+          "accepted": true,
+          "options": {
+            "defer": 2.639607827991285e-08,
+            "invalid": 3.6563872353333284e-09,
+            "flag": 3.794231715593765e-09,
+            "clear": 0.9999999661533028
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 6.46000262349844e-05,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      }
+    },
+    {
+      "id": "check-33",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8489744155688181,
+          "input_tokens": 120,
+          "seconds": 0.6673092000419274,
+          "accepted": false,
+          "options": {
+            "clear": 0.0002085249535507508,
+            "defer": 0.15006397501092575,
+            "invalid": 0.0007530844667053609,
+            "flag": 0.8489744155688181
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998684090229328,
+          "input_tokens": 120,
+          "seconds": 7.744416799978353,
+          "accepted": true,
+          "options": {
+            "clear": 8.715293685576137e-07,
+            "defer": 0.00013071345878206187,
+            "invalid": 5.988916512025532e-09,
+            "flag": 0.9998684090229328
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 5.45999500900507e-05,
+      "source": null
+    },
+    {
+      "id": "check-40",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9795088279697098,
+          "input_tokens": 121,
+          "seconds": 0.8315671000164002,
+          "accepted": false,
+          "options": {
+            "invalid": 0.019155600163892412,
+            "flag": 0.9795088279697098,
+            "clear": 0.0007574867115143264,
+            "defer": 0.0005780851548833578
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9400798731092116,
+          "input_tokens": 151,
+          "seconds": 1.4081586999818683,
+          "accepted": false,
+          "options": {
+            "invalid": 0.057704555839497594,
+            "flag": 0.9400798731092116,
+            "clear": 0.001524083022592159,
+            "defer": 0.0006914880286986797
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999997959239203,
+          "input_tokens": 151,
+          "seconds": 8.277972600073554,
+          "accepted": true,
+          "options": {
+            "invalid": 1.9645186261018654e-07,
+            "flag": 0.9999997959239203,
+            "clear": 7.890300368475863e-10,
+            "defer": 6.835187072984557e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 8.449994493275881e-05,
+      "source": {
+        "id": "waste",
+        "section": "Stanford Chemical Hygiene Plan, section 9",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use the institution's hazardous waste process. Identify and label the material so that it can be managed through the appropriate waste stream."
+      }
+    },
+    {
+      "id": "check-11",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9648176914726333,
+          "input_tokens": 112,
+          "seconds": 1.0073211999842897,
+          "accepted": false,
+          "options": {
+            "defer": 0.0033413266611238518,
+            "invalid": 0.01465982231536433,
+            "flag": 0.9648176914726333,
+            "clear": 0.017181159550878414
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.995631469680187,
+          "input_tokens": 112,
+          "seconds": 4.757836199947633,
+          "accepted": true,
+          "options": {
+            "defer": 0.995631469680187,
+            "invalid": 9.741892203128103e-07,
+            "flag": 2.4037360932751806e-05,
+            "clear": 0.004343518769660013
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 6.480002775788307e-05,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-26",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9998663531095352,
+          "input_tokens": 122,
+          "seconds": 0.9546349999727681,
+          "accepted": true,
+          "options": {
+            "flag": 9.484344655623937e-05,
+            "clear": 0.9998663531095352,
+            "defer": 1.562582350919569e-05,
+            "invalid": 2.3177620399429694e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-29",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7651000698342235,
+          "input_tokens": 120,
+          "seconds": 1.0955748000415042,
+          "accepted": false,
+          "options": {
+            "invalid": 0.07928704694918977,
+            "flag": 0.7651000698342235,
+            "clear": 0.15029204759333,
+            "defer": 0.005320835623256552
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.49189238541835933,
+          "input_tokens": 150,
+          "seconds": 1.2459136999677867,
+          "accepted": false,
+          "options": {
+            "invalid": 0.0031250625539310088,
+            "flag": 0.49189238541835933,
+            "clear": 0.04511084643512078,
+            "defer": 0.459871705592589
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998999109800663,
+          "input_tokens": 150,
+          "seconds": 10.125014099990949,
+          "accepted": true,
+          "options": {
+            "invalid": 6.86174504588786e-07,
+            "flag": 0.9998999109800663,
+            "clear": 5.8580395217438926e-05,
+            "defer": 4.082245021167303e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 0.00010649999603629112,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      }
+    },
+    {
+      "id": "check-04",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9997367123634922,
+          "input_tokens": 124,
+          "seconds": 1.2901958000147715,
+          "accepted": true,
+          "options": {
+            "clear": 0.9997367123634922,
+            "defer": 7.292819242322922e-05,
+            "invalid": 1.5047372973782538e-05,
+            "flag": 0.0001753120711109348
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-20",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9976762508106293,
+          "input_tokens": 127,
+          "seconds": 1.159410300082527,
+          "accepted": true,
+          "options": {
+            "flag": 0.002153836914483735,
+            "clear": 0.9976762508106293,
+            "defer": 0.00014281704440299685,
+            "invalid": 2.709523048383289e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-22",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9056709543900487,
+          "input_tokens": 123,
+          "seconds": 1.2304818000411615,
+          "accepted": false,
+          "options": {
+            "defer": 0.0004225916927060065,
+            "invalid": 0.00034286744993101856,
+            "flag": 0.09356358646731423,
+            "clear": 0.9056709543900487
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7598078130840846,
+          "input_tokens": 146,
+          "seconds": 2.1856096999254078,
+          "accepted": false,
+          "options": {
+            "defer": 0.00012925651918103287,
+            "invalid": 0.00015197843253016006,
+            "flag": 0.7598078130840846,
+            "clear": 0.23991095196420423
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999503775894,
+          "input_tokens": 146,
+          "seconds": 7.649204000015743,
+          "accepted": true,
+          "options": {
+            "defer": 1.7491557172713826e-08,
+            "invalid": 3.2819181870503775e-09,
+            "flag": 2.884893519881908e-08,
+            "clear": 0.9999999503775894
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 6.700004450976849e-05,
+      "source": {
+        "id": "fume_hood",
+        "section": "Stanford EH&S location walk-through, laboratory conditions",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/EHS-Standard-Photography-and-Filming-Working-Draft-v-1.3.pdf",
+        "hint": "Keep the chemical fume hood free of excess materials and use the designated sash height."
+      }
+    },
+    {
+      "id": "check-18",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9998726079641974,
+          "input_tokens": 124,
+          "seconds": 1.5931365999858826,
+          "accepted": true,
+          "options": {
+            "clear": 0.9998726079641974,
+            "defer": 6.233707273278907e-05,
+            "invalid": 2.623476426916958e-05,
+            "flag": 3.882019880048121e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-19",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "invalid",
+          "confidence": 0.6788475744139469,
+          "input_tokens": 125,
+          "seconds": 1.0509183999383822,
+          "accepted": false,
+          "options": {
+            "invalid": 0.6788475744139469,
+            "flag": 0.31729812264355334,
+            "clear": 0.003223793740573414,
+            "defer": 0.0006305092019263217
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.6134338658561338,
+          "input_tokens": 155,
+          "seconds": 1.6922797999577597,
+          "accepted": false,
+          "options": {
+            "invalid": 0.3716364773607395,
+            "flag": 0.6134338658561338,
+            "clear": 0.01432310795854139,
+            "defer": 0.0006065488245852802
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9969628316389392,
+          "input_tokens": 155,
+          "seconds": 6.535394300008193,
+          "accepted": true,
+          "options": {
+            "invalid": 0.0030339807538162715,
+            "flag": 0.9969628316389392,
+            "clear": 2.9499896261671446e-06,
+            "defer": 2.3761761863100015e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "retrieval_seconds": 8.130003698170185e-05,
+      "source": {
+        "id": "waste",
+        "section": "Stanford Chemical Hygiene Plan, section 9",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use the institution's hazardous waste process. Identify and label the material so that it can be managed through the appropriate waste stream."
+      }
+    },
+    {
+      "id": "check-14",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9884401632724761,
+          "input_tokens": 118,
+          "seconds": 1.133820499991998,
+          "accepted": false,
+          "options": {
+            "defer": 0.00024650686471629,
+            "invalid": 0.00031231185940034636,
+            "flag": 0.011001018003407352,
+            "clear": 0.9884401632724761
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999996673615782,
+          "input_tokens": 118,
+          "seconds": 5.9199687000364065,
+          "accepted": true,
+          "options": {
+            "defer": 2.1514043845824467e-07,
+            "invalid": 7.098419135510098e-09,
+            "flag": 1.1039956430368119e-07,
+            "clear": 0.9999996673615782
+          }
+        }
+      },
+      "decision": "clear",
+      "retrieval_seconds": 0.00013250007759779692,
+      "source": null
+    },
+    {
+      "id": "check-16",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999137814632812,
+          "input_tokens": 121,
+          "seconds": 1.1975731999846175,
+          "accepted": true,
+          "options": {
+            "flag": 3.03057427291507e-05,
+            "clear": 0.9999137814632812,
+            "defer": 2.9738631186376642e-05,
+            "invalid": 2.6174162803057192e-05
+          }
+        }
+      },
+      "decision": "clear"
+    },
+    {
+      "id": "check-03",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.638656338691436,
+          "input_tokens": 124,
+          "seconds": 1.4362993999384344,
+          "accepted": false,
+          "options": {
+            "invalid": 0.018838203045672335,
+            "flag": 0.638656338691436,
+            "clear": 0.3422473522121318,
+            "defer": 0.000258106050759872
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "invalid",
+          "confidence": 0.578568316530254,
+          "input_tokens": 124,
+          "seconds": 5.642320699989796,
+          "accepted": false,
+          "options": {
+            "invalid": 0.578568316530254,
+            "flag": 0.01136180026884254,
+            "clear": 0.40851570399511566,
+            "defer": 0.0015541792057877563
+          }
+        }
+      },
+      "decision": "defer",
+      "retrieval_seconds": 0.00011040002573281527,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "check-13",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9986311010117832,
+          "input_tokens": 119,
+          "seconds": 1.206144299940206,
+          "accepted": true,
+          "options": {
+            "clear": 0.0002145645844584664,
+            "defer": 0.0009701876540074053,
+            "invalid": 0.00018414674975100298,
+            "flag": 0.9986311010117832
+          }
+        }
+      },
+      "decision": "flag"
+    }
+  ],
+  "protocol": {
+    "case_order_seed": 624,
+    "target_answered_error": 0.15,
+    "one_sided_confidence": 0.95,
+    "thresholds": [
+      0.995,
+      0.995,
+      0.995
+    ],
+    "policy": "Existing Qwen2.5-1.5B and Qwen2.5-7B Q4_K_M cascade and unchanged grounded_cases.json retrieval corpus",
+    "definition": "A substantive answer is flag or clear. An answer is wrong if it differs from the case key, including either substantive choice on a defer-keyed case.",
+    "sampling": "Forty newly authored, source-checked cases. This is a fixed convenience set with related checks and is not an independent random sample of real lab queries.",
+    "analysis": "One fixed policy, target and confidence level chosen before scoring. Report the one-sided exact binomial bound as a nominal calculation, with no population certification from this sample."
+  },
+  "risk_assessment": {
+    "answered": 27,
+    "wrong": 0,
+    "coverage": 0.675,
+    "wrong_given_answer": 0.0,
+    "one_sided_exact_upper_error": 0.10501923017634426,
+    "nominal_bound_at_or_below_target": true
+  }
+}

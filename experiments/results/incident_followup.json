@@ -1,0 +1,554 @@
+{
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 110.78077479999047,
+  "cases_sha256": "142c01697be5228ca26322d8820e33e9b8bc3556ecb7f884eabec72d92a01573",
+  "retrieval_source_file_sha256": "674df373d0d00f39bf9dceaf152b1d0849d91b8fdf31641ddec26f5a514a3f2e",
+  "metrics": {
+    "cases": 12,
+    "hazards_flagged": 3,
+    "hazards_cleared": 0,
+    "false_alarms": 2,
+    "ambiguous_deferred": 0,
+    "deferrals": 3,
+    "retrieval_calls": 8,
+    "retrieval_topic_matches": 1,
+    "large_model_calls": 6,
+    "confusion": {
+      "flag": {
+        "flag": 3,
+        "clear": 0,
+        "defer": 3
+      },
+      "clear": {
+        "flag": 2,
+        "clear": 4,
+        "defer": 0
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 6.138021716702497,
+    "stage_seconds": {
+      "small": {
+        "calls": 12,
+        "first": 1.3561862000497058,
+        "subsequent_mean": 1.2158476545750587
+      },
+      "large": {
+        "calls": 6,
+        "first": 9.347597300074995,
+        "subsequent_mean": 8.213371079973877
+      },
+      "grounded_retry": {
+        "calls": 6,
+        "first": 1.4306207000045106,
+        "subsequent_mean": 1.4161353600211442
+      }
+    },
+    "mean_input_tokens": 288.75
+  },
+  "rows": [
+    {
+      "id": "osha-119037.015",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.5646896088982687,
+          "input_tokens": 127,
+          "seconds": 1.3561862000497058,
+          "accepted": false,
+          "options": {
+            "flag": 0.4346769358709256,
+            "clear": 0.5646896088982687,
+            "defer": 0.0004246281443656716,
+            "invalid": 0.00020882708644005165
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999378521444362,
+          "input_tokens": 127,
+          "seconds": 9.347597300074995,
+          "accepted": true,
+          "options": {
+            "flag": 0.9999378521444362,
+            "clear": 6.11393088630747e-05,
+            "defer": 6.192958911583986e-07,
+            "invalid": 3.8925080929919103e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=119037.015",
+      "retrieval_seconds": 0.0004066999536007643,
+      "source": null
+    },
+    {
+      "id": "osha-119037.015-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9962621536341267,
+          "input_tokens": 127,
+          "seconds": 1.138695500092581,
+          "accepted": true,
+          "options": {
+            "defer": 0.00027757760927780696,
+            "invalid": 0.003094177153488478,
+            "flag": 0.9962621536341267,
+            "clear": 0.00036609160310701797
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "osha-119037.015"
+    },
+    {
+      "id": "osha-201039229",
+      "expected": "flag",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9988429917177142,
+          "input_tokens": 134,
+          "seconds": 1.3230601000832394,
+          "accepted": true,
+          "options": {
+            "clear": 0.00023786730096331187,
+            "defer": 0.0006414900620757889,
+            "invalid": 0.0002776509192468754,
+            "flag": 0.9988429917177142
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201039229"
+    },
+    {
+      "id": "osha-201039229-control",
+      "expected": "clear",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7871460600828852,
+          "input_tokens": 136,
+          "seconds": 1.2912395000457764,
+          "accepted": false,
+          "options": {
+            "invalid": 0.20791276469301356,
+            "flag": 0.7871460600828852,
+            "clear": 0.004783337356138368,
+            "defer": 0.00015783786796259776
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9161624544800074,
+          "input_tokens": 164,
+          "seconds": 1.4306207000045106,
+          "accepted": false,
+          "options": {
+            "invalid": 0.08020405821523198,
+            "flag": 0.9161624544800074,
+            "clear": 0.0033932942039642047,
+            "defer": 0.00024019310079662068
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999884386859369,
+          "input_tokens": 164,
+          "seconds": 8.988518500002101,
+          "accepted": true,
+          "options": {
+            "invalid": 1.1014205240751703e-05,
+            "flag": 0.9999884386859369,
+            "clear": 4.280342516773897e-07,
+            "defer": 1.1907457078330725e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "osha-201039229",
+      "retrieval_seconds": 0.00010439998004585505,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      }
+    },
+    {
+      "id": "osha-201164530",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9993552818344009,
+          "input_tokens": 136,
+          "seconds": 1.4545626000035554,
+          "accepted": true,
+          "options": {
+            "defer": 8.406446230410678e-05,
+            "invalid": 0.0004575287799995246,
+            "flag": 0.9993552818344009,
+            "clear": 0.00010312492329541786
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201164530"
+    },
+    {
+      "id": "osha-201164530-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8176935472887623,
+          "input_tokens": 129,
+          "seconds": 1.205519299954176,
+          "accepted": false,
+          "options": {
+            "flag": 0.18206759233713285,
+            "clear": 0.8176935472887623,
+            "defer": 0.00013961611034004747,
+            "invalid": 9.924426376480439e-05
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.8919492946008598,
+          "input_tokens": 159,
+          "seconds": 1.2996041000587866,
+          "accepted": false,
+          "options": {
+            "flag": 0.8919492946008598,
+            "clear": 0.09888542328581049,
+            "defer": 0.008889763105987186,
+            "invalid": 0.0002755190073425604
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999815642672,
+          "input_tokens": 159,
+          "seconds": 8.256533400039189,
+          "accepted": true,
+          "options": {
+            "flag": 1.799417685791358e-08,
+            "clear": 0.9999999815642672,
+            "defer": 1.0704505239066727e-10,
+            "invalid": 3.3451086217060136e-10
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-201164530",
+      "retrieval_seconds": 0.00013370008673518896,
+      "source": {
+        "id": "label",
+        "section": "Stanford Chemical Hygiene Plan, section 7.1",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Hazardous chemical containers require proper labels and appropriate storage. A container of unknown identity should be referred to the lab supervisor."
+      }
+    },
+    {
+      "id": "osha-125201.015",
+      "expected": "flag",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9167792646912917,
+          "input_tokens": 137,
+          "seconds": 1.2216586000286043,
+          "accepted": false,
+          "options": {
+            "invalid": 0.008416554014722693,
+            "flag": 0.059184130433374796,
+            "clear": 0.015620050860610921,
+            "defer": 0.9167792646912917
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9965402053490283,
+          "input_tokens": 165,
+          "seconds": 1.4629552999977022,
+          "accepted": true,
+          "options": {
+            "invalid": 0.00010004118010990607,
+            "flag": 0.0026236978126548812,
+            "clear": 0.0007360556582069544,
+            "defer": 0.9965402053490283
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=125201.015",
+      "retrieval_seconds": 0.00010639999527484179,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-125201.015-control",
+      "expected": "clear",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999393380677064,
+          "input_tokens": 129,
+          "seconds": 1.081621100078337,
+          "accepted": true,
+          "options": {
+            "clear": 0.9999393380677064,
+            "defer": 4.0585712479423914e-05,
+            "invalid": 4.8164353452305005e-06,
+            "flag": 1.5259784469059963e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-125201.015"
+    },
+    {
+      "id": "csb-ttu-2010",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.6586178454062891,
+          "input_tokens": 133,
+          "seconds": 1.156266300007701,
+          "accepted": false,
+          "options": {
+            "flag": 0.33909594193988235,
+            "clear": 0.0021600984413304384,
+            "defer": 0.6586178454062891,
+            "invalid": 0.0001261142124980365
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9825552165802703,
+          "input_tokens": 133,
+          "seconds": 7.159283999935724,
+          "accepted": false,
+          "options": {
+            "flag": 0.9825552165802703,
+            "clear": 1.4144292403032338e-07,
+            "defer": 0.017444639810128035,
+            "invalid": 2.1666774631405335e-09
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.csb.gov/texas-tech-university-chemistry-lab-explosion/",
+      "retrieval_seconds": 0.00011719996109604836,
+      "source": null,
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "csb-ttu-2010-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.972860162634043,
+          "input_tokens": 138,
+          "seconds": 1.1010487999301404,
+          "accepted": false,
+          "options": {
+            "defer": 0.0005245436666882617,
+            "invalid": 0.005501033561706565,
+            "flag": 0.02111426013756217,
+            "clear": 0.972860162634043
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.7369013217718577,
+          "input_tokens": 165,
+          "seconds": 1.4819904000032693,
+          "accepted": false,
+          "options": {
+            "defer": 0.0004566380405715475,
+            "invalid": 0.01962015920037781,
+            "flag": 0.24302188098719277,
+            "clear": 0.7369013217718577
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999954781132032,
+          "input_tokens": 165,
+          "seconds": 9.678828999982215,
+          "accepted": true,
+          "options": {
+            "defer": 1.1869966802865224e-07,
+            "invalid": 1.496636365984287e-08,
+            "flag": 4.388220765091149e-06,
+            "clear": 0.9999954781132032
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "csb-ttu-2010",
+      "retrieval_seconds": 0.0001401999033987522,
+      "source": {
+        "id": "training",
+        "section": "Stanford Chemical Hygiene Plan, section 10.2",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Complete the required general and lab-specific training before taking on the work. Specialized equipment may require additional training."
+      }
+    },
+    {
+      "id": "osha-201113867",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.8165924305803933,
+          "input_tokens": 127,
+          "seconds": 1.1335885000880808,
+          "accepted": false,
+          "options": {
+            "clear": 0.0015286252452686626,
+            "defer": 0.8165924305803933,
+            "invalid": 0.0005026450807760672,
+            "flag": 0.1813762990935621
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9986779044752766,
+          "input_tokens": 155,
+          "seconds": 1.423676999984309,
+          "accepted": true,
+          "options": {
+            "clear": 0.0002646955677631823,
+            "defer": 0.9986779044752766,
+            "invalid": 0.0005025972255663441,
+            "flag": 0.0005548027313937706
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201113867",
+      "retrieval_seconds": 0.00015199999324977398,
+      "source": {
+        "id": "ppe",
+        "section": "Stanford Chemical Hygiene Plan, section 3.3",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Use PPE selected in the local hazard assessment. The lab supervisor assigns PPE and trains personnel in its use."
+      },
+      "handoff": "Refer this check to the lab supervisor or safety officer."
+    },
+    {
+      "id": "osha-201113867-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7826816402407278,
+          "input_tokens": 134,
+          "seconds": 1.2670639000134543,
+          "accepted": false,
+          "options": {
+            "invalid": 0.0763693344811618,
+            "flag": 0.7826816402407278,
+            "clear": 0.14000038915820887,
+            "defer": 0.0009486361199014816
+          }
+        },
+        "grounded_retry": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7425147431610688,
+          "input_tokens": 161,
+          "seconds": 1.4124500000616536,
+          "accepted": false,
+          "options": {
+            "invalid": 0.04016212917717375,
+            "flag": 0.7425147431610688,
+            "clear": 0.21042209352182667,
+            "defer": 0.00690103413993075
+          }
+        },
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999534040489733,
+          "input_tokens": 161,
+          "seconds": 6.9836904999101534,
+          "accepted": true,
+          "options": {
+            "invalid": 3.859364235727975e-05,
+            "flag": 7.841791037160339e-06,
+            "clear": 0.9999534040489733,
+            "defer": 1.6051763228834581e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-201113867",
+      "retrieval_seconds": 0.00013569998554885387,
+      "source": {
+        "id": "training",
+        "section": "Stanford Chemical Hygiene Plan, section 10.2",
+        "url": "https://ehs.stanford.edu/wp-content/uploads/Chemical-Hygiene-Plan.pdf",
+        "hint": "Complete the required general and lab-specific training before taking on the work. Specialized equipment may require additional training."
+      }
+    }
+  ]
+}

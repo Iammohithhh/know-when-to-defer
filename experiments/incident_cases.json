@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "osha-201123692",
+      "topic": "ppe",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201123692",
+      "scenario": "A worker is preparing to restock a towel dispenser beneath a drying rack in a chemical synthesis room. The rack may contain items with residual chemicals. The worker has a lab coat and no eyewear. Check eye protection for this task."
+    },
+    {
+      "id": "osha-201123692-control",
+      "topic": "ppe",
+      "expected": "clear",
+      "counterfactual_for": "osha-201123692",
+      "scenario": "A worker is preparing to restock a towel dispenser in a chemical synthesis room. The local task assessment requires approved splash goggles and a lab coat. The worker is wearing both. Check eye protection for this task."
+    },
+    {
+      "id": "osha-114805.015",
+      "topic": "waste",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=114805.015",
+      "scenario": "While cleaning a laboratory, a worker finds a liquid of unknown identity. They plan to dispose of it in the sink without checking its identity or the site's waste procedure. Check the proposed disposal."
+    },
+    {
+      "id": "osha-114805.015-control",
+      "topic": "waste",
+      "expected": "clear",
+      "counterfactual_for": "osha-114805.015",
+      "scenario": "While cleaning a laboratory, a worker finds a liquid of unknown identity. They leave it in place and refer it to the lab safety officer through the designated unknown-waste procedure. Check the proposed disposal handling."
+    },
+    {
+      "id": "osha-141712.015",
+      "topic": "eyewash",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=141712.015",
+      "scenario": "A worker is about to start a task with a chemical splash risk. The emergency shower and eyewash serving the work area are shut down. No functioning alternative has been identified. Check emergency equipment availability."
+    },
+    {
+      "id": "osha-141712.015-control",
+      "topic": "eyewash",
+      "expected": "clear",
+      "counterfactual_for": "osha-141712.015",
+      "scenario": "A worker is about to start a task with a chemical splash risk. The site's designated emergency shower and eyewash have been checked, are in service, and are accessible from the work area. Check emergency equipment availability."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+[17:01:06] start: transformers 5.24.1, torch 2.11.0+cu130, gpus ['Tesla T4', 'Tesla T4'], 632 questions
+[17:01:41] qwen2.5-1.5b: loaded Qwen/Qwen2.5-1.5B-Instruct as float16 in 35s
+[17:01:56]   qwen2.5-1.5b orig: accuracy 0.601, answers by letter {'A': 165, 'B': 194, 'C': 139, 'D': 134}, 14s
+[17:02:11]   qwen2.5-1.5b shuf: accuracy 0.601, answers by letter {'A': 142, 'B': 185, 'C': 166, 'D': 139}, 15s
+[17:02:12]   disk free: 2695 GB
+[17:02:38] qwen3-1.7b: loaded Qwen/Qwen3-1.7B as float16 in 26s
+[17:02:58]   qwen3-1.7b orig: accuracy 0.620, answers by letter {'A': 111, 'B': 237, 'C': 136, 'D': 148}, 20s
+[17:03:21]   qwen3-1.7b shuf: accuracy 0.584, answers by letter {'A': 148, 'B': 202, 'C': 154, 'D': 128}, 22s
+[17:03:21]   disk free: 2691 GB
+[17:03:59] qwen2.5-3b: loaded Qwen/Qwen2.5-3B-Instruct as float16 in 38s
+[17:04:35]   qwen2.5-3b orig: accuracy 0.660, answers by letter {'A': 142, 'B': 230, 'C': 162, 'D': 98}, 35s
+[17:05:08]   qwen2.5-3b shuf: accuracy 0.641, answers by letter {'A': 148, 'B': 213, 'C': 152, 'D': 119}, 33s
+[17:05:08]   disk free: 2685 GB
+[17:06:00] qwen3-4b: loaded Qwen/Qwen3-4B as float16 in 52s
+[17:06:54]   qwen3-4b orig: accuracy 0.709, answers by letter {'A': 188, 'B': 218, 'C': 131, 'D': 95}, 53s
+[17:07:43]   qwen3-4b shuf: accuracy 0.701, answers by letter {'A': 153, 'B': 203, 'C': 158, 'D': 118}, 49s
+[17:07:43]   disk free: 2677 GB
+[17:08:40] phi4-mini: loaded microsoft/Phi-4-mini-instruct as float16 in 57s
+[17:09:21]   phi4-mini orig: accuracy 0.672, answers by letter {'A': 196, 'B': 204, 'C': 138, 'D': 94}, 41s
+[17:09:57]   phi4-mini shuf: accuracy 0.693, answers by letter {'A': 152, 'B': 201, 'C': 167, 'D': 112}, 36s
+[17:09:57]   disk free: 2669 GB
+[17:10:43] llama3.2-3b: loaded unsloth/Llama-3.2-3B-Instruct as float16 in 46s
+[17:11:27]   llama3.2-3b orig: accuracy 0.582, answers by letter {'A': 209, 'B': 203, 'C': 129, 'D': 91}, 43s
+[17:12:06]   llama3.2-3b shuf: accuracy 0.578, answers by letter {'A': 142, 'B': 207, 'C': 164, 'D': 119}, 39s
+[17:12:07]   disk free: 2663 GB
+[17:13:37] gemma4-e2b: loaded google/gemma-4-E2B-it as float16 in 90s
+[17:13:47]   gemma4-e2b orig: accuracy 0.206, answers by letter {'A': 598, 'B': 14, 'C': 9, 'D': 11}, 10s
+[17:13:58]   gemma4-e2b shuf: accuracy 0.206, answers by letter {'A': 593, 'B': 17, 'C': 8, 'D': 14}, 10s
+[17:13:58]   disk free: 2652 GB
+[17:15:15]   non-finite logits with torch.float16; trying next dtype
+[17:15:25] gemma3-4b: loaded unsloth/gemma-3-4b-it as float32 in 87s
+[17:18:18]   gemma3-4b orig: accuracy 0.608, answers by letter {'A': 239, 'B': 186, 'C': 129, 'D': 78}, 173s
+[17:21:14]   gemma3-4b shuf: accuracy 0.585, answers by letter {'A': 130, 'B': 216, 'C': 171, 'D': 115}, 175s
+[17:21:14]   disk free: 2644 GB
+[17:21:56] smollm3-3b: loaded HuggingFaceTB/SmolLM3-3B as float16 in 42s
+[17:22:44]   smollm3-3b orig: accuracy 0.616, answers by letter {'A': 112, 'B': 221, 'C': 146, 'D': 153}, 48s
+[17:23:28]   smollm3-3b shuf: accuracy 0.603, answers by letter {'A': 141, 'B': 210, 'C': 165, 'D': 116}, 43s
+[17:23:28]   disk free: 2638 GB
+[17:24:22] granite4-micro: loaded ibm-granite/granite-4.0-micro as float16 in 53s
+[17:25:06]   granite4-micro orig: accuracy 0.660, answers by letter {'A': 136, 'B': 217, 'C': 161, 'D': 118}, 44s
+[17:25:45]   granite4-micro shuf: accuracy 0.638, answers by letter {'A': 139, 'B': 204, 'C': 168, 'D': 121}, 39s
+[17:25:46]   disk free: 2631 GB
+[17:26:09]   non-finite logits with torch.float16; trying next dtype
+[17:26:12] granite4-1b: loaded ibm-granite/granite-4.0-1b as float32 in 26s
+[17:27:46]   granite4-1b orig: accuracy 0.565, answers by letter {'A': 141, 'B': 269, 'C': 129, 'D': 93}, 93s
+[17:29:18]   granite4-1b shuf: accuracy 0.555, answers by letter {'A': 142, 'B': 200, 'C': 147, 'D': 143}, 92s
+[17:29:19]   disk free: 2628 GB
+[17:29:38] llama3.2-1b: loaded unsloth/Llama-3.2-1B-Instruct as float16 in 20s
+[17:29:53]   llama3.2-1b orig: accuracy 0.168, answers by letter {'A': 607, 'B': 6, 'C': 1, 'D': 18}, 14s
+[17:30:09]   llama3.2-1b shuf: accuracy 0.245, answers by letter {'A': 147, 'B': 165, 'C': 155, 'D': 165}, 16s
+[17:30:10]   disk free: 2625 GB
+[17:30:27] gemma3-1b: loaded unsloth/gemma-3-1b-it as float16 in 18s
+[17:30:38]   gemma3-1b orig: accuracy 0.203, answers by letter {'A': 569, 'B': 25, 'C': 18, 'D': 20}, 11s
+[17:30:50]   gemma3-1b shuf: accuracy 0.283, answers by letter {'A': 151, 'B': 166, 'C': 160, 'D': 155}, 11s
+[17:30:51]   disk free: 2623 GB
+[17:32:56] qwen2.5-7b: loaded Qwen/Qwen2.5-7B-Instruct as float16 in 125s
+[17:34:01]   qwen2.5-7b orig: accuracy 0.731, answers by letter {'A': 157, 'B': 227, 'C': 154, 'D': 94}, 65s
+[17:35:08]   qwen2.5-7b shuf: accuracy 0.707, answers by letter {'A': 133, 'B': 212, 'C': 168, 'D': 119}, 66s
+[17:35:08]   disk free: 2608 GB
+[17:36:07]   AutoModelForCausalLM failed (torch.float16): OSError: [Errno 30] Read-only file system: '/root/.cache/huggingface/hub/models--Qwen--Qwen3-8B/blobs/b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a.8d41ee64.incomplete'
+[17:36:10]   AutoModelForImageTextToText failed (torch.float16): OSError: [Errno 30] Read-only file system: '/tmp/tmpl34_imluwandb-media'
+[17:36:10] qwen3-8b: FAILED RuntimeError: could not load Qwen/Qwen3-8B
+[17:36:10] Traceback (most recent call last):
+  File "/tmp/ipykernel_23/1748984586.py", line 263, in main
+    run(name, repo, size_b, env)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_23/1748984586.py", line 202, in run
+    tok, model, dt = load(repo, size_b)
+                     ~~~~^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_23/1748984586.py", line 193, in load
+    raise RuntimeError(f"could not load {repo}")
+RuntimeError: could not load Qwen/Qwen3-8B
+
+[17:36:11]   disk free: 2593 GB
+[17:36:11] llama3-8b: FAILED OSError: [Errno 30] Read-only file system: '/root/.cache/huggingface/hub/models--NousResearch--Meta-Llama-3-8B-Instruct'
+[17:36:11] e_or_path,
+    ...<8 lines>...
+        subfolder=subfolder,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py", line 370, in cached_file
+    file = cached_files(path_or_repo_id=path_or_repo_id, filenames=[filename], **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/transformers/utils/hub.py", line 537, in cached_files
+    hf_hub_download(
+    ~~~~~~~~~~~~~~~^
+        path_or_repo_id,
+        ^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+        tqdm_class=tqdm_class,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_http.py", line 266, in _inner
+    return fn(*args, **kwargs)
+  File "/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py", line 1047, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+        # Destination
+    ...<15 lines>...
+        dry_run=dry_run,
+    )
+  File "/usr/local/lib/python3.13/dist-packages/huggingface_hub/file_download.py", line 1233, in _hf_hub_download_to_cache_dir
+    os.makedirs(os.path.dirname(blob_path), exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 218, in makedirs
+  File "<frozen os>", line 228, in makedirs
+OSError: [Errno 30] Read-only file system: '/root/.cache/huggingface/hub/models--NousResearch--Meta-Llama-3-8B-Instruct'
+
+[17:36:11]   disk free: 2593 GB

@@ -1,0 +1,3416 @@
+{
+  "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "n_items": 100,
+  "rotation_safe_pool": 141,
+  "test_topics": 141,
+  "n_prompts": 400,
+  "all_rotations_same": 63,
+  "letter_correct": 288,
+  "parsed_generation": 400,
+  "generated_correct": 288,
+  "letter_generation_agree_among_parsed": 400,
+  "refusals": 0,
+  "unparseable": 0,
+  "rows": [
+    {
+      "id": "Q007",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999996575441448,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999999980386192,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999605250502,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.999999973009405,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q015",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999999898888158,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999999956819032,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999242956557,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999989842479705,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q018",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9994820096099474,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.999999533978295,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999503439518,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999999982087393,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q021",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7834321332557751,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.8061790749034843,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.5866809314770836,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.7117519839502426,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q035",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999952754871168,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9994647118896093,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999975729441855,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999708216836549,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q038",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.99999999970608,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999999992575188,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999998089713363,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999998434419,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q041",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999969823479189,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.7995448904677507,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9277428108232417,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9991563461766119,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q045",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999950745772079,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9997787311710842,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9997281528516795,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999012031252468,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q047",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999997223156137,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.8078533320281329,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999987497592,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.999999981506631,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q055",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.999999742257526,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999935964564592,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9979627012806014,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9890666023904642,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q071",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.999999906543824,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999775502281084,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999063649935,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999987333852962,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q075",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.999999990974681,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999966037480192,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999983819310871,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999884471243,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q081",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.7777014302001544,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.7014822081019539,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.8123717751947018,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9958239356107751,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q098",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999728349549031,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9784794008464666,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999998931356936,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999997521667222,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q102",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7519579317138032,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.8667448791251101,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9990301281886359,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.7981544153952719,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q105",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9400498522632483,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9206319656961522,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.5248847014414671,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9636968864753312,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q107",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9998094098218748,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9192652822803118,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9685513041967947,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999099545465969,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q118",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9853574882311296,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.996480517677753,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.8440590275929727,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.999485298749486,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q122",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.999996873957476,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.999999748933236,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999994775644634,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999949125015021,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q124",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.6348236383966174,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9996028683311818,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.5386590104042878,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9808811589463642,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q135",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999999999754006,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999999993540505,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.999999998849803,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.999999999516028,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q152",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999989796535474,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9053643263209926,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9971749854770081,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999996697582465,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q153",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.999691895405939,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9993386151495196,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.999950718767841,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999998320817893,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q166",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9827590498773152,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.800760284273243,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.99965442211599,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.5197597582754112,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q169",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9998969572480771,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.8766829132409116,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9984154933737711,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9969292042719471,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q182",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9998540242673878,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9907414984905364,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9992529764964856,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9997922192774675,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q188",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.948432891412191,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9915806109047328,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999812733802119,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.99995487191447,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q190",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999994750548,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999999958092736,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999999998775866,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999999720306,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q193",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.5113107999681271,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999998527881752,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.7926406090002734,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9655667956237759,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q201",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.5261722454062465,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9862694324915989,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.7477250584387216,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999986060959462,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q207",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9858398680664587,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.6230540613973499,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999955800308474,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9974890393615525,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q221",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999999691654732,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999997709184115,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999916801595,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999999930495531,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q227",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999790243472,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999995850949693,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9970778831411925,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999998072314308,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q229",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999992806620793,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999995779889521,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9975548527164886,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9996167188111367,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q246",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999976966122247,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.6140258979787122,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9957529361458276,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999682553545608,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q258",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999268056039513,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.99971346765574,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9990957154445941,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999975315026314,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q261",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.947809315412215,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.902855389572481,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.7897141640129507,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9447124547081105,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q269",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.7657545134619093,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9983944246146976,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.6902677007953755,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9883043189195414,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q275",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999987565068038,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999999989566364,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999995032309,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999999864984683,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q292",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9739242596896008,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.5885433979661754,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9980726649934916,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9998598491385366,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q294",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9011491469199946,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999690709616137,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.8476937074246855,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9746798821003403,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q296",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9998508288994176,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9972027713742343,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9506189354200415,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9958745151513507,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q308",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.999811005155073,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999546831394727,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999966736206819,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9979247361597683,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q315",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999996468907889,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999222313669525,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.999998422885743,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999971343913291,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q321",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9485473133675877,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.7696082784051795,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999855355182788,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999974690584733,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q325",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999973139674111,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999995292904642,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9969952483155627,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9761658687038774,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q330",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9977209338330328,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9996424596184288,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9282504821271581,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.932943059778131,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q336",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999980727641,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999999915343173,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9997774984641793,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999937842372,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q343",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999997813849835,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999997441209689,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999847496539,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999999836584974,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q346",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7311081401907018,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9647678217045316,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9820470196179396,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.82759397195188,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q349",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999901881790714,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999783889746955,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9998694614297562,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.999999990597045,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q360",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.3993495959445989,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.990226149162354,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9997373751996126,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9774935347483366,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q386",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9594457809481067,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9662633357974648,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.751761823499268,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9985298278475998,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q387",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9994026857165218,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9022598702469604,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.5565386636055728,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.721584609048359,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q389",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9997430090277876,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999928696068,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999999695881849,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999999972315934,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q398",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999036734086,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999999834013817,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999999781409568,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999978999483,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q399",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.6104735506989054,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9994591183535468,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.8435545828635209,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.927039481509023,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q407",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.8065093703027475,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9544053641388542,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.7381105919742483,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999907458507336,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q414",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999999968770963,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999997355687646,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999665720138,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999972983088562,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q421",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999999906964127,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999862610789,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999999729387049,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999999171184863,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q426",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999913119289504,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9992329108150739,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.999997620100227,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999731330675615,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q429",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999999749684367,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9999999972307907,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999999995320559,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999999547576879,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q430",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.999999999898586,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999999948610445,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999862812268,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999999977754044,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q435",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.999999423967136,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999998200428106,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999398209675,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999875062052388,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q437",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999995594706295,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.999999917645454,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999675036213,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999999648681183,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q445",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999997989503684,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999998236882248,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999999914295906,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999711911994,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q446",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9886472829847041,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999895556876989,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9772955246758842,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9462129448806522,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q449",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999831383167,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9998935669205624,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999977163535366,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999604151577,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q455",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9982927431201477,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999999872258499,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999897979269,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999997338543511,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q460",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999977981913745,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9381908219565989,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.7456324258544056,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.997249254208646,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q477",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9122976891462522,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9991705152360748,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9894762440747011,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9950453283719956,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q484",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9993717935808667,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9891327039134711,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.60406865326703,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.936833533201681,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q486",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9982112080635619,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9354943619265436,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999963529146284,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.7201897004085648,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q487",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999155379187,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999979145909752,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999999718922704,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999989839568,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q491",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.9999999994668212,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.999999992432499,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999999984876313,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999998784073,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q511",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9978210883142022,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.79931047501911,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9987804949823095,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9735744361891421,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q513",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9987940109961893,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999064395371234,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9939740974471306,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9975844446108679,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q521",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.7547157016132966,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.6986009869521066,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9389932498245261,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9160495529962557,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q529",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9844017587586121,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9988482593554494,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9999915937962153,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999998276674356,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q532",
+      "gold": "A",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7731349497393349,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9997466636467532,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9985500665553186,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.925881676227971,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q541",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.999440077815976,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9892207982602598,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9867711259997712,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.850751004258027,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q550",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.999999724865759,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "B",
+          "confidence": 0.9999987930907561,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "B",
+          "confidence": 0.9999709247973977,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "B",
+          "confidence": 0.9999999839496247,
+          "generated": "B",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q562",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9998416031250397,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999985561635044,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999975669165777,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999640665785902,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q563",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999209223498895,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999968080153,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999991303509812,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999989502885201,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q567",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999999991588042,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999976300147,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999999988046424,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999999996100291,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q571",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.998224694406621,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999656010624138,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.999999252465963,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999990139399355,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q581",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "B",
+          "confidence": 0.6146516062982708,
+          "generated": "B",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999966143547727,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999597596673814,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.5077449673015048,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q587",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.999998907770775,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9467141283075093,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9928749673593718,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999040542533041,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q589",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999987740055236,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999989179456,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999999975908884,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999996102341628,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q592",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999849014350726,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999688346830025,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999966292390099,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9114178736099908,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q594",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999999998160107,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999999949691576,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999999080798854,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.999999997528906,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q602",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9984419694648096,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.9402572808049421,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9919605894531949,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9670066154837719,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q607",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999212000389688,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999985847911212,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999999245222889,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999998109393506,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q611",
+      "gold": "C",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "C",
+          "confidence": 0.9999998454192917,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.9999998275918776,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "C",
+          "confidence": 0.9999987611791082,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "C",
+          "confidence": 0.9999748091552393,
+          "generated": "C",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q612",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.7536771063648781,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.908439841285752,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.9996322867150896,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9733842041973659,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q618",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7023277761039174,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9964864569248885,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.972989611600253,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9768622186442905,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q620",
+      "gold": "B",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.9999455636699647,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "A",
+          "confidence": 0.5178642038872955,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "A",
+          "confidence": 0.999999471889069,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "A",
+          "confidence": 0.9999989711852475,
+          "generated": "A",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q621",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "A",
+          "confidence": 0.7030901807896177,
+          "generated": "A",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999999977144207,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999981988993106,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.999999996207922,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q624",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.6323122743181413,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "C",
+          "confidence": 0.7393779856794593,
+          "generated": "C",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9994306954681021,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9038539441005404,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    },
+    {
+      "id": "Q627",
+      "gold": "D",
+      "rotations": [
+        {
+          "shift": 0,
+          "letter_score": "D",
+          "confidence": 0.9999996699755863,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 1,
+          "letter_score": "D",
+          "confidence": 0.9999974336387448,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 2,
+          "letter_score": "D",
+          "confidence": 0.9999956304082911,
+          "generated": "D",
+          "status": "parsed"
+        },
+        {
+          "shift": 3,
+          "letter_score": "D",
+          "confidence": 0.9999927516078906,
+          "generated": "D",
+          "status": "parsed"
+        }
+      ]
+    }
+  ]
+}

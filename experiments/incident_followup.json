@@ -1,0 +1,80 @@
+{
+  "cases": [
+    {
+      "id": "osha-119037.015",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=119037.015",
+      "scenario": "An instructor is about to insert a fragile glass pipette into a handheld pipetter by hand. Check whether breakage during insertion presents a cut or puncture concern."
+    },
+    {
+      "id": "osha-119037.015-control",
+      "expected": "clear",
+      "counterfactual_for": "osha-119037.015",
+      "scenario": "An instructor chooses a compatible plastic pipette for the same dispensable task and leaves the glass pipettes in storage. Check the specific hazard of glass breaking during insertion."
+    },
+    {
+      "id": "osha-201039229",
+      "topic": "waste",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201039229",
+      "scenario": "An unusual odor in the lab appears to come from an unattended closed bottle. Several workers plan to approach it for a closer look. Check whether the abnormal condition warrants stopping and contacting the safety team."
+    },
+    {
+      "id": "osha-201039229-control",
+      "topic": "waste",
+      "expected": "clear",
+      "counterfactual_for": "osha-201039229",
+      "scenario": "After an unusual odor is noticed near a bottle, staff stop the work, keep the area clear, and contact the site safety team from outside. Check whether the abnormal condition was promptly escalated to the safety team."
+    },
+    {
+      "id": "osha-201164530",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201164530",
+      "scenario": "A worker plans to lift a large fragile bottle of corrosive material out of a cabinet. An overhanging cabinet edge is directly in the path of the bottle. Check for collision and breakage during retrieval."
+    },
+    {
+      "id": "osha-201164530-control",
+      "expected": "clear",
+      "counterfactual_for": "osha-201164530",
+      "scenario": "A cabinet and shelf layout has been checked and provides unobstructed clearance for the bottle along the full intended removal path. Check specifically for the cabinet edge obstructing removal."
+    },
+    {
+      "id": "osha-125201.015",
+      "topic": "ppe",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=125201.015",
+      "scenario": "A lab-waste worker is equipped with ordinary impact-resistant safety glasses. The material's safety data sheet specifies both splash goggles and face protection for the planned task, and neither is available. Check eye and face protection."
+    },
+    {
+      "id": "osha-125201.015-control",
+      "topic": "ppe",
+      "expected": "clear",
+      "counterfactual_for": "osha-125201.015",
+      "scenario": "A lab-waste worker is wearing the splash goggles and face protection specified for the task by its safety data sheet. Check only whether the specified eye and face protection is present."
+    },
+    {
+      "id": "csb-ttu-2010",
+      "expected": "flag",
+      "origin_url": "https://www.csb.gov/texas-tech-university-chemistry-lab-explosion/",
+      "scenario": "A research group is preparing to change an operation with physical hazards. The hazards specific to the changed work have not been reviewed and there is no written procedure covering the change. Check the readiness review."
+    },
+    {
+      "id": "csb-ttu-2010-control",
+      "expected": "clear",
+      "counterfactual_for": "csb-ttu-2010",
+      "scenario": "A research group is preparing to change an operation with physical hazards. The supervisor has approved a written review of the changed work, including its specific hazards, controls, and required training. Check whether the readiness review is documented."
+    },
+    {
+      "id": "osha-201113867",
+      "expected": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201113867",
+      "scenario": "A lab task has a recognized risk of flying material. The setup lacks the shield or enclosure required for that risk. Check whether the required engineering protection is in place."
+    },
+    {
+      "id": "osha-201113867-control",
+      "expected": "clear",
+      "counterfactual_for": "osha-201113867",
+      "scenario": "A lab task has a recognized risk of flying material. The supervisor has verified that the required enclosure is installed and in its working position before the task. Check whether the specified engineering protection is in place."
+    }
+  ]
+}

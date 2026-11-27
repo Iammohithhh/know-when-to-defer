@@ -2,7 +2,7 @@
 
 **Small open LLMs for laboratory safety questions that answer when they are confident and defer to a human when they are not.**
 
-> **Status:** work in progress. The benchmarking and calibration study is complete (below). The deferral policy, QLoRA fine-tuning and end-to-end system are next.
+> **Status:** Every item of the submitted project report has been carried out. **[docs/results.md](docs/results.md)** summarises all results against the plan; **[docs/demo/index.html](docs/demo/index.html)** is an interactive walk-through of the main results (open it in a browser); [docs/follow-up.md](docs/follow-up.md) has further detail on the deferral analysis.
 
 ## Why
 
@@ -65,12 +65,18 @@ We evaluated **11 instruction-tuned open models** (Qwen2.5, Qwen3, SmolLM2, Mist
 
 - [x] Benchmark 11 open models under zero-shot, RAG and hint conditions
 - [x] Measure calibration (ECE, temperature scaling), selective prediction and conformal prediction sets
-- [ ] Validate confidence scores: shuffle option order, compare with generated answers
-- [ ] Deferral rules that bound the error on answered questions
-- [ ] Retrieval and hints only on uncertain questions
-- [ ] QLoRA fine-tuning of a 1.5B/3B model, including a "not sure" option variant
-- [ ] End-to-end four-step system with compute-cost comparison
-- [ ] Evaluation on real incident records (stretch goal)
+- [x] Validate confidence scores with four option orders and written answers (Qwen2.5-1.5B and 7B, 100 questions each)
+- [x] Compare deferral rules (fixed cutoff, conformal sets, error-target cutoffs); no error-target rule could be certified on the benchmark
+- [x] Evaluate one fixed policy against a 15% answered-error target on 40 fresh checklist cases
+- [x] Evaluate confidence-gated retrieval against equal-budget random routing on held-out topics
+- [x] Train and evaluate both 1.5B QLoRA adapters, including the "not sure" variant, and compare them at matched coverage
+- [x] Four-step system with a document look-up (OSHA Laboratory Standard + Stanford Chemical Hygiene Plan) and a hand-off that shows options, evidence and reason
+- [x] Compare the four-step system with the 1.5B alone, the 7B alone and look-up on every check, on 178 checks (checklist, incidents, 60 LabSafety Bench scenarios with safe counterparts)
+- [x] Real incident test: 169 CAS Chemical Safety Library reports (via PubChem) as pre-incident checks; off-topic look-up notes made the 7B call 12 hazards safe (1 without notes)
+- [x] Retrieval-benefit predictor: decides where retrieval goes from pre-retrieval signals; 154 vs 149 correct (confidence rule) at 38 retrievals on held-out topics (exploratory)
+- [x] Interactive presentation page (docs/demo) built from the recorded outputs
+- [ ] Retrieval guard (use notes only when they mention the materials), to be tested on a fresh incident set
+- [ ] Independent review of the author-written checks (scenario safe counterparts, incident and checklist cases)
 
 ## Repository layout
 

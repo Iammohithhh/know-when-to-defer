@@ -1,0 +1,432 @@
+<title>Know When to Defer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research talk shown to examiners, every number from a saved result
+   IDEA laboratory hazard signage: GHS red for danger, safety green, safety yellow for "a tool was used"
+   PICTURE each scene is one live picture: answer cards that move, question dots that flip, a route a check travels
+   COLOUR white ground, near-black ink, GHS red #d7191c, safety green #12803c, safety yellow #f5c400, grey for deferred
+   TYPE Barlow Condensed 700 for scene titles and big figures, Inter for text
+   LAYOUT laptop: scene title and figures across the top, picture full width beneath, controls on its right; phone: title, picture, controls stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111315);--ink:light-dark(#141414,#ececec);--soft:light-dark(#5b5f66,#a7abb2);--line:light-dark(#e3e5e8,#2b2f34);--panel:light-dark(#f6f7f8,#1a1d20);--red:light-dark(#d7191c,#ff5a5c);--green:light-dark(#12803c,#3ccf73);--yellow:#f5c400;--grey:light-dark(#b9bdc3,#5a5f66);--oa:#2b6cb0;--ob:#dd6b20;--oc:#7b4fc9;--od:#2c8a8b}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px,env(safe-area-inset-right,0px)) 10px max(5vw,16px,env(safe-area-inset-left,0px))}
+nav .wrap{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline}
+nav b{font:700 22px/1 "Barlow Condensed",sans-serif;margin-right:auto}
+nav a{color:var(--soft);text-decoration:none;font-size:14px;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+h1,h2{font:700 clamp(32px,4.4vw,52px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.01em;margin:0 0 10px}
+h3{font:700 22px/1.15 "Barlow Condensed",sans-serif;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lede{color:var(--soft);font-size:17px}
+.head{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:22px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px}
+.fig-n{font:700 clamp(30px,3.6vw,44px)/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.fig-l{font-size:13px;color:var(--soft)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+button{font:600 14px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:hover{border-color:var(--soft)}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+input[type=range]{width:100%;accent-color:var(--ink);height:44px}
+select{font:15px Inter,sans-serif;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+.small{font-size:13px;color:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--soft);margin:8px 0}
+.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+/* scene 1 */
+.qcard{font-size:17px;font-weight:600;margin-bottom:12px}
+.opts{position:relative;height:248px}
+.opt{position:absolute;left:0;right:0;height:54px;border-radius:9px;border:2px solid var(--line);background:var(--bg);display:flex;align-items:center;gap:12px;padding:0 14px;transition:top .6s cubic-bezier(.3,.7,.2,1),border-color .3s,box-shadow .3s;font-size:15px}
+.opt .pos{font:700 22px/1 "Barlow Condensed",sans-serif;width:22px;color:var(--soft)}
+.opt .sw{width:10px;align-self:stretch;margin:8px 0;border-radius:4px}
+.opt.pick{border-color:var(--ink);box-shadow:0 0 0 3px var(--yellow)}
+.opt .conf{margin-left:auto;font:700 20px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.flipgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px}
+.cell{height:9px;border-radius:2px}
+.cell.u{outline:1px solid var(--ink)}
+/* dots */
+.dots{position:relative;width:100%}
+.dot{position:absolute;width:14px;height:14px;border-radius:50%;transition:left .6s,top .6s,background .3s,box-shadow .3s;cursor:pointer;border:2px solid transparent}
+.dot.c{background:var(--ink)}
+.dot.w{background:transparent;border-color:var(--soft)}
+.dot.fix{background:var(--green);border-color:var(--green)}
+.dot.brk{background:var(--red);border-color:var(--red)}
+.dot.sel{box-shadow:0 0 0 3px var(--yellow)}
+.dot.ok{background:var(--green)}
+.dot.bad{background:var(--red)}
+.dot.def{background:var(--grey)}
+.fig{position:relative;min-height:240px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Inter,sans-serif;fill:var(--soft);paint-order:stroke;stroke:var(--panel);stroke-width:4px}
+/* trace */
+.route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}
+.stn{border:2px solid var(--line);border-radius:10px;padding:12px;background:var(--bg);position:relative}
+.stn.on{border-color:var(--ink)}
+.stn.skip{opacity:.38}
+.stn.final.flag{border-color:var(--red)}
+.stn.final.clear{border-color:var(--green)}
+.stn.final.defer{border-color:var(--grey)}
+.stn .t{font:700 18px/1.1 "Barlow Condensed",sans-serif;margin-bottom:6px}
+.bar{height:8px;border-radius:4px;background:var(--line);margin:6px 0 2px;overflow:hidden}
+.bar>span{display:block;height:100%;background:var(--ink)}
+.case{font-size:16px;white-space:pre-wrap;border-left:4px solid var(--yellow);padding-left:12px;margin:10px 0}
+.ev{font-size:14px;background:var(--panel);border-radius:8px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
+.reveal{border-top:1px dashed var(--line);margin-top:12px;padding-top:12px}
+/* evidence effect bars */
+.evgrp{margin:8px 0 12px}
+.evrow{display:grid;grid-template-columns:96px 1fr 36px;gap:8px;align-items:center;margin:3px 0}
+.evtrack{height:14px;background:var(--line);border-radius:3px;overflow:hidden}
+.evtrack span{display:block;height:100%}
+/* cas cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px}
+.card{border:2px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;background:var(--bg);min-height:190px;display:flex;flex-direction:column}
+.card .m{font:700 20px/1.15 "Barlow Condensed",sans-serif;margin-bottom:8px}
+.card .d{margin-top:auto;font-weight:700}
+.card.open{border-color:var(--ink)}
+.tag{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:2px 8px;color:#fff}
+.tag.flag{background:var(--red)}.tag.clear{background:var(--green)}.tag.defer{background:#6b7078}
+.hbar{display:flex;height:26px;border-radius:6px;overflow:hidden;margin:4px 0 10px}
+.hbar span{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;white-space:nowrap;overflow:hidden}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{font-weight:600;color:var(--soft)}
+td.num{font-variant-numeric:tabular-nums}
+.take{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:14px;margin-top:18px}
+@media(max-width:900px){.head,.grid2{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.opt{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.opt,.dot{transition:none}}
+</style>
+
+<nav><div class="wrap"><b>Know When to Defer</b><a href="#flip">Confidence</a><a href="#budget">Where help goes</a><a href="#dial">Deferral dial</a><a href="#trace">Follow a check</a><a href="#cas">Real incidents</a><a href="#results">Results</a></div></nav>
+
+<section class="band" id="flip"><div class="wrap">
+  <div class="head">
+    <div><h1>99% confident. Different answer.</h1>
+      <p class="lede">We changed only where the options appear. The model changed its answer and stayed just as sure. Raw model confidence is shown, not the chance of being right.</p></div>
+    <div class="figs" id="flipFigs"></div>
+  </div>
+  <div class="grid2">
+    <div class="panel">
+      <div class="qcard" id="qText"></div>
+      <div class="opts" id="opts"></div>
+      <div class="btns" id="orderBtns"></div>
+      <p class="small" id="qNote"></p>
+    </div>
+    <div>
+      <h3>All 100 test questions, four orders each</h3>
+      <div class="btns" id="flipModel"></div>
+      <p class="small">Each row is a question, each column an option order; the colour is the option the model chose. Outlined rows changed their answer.</p>
+      <div class="flipgrid" id="flipGrid"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="budget"><div class="wrap">
+  <div class="head">
+    <div><h2>You can afford a few look-ups. Where should they go?</h2>
+      <p class="lede">Retrieving notes for every question fixes 23 answers and breaks 21. Spending look-ups only where they are likely to help does better. Qwen2.5-1.5B, 206 test questions.</p></div>
+    <div class="figs" id="budgetFigs"></div>
+  </div>
+  <div class="grid2">
+    <div>
+      <div class="btns" id="policyBtns"></div>
+      <label class="small" for="kRange">Look-ups: <b id="kVal"></b> of 206</label>
+      <input type="range" id="kRange" min="0" max="206" value="38">
+      <div class="key"><span><i style="background:var(--ink)"></i>right without help</span><span><i style="border:2px solid var(--soft)"></i>wrong without help</span><span><i style="background:var(--green)"></i>fixed by look-up</span><span><i style="background:var(--red)"></i>broken by look-up</span><span><i style="box-shadow:0 0 0 3px var(--yellow)"></i>look-up spent</span></div>
+      <div class="dots" id="budgetDots"></div>
+    </div>
+    <div>
+      <div class="panel"><h3>Correct answers by number of look-ups</h3><div class="fig" id="budgetChart"></div>
+        <p class="small">The benefit predictor is a small logistic model trained on the 224 development questions only. It uses the shape of the answer probabilities, the chosen letter and the question length, all known before retrieving.</p></div>
+      <div class="panel" style="margin-top:14px" id="budgetDetail"><p class="small">Click a dot to see the question and what retrieval did to it.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="dial"><div class="wrap">
+  <div class="head">
+    <div><h2>Raising the bar removes errors, and answers</h2>
+      <p class="lede">Each dot is a test question. Answer only when confidence (after temperature scaling) clears the cutoff; otherwise defer to a person.</p></div>
+    <div class="figs" id="dialFigs"></div>
+  </div>
+  <div class="grid2">
+    <div>
+      <div class="btns" id="sysBtns"></div>
+      <label class="small" for="cut">Confidence cutoff: <b id="cutVal"></b></label>
+      <input type="range" id="cut" min="0" max="100" value="60">
+      <div class="key"><span><i style="background:var(--green)"></i>answered, right</span><span><i style="background:var(--red)"></i>answered, wrong</span><span><i style="background:var(--grey)"></i>deferred</span></div>
+      <div class="dots" id="dialDots"></div>
+    </div>
+    <div class="panel"><h3>Wrong among answered vs share answered</h3><div class="fig" id="dialChart" style="min-height:300px"></div>
+      <p class="small">The three-step system asks Qwen2.5-1.5B, then 1.5B with retrieved notes, then Qwen2.5-7B, and defers if none clears the cutoff. Cached outputs of the GPU runs.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="trace"><div class="wrap">
+  <div class="head">
+    <div><h2>Follow one check through the system</h2>
+      <p class="lede">Recorded runs of the four-step workflow on a laptop CPU (Q4 models, cutoff 0.995 at every step). The answer key and the real outcome stay hidden until you reveal them.</p></div>
+    <div><label class="small" for="caseSel">Choose a check</label><br><select id="caseSel"></select><div class="btns" id="setBtns"></div></div>
+  </div>
+  <div class="case" id="caseText"></div>
+  <div class="route" id="route"></div>
+  <div id="evidence"></div>
+  <div class="btns"><button id="revealBtn">Reveal answer key and outcome</button></div>
+  <div class="reveal" id="revealBox" hidden></div>
+</div></section>
+
+<section class="band" id="cas"><div class="wrap">
+  <div class="head">
+    <div><h2 id="casTitle">Would it have warned?</h2>
+      <p class="lede">169 hazardous-reaction reports from the CAS Chemical Safety Library (via PubChem). The system saw only the materials; the outcome was hidden. A referral is counted separately from a warning.</p></div>
+    <div class="figs" id="casFigs"></div>
+  </div>
+  <div class="grid2">
+    <div><h3>Outcome on the 169 reports, by system</h3><div id="casBars"></div>
+      <div class="key"><span><i style="background:var(--red)"></i>flagged the hazard</span><span><i style="background:#6b7078"></i>referred to a person</span><span><i style="background:var(--green)"></i>called it safe (dangerous)</span></div></div>
+    <div><h3 id="evTitle">The look-up notes made the 7B less careful here</h3><div id="evBars"></div>
+      <p class="small" id="evNote"></p></div>
+  </div>
+  <p class="small">Every report describes a combination that went wrong, so a system that always warns would look perfect here. False alarms are therefore measured on the safe actions of the other check sets (Results, below).</p>
+  <h3 style="margin-top:20px">Click a card to see what really happened</h3>
+  <div class="cards" id="casCards"></div>
+</div></section>
+
+<section class="band" id="results"><div class="wrap">
+  <div class="head">
+    <div><h2>The four-step system saves large-model calls, not time</h2>
+      <p class="lede">On our checks and the benchmark scenarios it answers about as many checks as the 7B model alone, at a similar error rate, with fewer 7B calls but more total time on a laptop. On the CAS incident reports it did worse than the 7B alone, because the look-up notes misled the 7B.</p></div>
+  </div>
+  <div class="btns" id="resBtns"></div>
+  <div class="scroll"><table id="resTable"></table></div>
+  <div class="take" id="takeaways"></div>
+</div></section>
+
+<section class="band"><div class="wrap"><p class="small">All figures come from recorded outputs in the project repository (experiments/results). Benchmark: LabSafety Bench (Zhou et al., Nature Machine Intelligence 2026). Exploratory: the benchmark test split informed earlier design decisions. Scenario safe actions and incident checks were written by the authors.</p></div></section>
+
+<script src="demo_data.js"></script>
+<script>
+{
+const D = window.DEMO;
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const L = "ABCD", OC = ["var(--oa)","var(--ob)","var(--oc)","var(--od)"];
+const fig = (n, l) => `<div><div class="fig-n">${esc(n)}</div><div class="fig-l">${esc(l)}</div></div>`;
+const pct = x => (100 * x).toFixed(0) + "%";
+const btnRow = (el, items, cur, on) => { el.innerHTML = items.map(([k, t]) => `<button data-k="${esc(k)}" aria-pressed="${k === cur}">${esc(t)}</button>`).join(""); el.onclick = e => { const b = e.target.closest("button"); if (!b) return; [...el.children].forEach(x => x.setAttribute("aria-pressed", x === b)); on(b.dataset.k); }; };
+const DEC = {flag: "Flag the hazard", clear: "Call it safe", defer: "Refer to a person", invalid: "Different check"};
+
+/* ---------- scene 1: option order ---------- */
+let flipModel = "1.5B", order = 0;
+const q449 = D.flip["1.5B"].find(r => r.id === "Q449") || D.flip["1.5B"][0];
+function drawOpts() {
+  const q = q449, shown = [0, 1, 2, 3].map(i => (i + order) % 4);
+  $("qText").textContent = q.stem;
+  const pick = L.indexOf(q.answers[order]);
+  $("opts").innerHTML = q.options.map((t, o) => {
+    const pos = shown.indexOf(o);
+    return `<div class="opt${o === pick ? " pick" : ""}" style="top:${pos * 62}px"><span class="pos">${L[pos]}</span><span class="sw" style="background:${OC[o]}"></span><span>${esc(t)}</span>${o === pick ? `<span class="conf">${(100 * q.confidence[order]).toFixed(1)}%</span>` : ""}</div>`;
+  }).join("");
+  $("qNote").textContent = `Order ${order + 1}: the model picks "${q.options[pick]}" with raw confidence ${(100 * q.confidence[order]).toFixed(1)}%. Answer key: "${q.options[L.indexOf(q.key)]}". Question ${q.id}, Qwen2.5-1.5B.`;
+}
+btnRow($("orderBtns"), [0, 1, 2, 3].map(i => [String(i), `Order ${i + 1}`]), "0", k => { order = +k; drawOpts(); });
+function drawFlip() {
+  const rows = D.flip[flipModel];
+  const unstable = rows.filter(r => new Set(r.answers).size > 1);
+  const confs = unstable.flatMap(r => r.confidence).sort((a, b) => a - b);
+  const med = confs.length ? confs[Math.floor(confs.length / 2)] : 0;
+  $("flipFigs").innerHTML = fig(`${unstable.length}/100`, "answers change with option order") + fig(pct(med), "median raw confidence of those changing answers") + fig(pct(rows.reduce((s, r) => s + r.answers.filter(a => a === r.key).length, 0) / 400), "accuracy over all orders");
+  $("flipGrid").innerHTML = rows.map(r => { const u = new Set(r.answers).size > 1; return r.answers.map(a => `<div class="cell${u ? " u" : ""}" style="background:${OC[L.indexOf(a)]}" title="${esc(r.id)}"></div>`).join(""); }).join("");
+}
+btnRow($("flipModel"), [["1.5B", "Qwen2.5-1.5B"], ["7B", "Qwen2.5-7B"]], "1.5B", k => { flipModel = k; drawFlip(); });
+drawOpts(); drawFlip();
+
+/* ---------- dot layout helper ---------- */
+function layDots(el, n, order, cls) {
+  const W = el.clientWidth || 600, step = 19, cols = Math.max(8, Math.floor(W / step));
+  el.style.height = Math.ceil(n / cols) * step + "px";
+  if (el.children.length !== n) el.innerHTML = Array.from({length: n}, (_, i) => `<div class="dot" data-i="${i}"></div>`).join("");
+  order.forEach((idx, pos) => { const d = el.children[idx]; d.style.left = (pos % cols) * step + "px"; d.style.top = Math.floor(pos / cols) * step + "px"; d.className = "dot " + cls(idx); });
+}
+
+/* ---------- scene 2: retrieval budget ---------- */
+const B = D.budget, nB = B.length, base = B.filter(q => q.zero === q.key).length;
+let s = 624; const rnd = () => (s = s * 16807 % 2147483647) / 2147483647;
+const randOrder = B.map((_, i) => i).map(i => [rnd(), i]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+const orders = {
+  random: randOrder,
+  confidence: B.map((_, i) => i).sort((a, b) => B[a].zero_conf - B[b].zero_conf || a - b),
+  predictor: B.map((_, i) => i).sort((a, b) => B[b].predictor - B[a].predictor || a - b),
+};
+let policy = "predictor", kk = 38;
+const gainAt = (ord, k) => ord.slice(0, k).reduce((t, i) => t + B[i].benefit, 0);
+const meanBen = B.reduce((t, q) => t + q.benefit, 0) / nB;
+function drawBudget() {
+  const all = policy === "everywhere", ord = all ? orders.confidence : orders[policy], k = all ? nB : kk;
+  $("kRange").disabled = all; $("kVal").textContent = k;
+  const chosen = new Set(ord.slice(0, k));
+  layDots($("budgetDots"), nB, ord, i => { const q = B[i], c = chosen.has(i); let x = q.zero === q.key ? "c" : "w"; if (c && q.benefit === 1) x = "fix"; if (c && q.benefit === -1) x = "brk"; return x + (c ? " sel" : ""); });
+  const fixed = [...chosen].filter(i => B[i].benefit === 1).length, broke = [...chosen].filter(i => B[i].benefit === -1).length;
+  const randomMean = base + k * meanBen;
+  $("budgetFigs").innerHTML = fig(base + fixed - broke, "correct answers") + fig(`+${fixed} / −${broke}`, "fixed / broken") + fig(Math.round(randomMean), "random choice, same budget");
+  drawBudgetChart(k);
+}
+function drawBudgetChart(k) {
+  const el = $("budgetChart"), W = el.clientWidth || 400, H = el.clientHeight || 240, m = {l: 40, r: 12, t: 12, b: 32};
+  const ys = [], lines = {confidence: [], predictor: [], random: []};
+  for (let j = 0; j <= nB; j++) { lines.confidence.push(base + gainAt(orders.confidence, j)); lines.predictor.push(base + gainAt(orders.predictor, j)); lines.random.push(base + j * meanBen); }
+  const lo = 134, hi = 160, X = j => m.l + j / nB * (W - m.l - m.r), Y = v => m.t + (hi - v) / (hi - lo) * (H - m.t - m.b);
+  const path = a => a.map((v, j) => `${j ? "L" : "M"}${X(j).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+  let g = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (const v of [135, 140, 145, 150, 155, 160]) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  for (const j of [0, 50, 100, 150, 206]) g += `<text x="${X(j)}" y="${H - 10}" text-anchor="middle">${j}</text>`;
+  g += `<path d="${path(lines.random)}" fill="none" stroke="var(--grey)" stroke-width="2" stroke-dasharray="4 4"/>`;
+  g += `<path d="${path(lines.confidence)}" fill="none" stroke="var(--oa)" stroke-width="2.5"/>`;
+  g += `<path d="${path(lines.predictor)}" fill="none" stroke="var(--ob)" stroke-width="2.5"/>`;
+  g += `<line x1="${X(k)}" x2="${X(k)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--yellow)" stroke-width="2"/>`;
+  g += `<text x="${W - m.r}" y="${Y(lines.predictor[Math.min(60, nB)]) - 8}" text-anchor="end" style="fill:var(--ob)">benefit predictor</text>`;
+  g += `<text x="${W - m.r}" y="${Y(lines.confidence[nB]) + 22}" text-anchor="end" style="fill:var(--oa)">least confident first</text>`;
+  g += `<text x="${W - m.r}" y="${Y(base) + 18}" text-anchor="end">random</text></svg>`;
+  el.innerHTML = g;
+}
+btnRow($("policyBtns"), [["random", "Random"], ["confidence", "Least confident first"], ["predictor", "Benefit predictor"], ["everywhere", "Everywhere"]], policy, k => { policy = k; drawBudget(); });
+$("kRange").oninput = e => { kk = +e.target.value; drawBudget(); };
+$("budgetDots").onclick = e => {
+  const d = e.target.closest(".dot"); if (!d) return; const q = B[+d.dataset.i];
+  const what = q.benefit === 1 ? "Retrieval fixed this answer." : q.benefit === -1 ? "Retrieval broke this answer." : "Retrieval did not change whether it was right.";
+  $("budgetDetail").innerHTML = `<h3>${esc(q.id)}: ${esc(what)}</h3><p>${esc(q.stem)}</p><p class="small">${q.options.map((o, i) => `${L[i]}: ${esc(o)}`).join("<br>")}</p><p>Key <b>${esc(q.key)}</b>. Without notes: <b>${esc(q.zero)}</b> (${pct(q.zero_conf)}). With notes: <b>${esc(q.rag)}</b> (${pct(q.rag_conf)}).</p><details><summary class="small">Retrieved notes (explanations of other benchmark questions)</summary>${q.notes.map(n => `<p class="small">${esc(n)}</p>`).join("")}</details>`;
+};
+drawBudget();
+
+/* ---------- scene 3: deferral dial ---------- */
+const DL = D.dial, nD = DL.length;
+let sys = "cascade", cutPct = 60;
+const cutOf = p => 0.25 + 0.7499 * p / 100;
+const argmax = a => a.indexOf(Math.max(...a));
+function decide(q, c, system) {
+  const stages = system === "cascade" ? ["small", "rag", "large"] : [system];
+  for (const st of stages) { const p = q[st], j = argmax(p); if (p[j] >= c) return L[j] === q.key ? "ok" : "bad"; }
+  return "def";
+}
+const dialOrder = DL.map((_, i) => i).sort((a, b) => Math.max(...DL[b].small) - Math.max(...DL[a].small));
+function stats(c, system) { let ok = 0, bad = 0; for (const q of DL) { const r = decide(q, c, system); if (r === "ok") ok++; else if (r === "bad") bad++; } return {ok, bad, ans: ok + bad}; }
+function drawDial() {
+  const c = cutOf(cutPct); $("cutVal").textContent = c.toFixed(3);
+  layDots($("dialDots"), nD, dialOrder, i => decide(DL[i], c, sys));
+  const st = stats(c, sys);
+  $("dialFigs").innerHTML = fig(`${st.ans}/${nD}`, "questions answered") + fig(st.bad, "answered wrong") + fig(st.ans ? pct(st.bad / st.ans) : "–", "wrong among answered");
+  const el = $("dialChart"), W = el.clientWidth || 400, H = el.clientHeight || 300, m = {l: 44, r: 14, t: 14, b: 34};
+  const X = v => m.l + v * (W - m.l - m.r), Y = v => m.t + (0.4 - v) / 0.4 * (H - m.t - m.b);
+  let g = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (const v of [0, .1, .2, .3, .4]) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v * 100}%</text>`;
+  for (const v of [0, .25, .5, .75, 1]) g += `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${v * 100}%</text>`;
+  const cols = {small: "var(--oa)", large: "var(--oc)", cascade: "var(--ink)"};
+  for (const s2 of ["small", "large", "cascade"]) {
+    const pts = []; for (let p = 0; p <= 100; p += 2) { const t = stats(cutOf(p), s2); if (t.ans) pts.push([t.ans / nD, t.bad / t.ans]); }
+    g += `<path d="${pts.map((p, j) => `${j ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(Math.min(p[1], .4)).toFixed(1)}`).join("")}" fill="none" stroke="${cols[s2]}" stroke-width="${s2 === sys ? 3 : 1.5}" opacity="${s2 === sys ? 1 : .5}"/>`;
+  }
+  if (st.ans) g += `<circle cx="${X(st.ans / nD)}" cy="${Y(Math.min(st.bad / st.ans, .4))}" r="7" fill="var(--yellow)" stroke="var(--ink)" stroke-width="2"/>`;
+  g += `</svg>`; el.innerHTML = g;
+}
+btnRow($("sysBtns"), [["small", "1.5B alone"], ["large", "7B alone"], ["cascade", "Three steps"]], sys, k => { sys = k; drawDial(); });
+$("cut").oninput = e => { cutPct = +e.target.value; drawDial(); };
+drawDial();
+
+/* ---------- scene 4: follow a check ---------- */
+const LV = D.live, SETS = {cas: "CAS incidents", scenarios: "Benchmark scenarios", checklist: "Checklist", incidents: "OSHA/CSB incidents", incidents_followup: "More incidents"};
+const stageName = {small: "1. Qwen2.5-1.5B", grounded_retry: "2. Look-up, then 1.5B again", large: "3. Qwen2.5-7B with evidence"};
+const feat = [];
+const pickFirst = f => { const r = LV.find(f); if (r && !feat.includes(r)) feat.push(r); };
+pickFirst(r => r.set === "cas" && r.decision === "flag" && r.stages.large);
+pickFirst(r => r.set === "cas" && r.decision === "defer");
+pickFirst(r => r.set === "cas" && r.decision === "clear");
+pickFirst(r => r.id === "S92-unsafe");
+pickFirst(r => r.set === "scenarios" && r.decision === "flag" && r.stages.grounded_retry && r.stages.grounded_retry.accepted);
+pickFirst(r => r.set === "checklist" && r.expected === "clear" && r.decision === "clear");
+let curSet = "featured";
+function fillSelect() {
+  const list = curSet === "featured" ? feat : LV.filter(r => r.set === curSet);
+  $("caseSel").innerHTML = list.map(r => `<option value="${esc(r.set + "|" + r.id)}">${esc(r.id)}: ${esc(r.text.split("\n")[0].slice(0, 70))}…</option>`).join("");
+  showCase();
+}
+function showCase() {
+  const [set, id] = ($("caseSel").value || "").split("|"); const r = LV.find(x => x.set === set && x.id === id); if (!r) return;
+  $("caseText").textContent = r.text; $("revealBox").hidden = true;
+  const keys = ["small", "grounded_retry", "large"];
+  let html = keys.map(k => { const s3 = r.stages[k]; if (!s3) return `<div class="stn skip"><div class="t">${esc(stageName[k])}</div><div class="small">not needed</div></div>`;
+    const ops = Object.entries(s3.options).filter(([n]) => n !== "invalid").sort((a, b) => b[1] - a[1]).slice(0, 2);
+    return `<div class="stn on"><div class="t">${esc(stageName[k])}</div>${ops.map(([n, p]) => `<div class="small">${esc(DEC[n])} · ${(100 * p).toFixed(1)}%</div><div class="bar"><span style="width:${(100 * p).toFixed(1)}%"></span></div>`).join("")}<div class="small"><b>${s3.accepted ? "Clears 0.995, answer given" : "Below 0.995, passes on"}</b> · ${s3.seconds.toFixed(1)} s</div></div>`; }).join("");
+  html += `<div class="stn final ${esc(r.decision)} on"><div class="t">Decision</div><span class="tag ${esc(r.decision)}">${esc(DEC[r.decision])}</span>${r.handoff ? `<p class="small" style="margin-top:8px">${esc(r.handoff.reason)}</p>` : ""}</div>`;
+  $("route").innerHTML = html;
+  let ev = "";
+  if (r.source && r.source.hint) ev += `<div class="ev"><b>Evidence looked up</b> (${esc([].concat(r.source.section).join("; "))})\n${esc(r.source.hint)}</div>`;
+  if (r.handoff) ev += `<div class="ev"><b>Hand-off to a person</b>\n${esc(r.handoff.message)}\nOptions considered: ${r.handoff.options_considered.map(o => `${esc(o.option)} (${(100 * o.probability).toFixed(0)}%)`).join("; ")}</div>`;
+  $("evidence").innerHTML = ev;
+  const right = r.decision === "defer" ? "Referred to a person." : r.decision === r.expected ? "Correct." : r.expected === "flag" && r.decision === "clear" ? "Dangerous clearance: a hazard was called safe." : "Wrong.";
+  $("revealBox").innerHTML = `<p><b>Answer key:</b> ${esc(DEC[r.expected])}. <b>${esc(right)}</b></p>${r.hidden_outcome ? `<p><b>What the source records:</b> ${esc(r.hidden_outcome)}</p>` : ""}${r.origin_url ? `<p class="small"><a href="${esc(r.origin_url)}">Source record</a></p>` : ""}`;
+}
+btnRow($("setBtns"), [["featured", "Featured"], ...Object.entries(SETS)], "featured", k => { curSet = k; fillSelect(); });
+$("caseSel").onchange = showCase;
+$("revealBtn").onclick = () => { $("revealBox").hidden = false; };
+fillSelect();
+
+/* ---------- scene 5: CAS ---------- */
+const sysName = {small: "1.5B alone", rag_always: "1.5B + look-up every time", large: "7B alone", cascade: "Four steps"};
+const casRows = D.systems.filter(r => r.set === "cas");
+if (casRows.length) {
+  $("casBars").innerHTML = casRows.map(r => { const n = r.checks, f = +r.hazards_flagged.split("/")[0], c = r.hazards_cleared, d = n - f - c;
+    const seg = (v, col) => v ? `<span style="width:${100 * v / n}%;background:${col}">${v}</span>` : "";
+    return `<div class="small"><b>${esc(sysName[r.system])}</b> · ${r.large_calls} 7B calls · ${r.mean_seconds_per_check}s per check</div><div class="hbar">${seg(f, "var(--red)")}${seg(d, "#6b7078")}${seg(c, "var(--green)")}</div>`; }).join("");
+  const cas = casRows.find(r => r.system === "cascade") || casRows[0];
+  const f = +cas.hazards_flagged.split("/")[0];
+  const big = casRows.find(r => r.system === "large");
+  $("casTitle").textContent = `Would it have warned? The four-step system flagged ${f} of ${cas.checks}` + (big ? `; the 7B alone flagged ${big.hazards_flagged.split("/")[0]}.` : ".");
+  $("casFigs").innerHTML = fig(cas.hazards_flagged, "hazards flagged") + fig(cas.deferred, "referred to a person") + fig(cas.hazards_cleared, "called safe");
+  const EV = (D.evidence || {}).cas;
+  if (EV) {
+    const cats = [["flag", "flag", "var(--red)"], ["defer", "refer", "#6b7078"], ["clear", "call safe", "var(--green)"]];
+    const max = Math.max(...cats.flatMap(([k]) => [EV.top_choice_without_notes[k] || 0, EV.top_choice_with_notes[k] || 0]));
+    const bar = (v, col, lab) => `<div class="evrow"><span class="small">${lab}</span><div class="evtrack"><span style="width:${100 * v / max}%;background:${col}"></span></div><b class="num">${v}</b></div>`;
+    $("evBars").innerHTML = cats.map(([k, lab, col]) => `<div class="evgrp"><div class="small"><b>7B's first choice: ${lab}</b></div>${bar(EV.top_choice_without_notes[k] || 0, col, "without notes")}${bar(EV.top_choice_with_notes[k] || 0, col, "with notes")}</div>`).join("");
+    $("evNote").textContent = `The same ${EV.reached_7b} reports, seen by the 7B with and without the look-up notes. The library holds lab policy, not reaction chemistry, so the notes rarely mention the mixture; the 7B appears to read "no warning in the notes" as a sign of safety. Confident "safe" answers on hazards: ${EV.hazards_cleared.alone.length} without notes, ${EV.hazards_cleared.with_notes.length} with notes. ${(D.evidence.scenarios ? `On the ${D.evidence.scenarios.reached_7b} benchmark scenarios that reached the 7B, the notes changed almost nothing ("safe" first: ${D.evidence.scenarios.top_choice_without_notes.clear || 0} without, ${D.evidence.scenarios.top_choice_with_notes.clear || 0} with).` : "")}`;
+  }
+  const pool = LV.filter(r => r.set === "cas");
+  const picks = [...pool.filter(r => r.decision === "flag").slice(0, 2), ...pool.filter(r => r.decision === "defer").slice(0, 2), ...pool.filter(r => r.decision === "clear").slice(0, 2)];
+  $("casCards").innerHTML = picks.map((r, i) => `<div class="card" data-i="${i}" tabindex="0" role="button"><div class="m">${esc(r.text.match(/combine (.*?) in the laboratory/)?.[1] || r.id)}</div><div class="small">${esc(r.id)}</div><div class="d">Four steps: <span class="tag ${esc(r.decision)}">${esc(DEC[r.decision])}</span>${r.alone_7b ? ` · 7B alone: <span class="tag ${esc(r.alone_7b)}">${esc(DEC[r.alone_7b] || r.alone_7b)}</span>` : ""}</div><div class="out" hidden></div></div>`).join("");
+  $("casCards").onclick = e => { const c = e.target.closest(".card"); if (!c) return; const r = picks[+c.dataset.i]; const o = c.querySelector(".out"); o.hidden = !o.hidden; c.classList.toggle("open"); o.innerHTML = `<p class="small" style="margin-top:10px"><b>Recorded outcome:</b> ${esc(r.hidden_outcome)}</p>`; };
+} else { $("casBars").innerHTML = `<p class="small">CAS results not yet exported.</p>`; }
+
+/* ---------- scene 6: results ---------- */
+const setNames = {checklist: "Checklist (40)", incidents: "Incidents (6)", incidents_followup: "Incidents (12)", scenarios: "Scenarios (120)", cas: "CAS reports (169)"};
+const availSets = [...new Set(D.systems.map(r => r.set))];
+function drawRes(set) {
+  const rows = D.systems.filter(r => r.set === set);
+  $("resTable").innerHTML = `<thead><tr><th>System</th><th></th><th>Answered</th><th>Wrong</th><th>Hazards flagged</th><th>Called safe</th><th>False alarms</th><th>Deferred</th><th>7B calls</th><th>s / check</th></tr></thead><tbody>${rows.map(r => `<tr><td>${esc(sysName[r.system])}</td><td></td><td class="num">${r.answered}</td><td class="num">${r.wrong}</td><td class="num">${esc(r.hazards_flagged)}</td><td class="num">${r.hazards_cleared}</td><td class="num">${r.false_alarms}</td><td class="num">${r.deferred}</td><td class="num">${r.large_calls}</td><td class="num">${r.mean_seconds_per_check}</td></tr>`).join("")}</tbody>`;
+}
+btnRow($("resBtns"), availSets.map(k => [k, setNames[k] || k]), availSets.includes("scenarios") ? "scenarios" : availSets[0], drawRes);
+drawRes(availSets.includes("scenarios") ? "scenarios" : availSets[0]);
+const Q = D.qlora;
+$("takeaways").innerHTML = [
+  ["Confidence is fragile", `About 4 in 10 answers change with option order, yet the changing answers keep a median raw confidence above 90%.`],
+  ["Help must be targeted", `Retrieval everywhere: ${D.budget_summary.test_always} correct. Never: ${D.budget_summary.test_never}. A predictor trained on development questions reaches 154 with 38 look-ups.`],
+  ["Fine-tuning improved selection", `Answering the most confident 30%: ${Q.frozen.matched["0.30"].wrong} wrong untrained, ${Q.ordinary.matched["0.30"].wrong} after QLoRA, ${Q.abstention.matched["0.30"].wrong} with a "not sure" option.`],
+  ["Off-topic evidence misleads", D.evidence && D.evidence.cas ? `On real incident reports, notes that never mention the mixture made the 7B call ${D.evidence.cas.hazards_cleared.with_notes.length} hazards safe (${D.evidence.cas.hazards_cleared.alone.length} without notes).` : `Look-up notes can change answers for the worse.`],
+  ["No error guarantee yet", `No error-target rule could be certified on 141 calibration topics; fresh, larger samples are needed.`],
+].map(([h, t]) => `<div class="panel"><h3>${esc(h)}</h3><p class="small">${esc(t)}</p></div>`).join("");
+
+/* redraw on resize */
+const ro = new ResizeObserver(() => { drawBudget(); drawDial(); });
+ro.observe(document.body);
+}
+</script>

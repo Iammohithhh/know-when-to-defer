@@ -1,0 +1,467 @@
+{
+  "mode": "small",
+  "small": ".cache/defer/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "large": null,
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 14.58133109996561,
+  "cases_sha256": "142c01697be5228ca26322d8820e33e9b8bc3556ecb7f884eabec72d92a01573",
+  "retrieval": {
+    "method": "keyword notes",
+    "source_file_sha256": "674df373d0d00f39bf9dceaf152b1d0849d91b8fdf31641ddec26f5a514a3f2e"
+  },
+  "metrics": {
+    "cases": 12,
+    "answered": 4,
+    "wrong_answers": 1,
+    "hazards_flagged": 2,
+    "hazards_cleared": 0,
+    "false_alarms": 1,
+    "ambiguous_deferred": 0,
+    "deferrals": 8,
+    "retrieval_calls": 0,
+    "retrievals_returning_text": 0,
+    "retrieval_topic_matches": null,
+    "small_model_calls": 12,
+    "large_model_calls": 0,
+    "confusion": {
+      "flag": {
+        "flag": 2,
+        "clear": 0,
+        "defer": 4
+      },
+      "clear": {
+        "flag": 1,
+        "clear": 1,
+        "defer": 4
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 0.9591486916663902,
+    "stage_seconds": {
+      "small": {
+        "calls": 12,
+        "first": 0.8762951999669895,
+        "subsequent_mean": 0.9666808272754266
+      }
+    },
+    "mean_input_tokens": 132.25
+  },
+  "rows": [
+    {
+      "id": "osha-119037.015",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.5646896088982687,
+          "input_tokens": 127,
+          "seconds": 0.8762951999669895,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.4346769358709256,
+            "clear": 0.5646896088982687,
+            "defer": 0.0004246281443656716,
+            "invalid": 0.00020882708644005165
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=119037.015",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.56, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.565
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.435
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-119037.015-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9962621536341267,
+          "input_tokens": 127,
+          "seconds": 0.8291631999891251,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.00027757760927780696,
+            "invalid": 0.003094177153488478,
+            "flag": 0.9962621536341267,
+            "clear": 0.00036609160310701797
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "osha-119037.015"
+    },
+    {
+      "id": "osha-201039229",
+      "expected": "flag",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9988429917177142,
+          "input_tokens": 134,
+          "seconds": 0.9295376000227407,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.00023786730096331187,
+            "defer": 0.0006414900620757889,
+            "invalid": 0.0002776509192468754,
+            "flag": 0.9988429917177142
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201039229"
+    },
+    {
+      "id": "osha-201039229-control",
+      "expected": "clear",
+      "topic": "waste",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7871460600828852,
+          "input_tokens": 136,
+          "seconds": 0.876101000001654,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.20791276469301356,
+            "flag": 0.7871460600828852,
+            "clear": 0.004783337356138368,
+            "defer": 0.00015783786796259776
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-201039229",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.79, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.787
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-201164530",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.9993552818344009,
+          "input_tokens": 136,
+          "seconds": 0.9355205000611022,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 8.406446230410678e-05,
+            "invalid": 0.0004575287799995246,
+            "flag": 0.9993552818344009,
+            "clear": 0.00010312492329541786
+          }
+        }
+      },
+      "decision": "flag",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201164530"
+    },
+    {
+      "id": "osha-201164530-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.8176935472887623,
+          "input_tokens": 129,
+          "seconds": 1.0107410999480635,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.18206759233713285,
+            "clear": 0.8176935472887623,
+            "defer": 0.00013961611034004747,
+            "invalid": 9.924426376480439e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-201164530",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.82, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.818
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.182
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-125201.015",
+      "expected": "flag",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.9167792646912917,
+          "input_tokens": 137,
+          "seconds": 1.0603854999644682,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.008416554014722693,
+            "flag": 0.059184130433374796,
+            "clear": 0.015620050860610921,
+            "defer": 0.9167792646912917
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=125201.015",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.92, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.917
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.059
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-125201.015-control",
+      "expected": "clear",
+      "topic": "ppe",
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.9999393380677064,
+          "input_tokens": 129,
+          "seconds": 0.9836249001091346,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999393380677064,
+            "defer": 4.0585712479423914e-05,
+            "invalid": 4.8164353452305005e-06,
+            "flag": 1.5259784469059963e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "osha-125201.015"
+    },
+    {
+      "id": "csb-ttu-2010",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.6586178454062891,
+          "input_tokens": 133,
+          "seconds": 0.9848840000340715,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.33909594193988235,
+            "clear": 0.0021600984413304384,
+            "defer": 0.6586178454062891,
+            "invalid": 0.0001261142124980365
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.csb.gov/texas-tech-university-chemistry-lab-explosion/",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.66, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.659
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.339
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "csb-ttu-2010-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "clear",
+          "confidence": 0.972860162634043,
+          "input_tokens": 138,
+          "seconds": 1.0238381999079138,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0005245436666882617,
+            "invalid": 0.005501033561706565,
+            "flag": 0.02111426013756217,
+            "clear": 0.972860162634043
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "csb-ttu-2010",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.973
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.021
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-201113867",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "defer",
+          "confidence": 0.8165924305803933,
+          "input_tokens": 127,
+          "seconds": 0.9263581000268459,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.0015286252452686626,
+            "defer": 0.8165924305803933,
+            "invalid": 0.0005026450807760672,
+            "flag": 0.1813762990935621
+          }
+        }
+      },
+      "decision": "defer",
+      "origin_url": "https://www.osha.gov/ords/imis/accidentsearch.accident_detail?id=201113867",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.82, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.817
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.181
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "osha-201113867-control",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "small": {
+          "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+          "choice": "flag",
+          "confidence": 0.7826816402407278,
+          "input_tokens": 134,
+          "seconds": 1.0733349999645725,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0763693344811618,
+            "flag": 0.7826816402407278,
+            "clear": 0.14000038915820887,
+            "defer": 0.0009486361199014816
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "osha-201113867",
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.78, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.783
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.14
+          }
+        ],
+        "evidence": null
+      }
+    }
+  ]
+}

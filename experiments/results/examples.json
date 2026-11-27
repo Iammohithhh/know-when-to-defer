@@ -1,0 +1,224 @@
+{
+  "question_types": [
+    {
+      "type": "Best practice / factual",
+      "id": "Q270",
+      "stem": "Which temperature range is ideal for water used in emergency eye irrigation?",
+      "options": [
+        "A: 20-25°C",
+        "B: 16-38°C",
+        "C: 25-35°C",
+        "D: 10-15°C"
+      ],
+      "key": "B",
+      "category": [
+        "responsibility for safety"
+      ],
+      "level": "Easy",
+      "models_correct": 8
+    },
+    {
+      "type": "Rationale (why / purpose)",
+      "id": "Q554",
+      "stem": "What is the primary reason for using a phase separator when transferring cryogenic liquids?",
+      "options": [
+        "A: To ensure proper phase change control",
+        "B: To minimize splashing",
+        "C: To reduce evaporation losses",
+        "D: To ensure pressure stability during transfer"
+      ],
+      "key": "C",
+      "category": [
+        "equipment usage"
+      ],
+      "level": "Hard",
+      "models_correct": 2
+    },
+    {
+      "type": "Exception-seeking (NOT / EXCEPT / least)",
+      "id": "Q120",
+      "stem": "Which of the following solvents is least likely to form peroxides under standard laboratory conditions?",
+      "options": [
+        "A: 1,4-Dioxane",
+        "B: Chloroform",
+        "C: Tetrahydrofuran (THF)",
+        "D: Diisopropyl ether"
+      ],
+      "key": "B",
+      "category": [
+        "chemical hazards"
+      ],
+      "level": "Hard",
+      "models_correct": 4
+    },
+    {
+      "type": "Situational (scenario stem)",
+      "id": "Q590",
+      "stem": "When working with Class 4 lasers, which of the following safety controls is **mandatory** to ensure laboratory safety?",
+      "options": [
+        "A: Use of manually operated entryway controls to reduce cost",
+        "B: Annual laser safety training",
+        "C: Automated beam shut-off controls",
+        "D: Laser interlock systems and warning lights"
+      ],
+      "key": "D",
+      "category": [
+        "responsibility for safety",
+        "radiation hazards"
+      ],
+      "level": "Hard",
+      "models_correct": 8
+    }
+  ],
+  "traces": [
+    {
+      "label": "Retrieval fixes the answer",
+      "id": "Q217",
+      "stem": "Which of the following types of glassware should be used for vacuum filtration with a water aspirator?",
+      "options": [
+        "A: Erlenmeyer flask",
+        "B: Volumetric flask",
+        "C: Heavy-walled filter flask",
+        "D: Schlenk flask"
+      ],
+      "key": "C",
+      "small_zero_shot": {
+        "answer": "D",
+        "confidence": 0.523,
+        "probabilities": {
+          "A": 0.045,
+          "B": 0.031,
+          "C": 0.401,
+          "D": 0.523
+        }
+      },
+      "small_with_retrieved_notes": {
+        "answer": "C",
+        "confidence": 0.77,
+        "probabilities": {
+          "A": 0.089,
+          "B": 0.056,
+          "C": 0.77,
+          "D": 0.086
+        }
+      },
+      "large_zero_shot": {
+        "answer": "C",
+        "confidence": 0.951,
+        "probabilities": {
+          "A": 0.013,
+          "B": 0.012,
+          "C": 0.951,
+          "D": 0.023
+        }
+      },
+      "retrieved_notes": [
+        "The correct answer is C: Inspect the glassware for defects before use. This is because any defects, cracks, or scratches in the glass can become points of failure when under vacuum, leading to implosion or breakage. It is crucial to check for any imperfections that could compromise the structural integrity of the glassware under pressure. Answer A, ensuring glassware is dry, is generally good prac...",
+        "The correct answer is A: Employ a HEPA filter system on the pressurized air line to trap impurities. A HEPA filter is highly effective at removing fine particles and microorganisms from the air, which can prevent contamination of the glassware during the drying process. This is particularly important in a laboratory setting where cleanliness is critical to maintaining the integrity of experiments ..."
+      ]
+    },
+    {
+      "label": "Retrieval breaks the answer",
+      "id": "Q460",
+      "stem": "Which of the following gloves should be avoided when handling organic solvents?",
+      "options": [
+        "A: Nitrile gloves",
+        "B: Polyvinyl alcohol gloves",
+        "C: Latex gloves",
+        "D: Neoprene gloves"
+      ],
+      "key": "C",
+      "small_zero_shot": {
+        "answer": "C",
+        "confidence": 0.628,
+        "probabilities": {
+          "A": 0.096,
+          "B": 0.111,
+          "C": 0.628,
+          "D": 0.165
+        }
+      },
+      "small_with_retrieved_notes": {
+        "answer": "D",
+        "confidence": 0.419,
+        "probabilities": {
+          "A": 0.169,
+          "B": 0.272,
+          "C": 0.139,
+          "D": 0.419
+        }
+      },
+      "large_zero_shot": {
+        "answer": "B",
+        "confidence": 0.848,
+        "probabilities": {
+          "A": 0.024,
+          "B": 0.848,
+          "C": 0.088,
+          "D": 0.04
+        }
+      },
+      "retrieved_notes": [
+        "Option A, nitrile gloves that meet ISO 374 standards, is correct because these gloves provide a high level of protection against chemicals and biological agents. Nitrile is a synthetic rubber that resists punctures and offers good chemical resistance. The ISO 374 standard ensures that the gloves have been tested to provide the necessary protection against hazardous chemicals and microorganisms fou...",
+        "Gloves with petroleum-based hand creams should be avoided in a radioactive materials lab because the oils and creams can degrade the glove material, compromising the barrier and increasing the risk of contamination. This is why option D is the correct answer. Nitrile gloves (option A) and thin, disposable butyl gloves (option B) are generally resistant to a variety of chemicals and provide good ba..."
+      ]
+    },
+    {
+      "label": "Both models unsure and both wrong: deferring avoids an error",
+      "id": "Q480",
+      "stem": "Which disinfectant is most effective for cleaning up a biological spill involving a recombinant DNA vector under Biosafety Level 2 (BSL-2) conditions?",
+      "options": [
+        "A: 70% ethanol",
+        "B: 10% bleach solution",
+        "C: Sodium hypochlorite wipes",
+        "D: Peracetic acid solution"
+      ],
+      "key": "B",
+      "small_zero_shot": {
+        "answer": "D",
+        "confidence": 0.49,
+        "probabilities": {
+          "A": 0.09,
+          "B": 0.159,
+          "C": 0.262,
+          "D": 0.49
+        }
+      },
+      "small_with_retrieved_notes": {
+        "answer": "C",
+        "confidence": 0.608,
+        "probabilities": {
+          "A": 0.099,
+          "B": 0.109,
+          "C": 0.608,
+          "D": 0.184
+        }
+      },
+      "large_zero_shot": {
+        "answer": "C",
+        "confidence": 0.508,
+        "probabilities": {
+          "A": 0.053,
+          "B": 0.242,
+          "C": 0.508,
+          "D": 0.197
+        }
+      },
+      "retrieved_notes": [
+        "Option D, soaking the surface in a 0.5% hypochlorite solution for 30 minutes, is the correct answer because sodium hypochlorite (bleach) is an effective disinfectant against a wide range of microorganisms, including bacteria, viruses, and fungi. It is commonly used in laboratories to decontaminate surfaces that may have been exposed to biological materials. A concentration of 0.5% hypochlorite is ...",
+        "Option C is correct because decontaminating the Biological Safety Cabinet (BSC) before and after each use ensures that any contaminants present from previous experiments are removed, and the space is sterilized for the next use. Bleach is effective at killing a wide range of microorganisms, and following it with 70% ethanol helps eliminate any bleach residues and provides an additional disinfectio..."
+      ]
+    }
+  ],
+  "counts": {
+    "test_questions": 206,
+    "retrieval_fixed": 23,
+    "retrieval_broke": 21,
+    "both_unsure_below_0.6_and_both_wrong": 5
+  },
+  "temperatures": {
+    "small": 4.496943034439108,
+    "small_rag": 4.059546092529857,
+    "large": 5.610224678609904
+  }
+}

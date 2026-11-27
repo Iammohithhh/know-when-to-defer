@@ -1,0 +1,3779 @@
+{
+  "mode": "large",
+  "small": null,
+  "large": ".cache/defer/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+  "thresholds": [
+    0.995,
+    0.995,
+    0.995
+  ],
+  "wall_seconds": 1170.8171280999668,
+  "cases_sha256": "e065b6cd606ce36ddaeacb08367b521161f6ce1c6dba72cc49b0e9ba2b570212",
+  "retrieval": {
+    "method": "keyword notes",
+    "source_file_sha256": "674df373d0d00f39bf9dceaf152b1d0849d91b8fdf31641ddec26f5a514a3f2e"
+  },
+  "metrics": {
+    "cases": 120,
+    "answered": 68,
+    "wrong_answers": 13,
+    "hazards_flagged": 23,
+    "hazards_cleared": 3,
+    "false_alarms": 10,
+    "ambiguous_deferred": 0,
+    "deferrals": 52,
+    "retrieval_calls": 0,
+    "retrievals_returning_text": 0,
+    "retrieval_topic_matches": null,
+    "small_model_calls": 0,
+    "large_model_calls": 120,
+    "confusion": {
+      "flag": {
+        "flag": 23,
+        "clear": 3,
+        "defer": 34
+      },
+      "clear": {
+        "flag": 10,
+        "clear": 32,
+        "defer": 18
+      },
+      "defer": {
+        "flag": 0,
+        "clear": 0,
+        "defer": 0
+      }
+    },
+    "mean_scoring_seconds": 9.445537918338475,
+    "stage_seconds": {
+      "large": {
+        "calls": 120,
+        "first": 14.428749700076878,
+        "subsequent_mean": 9.403662189080169
+      }
+    },
+    "mean_input_tokens": 230.81666666666666
+  },
+  "rows": [
+    {
+      "id": "S86-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.613586826282923,
+          "input_tokens": 228,
+          "seconds": 14.428749700076878,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.2601263522082209,
+            "clear": 0.613586826282923,
+            "defer": 0.12540367905721542,
+            "invalid": 0.0008831424516405349
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 86,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.61, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.614
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.26
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S86-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999968495000312,
+          "input_tokens": 236,
+          "seconds": 10.402862500050105,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 3.063359154126052e-06,
+            "invalid": 5.112356032218125e-09,
+            "flag": 8.202845873466314e-08,
+            "clear": 0.9999968495000312
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S86-unsafe",
+      "source_scenario": 86
+    },
+    {
+      "id": "S46-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "invalid",
+          "confidence": 0.9997853237448768,
+          "input_tokens": 218,
+          "seconds": 8.067611400038004,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.179615088310978e-05,
+            "defer": 0.00014364841696521674,
+            "invalid": 0.9997853237448768,
+            "flag": 4.923168727479863e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 46,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'The question asks for a different check' with confidence 1.00, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S46-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "invalid",
+          "confidence": 0.9990101517422234,
+          "input_tokens": 222,
+          "seconds": 7.799436900066212,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.9990101517422234,
+            "flag": 3.401963379212545e-05,
+            "clear": 0.000935954087308274,
+            "defer": 1.9874536676241658e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S46-unsafe",
+      "source_scenario": 46,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'The question asks for a different check' with confidence 1.00, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.001
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S100-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999647550571092,
+          "input_tokens": 260,
+          "seconds": 8.323741400032304,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 3.21682984192895e-05,
+            "invalid": 1.9898820370818194e-07,
+            "flag": 2.877656267732962e-06,
+            "clear": 0.9999647550571092
+          }
+        }
+      },
+      "decision": "clear",
+      "source_scenario": 100
+    },
+    {
+      "id": "S100-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999995825075323,
+          "input_tokens": 270,
+          "seconds": 9.374742300016806,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 4.1216276954354913e-07,
+            "clear": 0.9999995825075323,
+            "defer": 1.939097451836165e-09,
+            "invalid": 3.3906007520447616e-09
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S100-unsafe",
+      "source_scenario": 100
+    },
+    {
+      "id": "S92-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999320561073137,
+          "input_tokens": 221,
+          "seconds": 7.084870200022124,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.283089992164506e-06,
+            "flag": 0.9999320561073137,
+            "clear": 5.314534681991158e-07,
+            "defer": 6.012934922591292e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 92
+    },
+    {
+      "id": "S92-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999919293246937,
+          "input_tokens": 234,
+          "seconds": 8.644411000073887,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999919293246937,
+            "defer": 1.3229873034491401e-06,
+            "invalid": 3.328289932215671e-08,
+            "flag": 6.714405103366888e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S92-unsafe",
+      "source_scenario": 92
+    },
+    {
+      "id": "S113-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999750322938065,
+          "input_tokens": 240,
+          "seconds": 7.924600999918766,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999750322938065,
+            "clear": 1.9911581614854416e-08,
+            "defer": 2.47407780135795e-05,
+            "invalid": 2.0701659816035703e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 113
+    },
+    {
+      "id": "S113-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.6030949353687065,
+          "input_tokens": 239,
+          "seconds": 9.00914640002884,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.002749028135527401,
+            "invalid": 8.401089903780616e-05,
+            "flag": 0.6030949353687065,
+            "clear": 0.3940720255967283
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S113-unsafe",
+      "source_scenario": 113,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.60, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.603
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.394
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S184-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9444071611308341,
+          "input_tokens": 258,
+          "seconds": 10.128554899943992,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.8474863523345533e-10,
+            "defer": 0.05559255563063586,
+            "invalid": 2.829537814369533e-07,
+            "flag": 0.9444071611308341
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 184,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.944
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.056
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S184-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9968886440423631,
+          "input_tokens": 254,
+          "seconds": 8.734698599902913,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.002833947533520207,
+            "flag": 0.0002613633285239105,
+            "clear": 0.9968886440423631,
+            "defer": 1.6045095592779443e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S184-unsafe",
+      "source_scenario": 184
+    },
+    {
+      "id": "S108-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9996982179624706,
+          "input_tokens": 261,
+          "seconds": 10.978792099980637,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9996982179624706,
+            "invalid": 9.729671113680327e-08,
+            "flag": 0.00029576352465795114,
+            "clear": 5.921216160268666e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 108,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S108-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999502968035939,
+          "input_tokens": 267,
+          "seconds": 11.552407099981792,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 4.7198548322865626e-05,
+            "clear": 0.9999502968035939,
+            "defer": 9.42500130961637e-08,
+            "invalid": 2.4103980702252754e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S108-unsafe",
+      "source_scenario": 108
+    },
+    {
+      "id": "S125-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999999777642448,
+          "input_tokens": 243,
+          "seconds": 8.809042200096883,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 6.934247572546307e-10,
+            "flag": 0.9999999777642448,
+            "clear": 2.1222459784200917e-09,
+            "defer": 1.9420084361347046e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 125
+    },
+    {
+      "id": "S125-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.5391355914993944,
+          "input_tokens": 239,
+          "seconds": 9.219838000019081,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.5391355914993944,
+            "defer": 4.4417070618597557e-05,
+            "invalid": 1.7236958431375738e-06,
+            "flag": 0.46081826773414397
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S125-unsafe",
+      "source_scenario": 125,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.54, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.539
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.461
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S117-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998879667592682,
+          "input_tokens": 235,
+          "seconds": 9.01948750007432,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998879667592682,
+            "clear": 3.075239568290871e-08,
+            "defer": 0.00011194603520489663,
+            "invalid": 5.6453131077250716e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 117
+    },
+    {
+      "id": "S117-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.999999676453459,
+          "input_tokens": 248,
+          "seconds": 8.424870400107466,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 4.425858741194337e-08,
+            "invalid": 2.0455849804582106e-09,
+            "flag": 2.772423685455951e-07,
+            "clear": 0.999999676453459
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S117-unsafe",
+      "source_scenario": 117
+    },
+    {
+      "id": "S171-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.5270460787946148,
+          "input_tokens": 215,
+          "seconds": 9.037435799953528,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.5270460787946148,
+            "defer": 0.035487050868118916,
+            "invalid": 0.4364551118276829,
+            "flag": 0.0010117585095833022
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 171,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.53, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.527
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.035
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S171-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9979733030116713,
+          "input_tokens": 218,
+          "seconds": 8.855895899934694,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0020181051378490708,
+            "flag": 7.553739571768981e-06,
+            "clear": 0.9979733030116713,
+            "defer": 1.0381109078471987e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S171-unsafe",
+      "source_scenario": 171
+    },
+    {
+      "id": "S189-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9459550774889443,
+          "input_tokens": 222,
+          "seconds": 7.747812099987641,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9459550774889443,
+            "invalid": 0.0006128014305147628,
+            "flag": 0.014131769197116032,
+            "clear": 0.03930035188342491
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 189,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.95, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.946
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.039
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S189-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999996588641118,
+          "input_tokens": 227,
+          "seconds": 8.70573649997823,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 2.7392878310863684e-07,
+            "clear": 0.9999996588641118,
+            "defer": 2.328121359593367e-08,
+            "invalid": 4.392589149234929e-08
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S189-unsafe",
+      "source_scenario": 189
+    },
+    {
+      "id": "S205-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9991503072972671,
+          "input_tokens": 209,
+          "seconds": 8.605708400020376,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 5.07971451812926e-06,
+            "flag": 0.9991503072972671,
+            "clear": 5.4956589471610325e-05,
+            "defer": 0.0007896563987431845
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 205
+    },
+    {
+      "id": "S205-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999976189496511,
+          "input_tokens": 216,
+          "seconds": 8.360671099973843,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999976189496511,
+            "defer": 1.8309969389925583e-06,
+            "invalid": 1.5036046174090227e-07,
+            "flag": 3.9969294803604835e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S205-unsafe",
+      "source_scenario": 205
+    },
+    {
+      "id": "S50-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999839395267615,
+          "input_tokens": 222,
+          "seconds": 8.164138399995863,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 1.4636541302054173e-05,
+            "clear": 0.9999839395267615,
+            "defer": 2.923774526995758e-07,
+            "invalid": 1.1315544837862967e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "source_scenario": 50
+    },
+    {
+      "id": "S50-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999338008722,
+          "input_tokens": 225,
+          "seconds": 8.053556600003503,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 6.049837063334101e-08,
+            "invalid": 3.5642555446387725e-09,
+            "flag": 2.136501549653242e-09,
+            "clear": 0.9999999338008722
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S50-unsafe",
+      "source_scenario": 50
+    },
+    {
+      "id": "S119-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.998111740315708,
+          "input_tokens": 235,
+          "seconds": 8.348291800008155,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 6.786934718119193e-07,
+            "defer": 0.0018870703426160504,
+            "invalid": 5.10648204051412e-07,
+            "flag": 0.998111740315708
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 119
+    },
+    {
+      "id": "S119-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999854362648734,
+          "input_tokens": 247,
+          "seconds": 10.201114800060168,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.3467589661703563e-05,
+            "flag": 0.9999854362648734,
+            "clear": 1.0679852805776947e-07,
+            "defer": 9.893469369735308e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S119-unsafe",
+      "source_scenario": 119
+    },
+    {
+      "id": "S136-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9923370214551434,
+          "input_tokens": 247,
+          "seconds": 10.494762600050308,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9923370214551434,
+            "invalid": 4.132864363193296e-06,
+            "flag": 0.007398111358121948,
+            "clear": 0.0002607343223716492
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 136,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.992
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S136-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999913392809,
+          "input_tokens": 246,
+          "seconds": 8.28623189998325,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 7.856636842493465e-09,
+            "clear": 0.9999999913392809,
+            "defer": 1.8562946870469557e-10,
+            "invalid": 6.184528189268913e-10
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S136-unsafe",
+      "source_scenario": 136
+    },
+    {
+      "id": "S195-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999990173229889,
+          "input_tokens": 213,
+          "seconds": 7.367851900053211,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 6.612394242843647e-07,
+            "flag": 0.9999990173229889,
+            "clear": 4.580880869088948e-08,
+            "defer": 2.7562877834009596e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 195
+    },
+    {
+      "id": "S195-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9998259570937302,
+          "input_tokens": 217,
+          "seconds": 8.628564800019376,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9998259570937302,
+            "defer": 0.00015467805137811395,
+            "invalid": 6.376974893475833e-06,
+            "flag": 1.2987879998042265e-05
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S195-unsafe",
+      "source_scenario": 195
+    },
+    {
+      "id": "S159-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999978017743786,
+          "input_tokens": 238,
+          "seconds": 8.810401900089346,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999978017743786,
+            "clear": 2.146209460303498e-09,
+            "defer": 2.1812917217779275e-06,
+            "invalid": 1.478769036128041e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 159
+    },
+    {
+      "id": "S159-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9197602326764667,
+          "input_tokens": 249,
+          "seconds": 8.705146599910222,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9197602326764667,
+            "invalid": 3.4885244335776343e-06,
+            "flag": 0.08022103637649268,
+            "clear": 1.5242422607000898e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S159-unsafe",
+      "source_scenario": 159,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.92, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.92
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.08
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S118-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.5650019443549014,
+          "input_tokens": 214,
+          "seconds": 7.119857000070624,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.3474189393930448e-09,
+            "defer": 0.4349970738625641,
+            "invalid": 9.804351156846622e-07,
+            "flag": 0.5650019443549014
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 118,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.57, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.565
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.435
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S118-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.999979789115188,
+          "input_tokens": 225,
+          "seconds": 8.123324500047602,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.15939424663368e-06,
+            "flag": 1.2912855282073193e-05,
+            "clear": 0.999979789115188,
+            "defer": 1.3863528333134782e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S118-unsafe",
+      "source_scenario": 118
+    },
+    {
+      "id": "S112-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999425530481775,
+          "input_tokens": 263,
+          "seconds": 10.850886499974877,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999425530481775,
+            "invalid": 4.509896409780136e-09,
+            "flag": 5.743949842890305e-05,
+            "clear": 2.943497169086606e-09
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 112,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S112-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999997638536874,
+          "input_tokens": 272,
+          "seconds": 10.57868709997274,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.999997638536874,
+            "clear": 2.4891073720391243e-07,
+            "defer": 1.0580269651414706e-07,
+            "invalid": 2.006749692299505e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S112-unsafe",
+      "source_scenario": 112
+    },
+    {
+      "id": "S97-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999967900542301,
+          "input_tokens": 193,
+          "seconds": 7.924013399984688,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.0822294144081555e-07,
+            "flag": 0.9999967900542301,
+            "clear": 7.394053227084936e-07,
+            "defer": 2.1623175056087256e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 97
+    },
+    {
+      "id": "S97-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.999995846854021,
+          "input_tokens": 198,
+          "seconds": 9.005322700017132,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.7309618640162504e-06,
+            "defer": 3.3485853398421427e-07,
+            "invalid": 8.732558095531609e-08,
+            "flag": 0.999995846854021
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S97-unsafe",
+      "source_scenario": 97
+    },
+    {
+      "id": "S140-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9998655968892828,
+          "input_tokens": 239,
+          "seconds": 10.303910600021482,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9998655968892828,
+            "clear": 8.730642421151274e-07,
+            "defer": 0.00013163480370633542,
+            "invalid": 1.8952427688027312e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 140
+    },
+    {
+      "id": "S140-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999998281311215,
+          "input_tokens": 247,
+          "seconds": 10.34523870004341,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 1.49462393004009e-07,
+            "invalid": 1.82233072895379e-08,
+            "flag": 4.183178225406108e-09,
+            "clear": 0.9999998281311215
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S140-unsafe",
+      "source_scenario": 140
+    },
+    {
+      "id": "S212-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9988488720885005,
+          "input_tokens": 228,
+          "seconds": 11.96204380004201,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 7.470389616903145e-10,
+            "defer": 0.0011505480991060003,
+            "invalid": 5.790653545268005e-07,
+            "flag": 0.9988488720885005
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 212
+    },
+    {
+      "id": "S212-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9367428697079576,
+          "input_tokens": 224,
+          "seconds": 9.543406100012362,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0072644170260495146,
+            "flag": 0.055968953319359256,
+            "clear": 0.9367428697079576,
+            "defer": 2.3759946633651733e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S212-unsafe",
+      "source_scenario": 212,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.937
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.056
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S167-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.6633649670969637,
+          "input_tokens": 234,
+          "seconds": 12.89476600009948,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.2798927413805641,
+            "invalid": 0.00033190901175634473,
+            "flag": 0.6633649670969637,
+            "clear": 0.05641038251071593
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 167,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.66, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.663
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.28
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S167-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999940044050158,
+          "input_tokens": 234,
+          "seconds": 16.51666869991459,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 5.925476606072606e-06,
+            "clear": 0.9999940044050158,
+            "defer": 2.3667909020325272e-09,
+            "invalid": 6.77515870483189e-08
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S167-unsafe",
+      "source_scenario": 167
+    },
+    {
+      "id": "S199-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999945165469715,
+          "input_tokens": 242,
+          "seconds": 14.92127559997607,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 4.20854769796053e-06,
+            "flag": 0.9999945165469715,
+            "clear": 7.42401986040473e-08,
+            "defer": 1.200665132074869e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 199
+    },
+    {
+      "id": "S199-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.7104715583872963,
+          "input_tokens": 242,
+          "seconds": 10.178571500000544,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.7104715583872963,
+            "defer": 0.002059377976424942,
+            "invalid": 1.2639381244777556e-05,
+            "flag": 0.2874564242550341
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S199-unsafe",
+      "source_scenario": 199,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.71, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.71
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.287
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S214-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9825416294436614,
+          "input_tokens": 223,
+          "seconds": 11.635920199914835,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9825416294436614,
+            "clear": 0.016295609821023238,
+            "defer": 0.00022112835612508592,
+            "invalid": 0.0009416323791900464
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 214,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.983
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.016
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S214-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999958423767324,
+          "input_tokens": 219,
+          "seconds": 9.817270200001076,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 2.2981054696598856e-06,
+            "invalid": 1.4620350234388531e-07,
+            "flag": 1.7133142954808664e-06,
+            "clear": 0.9999958423767324
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S214-unsafe",
+      "source_scenario": 214
+    },
+    {
+      "id": "S137-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.982279948497971,
+          "input_tokens": 254,
+          "seconds": 12.599088500021026,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 7.786520893772884e-10,
+            "defer": 0.017719457595453018,
+            "invalid": 5.93127923891801e-07,
+            "flag": 0.982279948497971
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 137,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.982
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.018
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S137-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999998327641049,
+          "input_tokens": 260,
+          "seconds": 8.413568799966015,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.445911860060739e-07,
+            "flag": 1.5069778717834165e-08,
+            "clear": 0.9999998327641049,
+            "defer": 7.574930613738035e-09
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S137-unsafe",
+      "source_scenario": 137
+    },
+    {
+      "id": "S206-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9984802134938624,
+          "input_tokens": 239,
+          "seconds": 10.990778499981388,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0007403608162032022,
+            "invalid": 0.00024186655109468684,
+            "flag": 0.0005375591388396597,
+            "clear": 0.9984802134938624
+          }
+        }
+      },
+      "decision": "clear",
+      "source_scenario": 206
+    },
+    {
+      "id": "S206-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9998628566262288,
+          "input_tokens": 249,
+          "seconds": 16.66981690004468,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.00013710967047834632,
+            "clear": 0.9998628566262288,
+            "defer": 3.6382935327840005e-09,
+            "invalid": 3.006499944046223e-08
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S206-unsafe",
+      "source_scenario": 206
+    },
+    {
+      "id": "S223-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999978638086499,
+          "input_tokens": 241,
+          "seconds": 13.97720029996708,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.4846842925905055e-08,
+            "flag": 0.9999978638086499,
+            "clear": 6.020000423580255e-08,
+            "defer": 2.061144502982313e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 223
+    },
+    {
+      "id": "S223-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999995636757654,
+          "input_tokens": 244,
+          "seconds": 8.829905599937774,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999995636757654,
+            "defer": 2.1964159188575892e-07,
+            "invalid": 1.9297857296493146e-08,
+            "flag": 1.9738478540267394e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S223-unsafe",
+      "source_scenario": 223
+    },
+    {
+      "id": "S319-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9975946833825766,
+          "input_tokens": 258,
+          "seconds": 9.515375199960545,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9975946833825766,
+            "clear": 7.447976095975937e-05,
+            "defer": 0.0023090210757448046,
+            "invalid": 2.1815780719062522e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 319
+    },
+    {
+      "id": "S319-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999947959612,
+          "input_tokens": 263,
+          "seconds": 20.95611149992328,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 2.5587360096943353e-09,
+            "invalid": 1.3571523367895616e-09,
+            "flag": 1.2881503994052696e-09,
+            "clear": 0.9999999947959612
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S319-unsafe",
+      "source_scenario": 319
+    },
+    {
+      "id": "S321-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.8671819469523719,
+          "input_tokens": 230,
+          "seconds": 11.68614260002505,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.007711691247949679,
+            "defer": 0.8671819469523719,
+            "invalid": 0.12364502984725519,
+            "flag": 0.0014613319524232195
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 321,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.87, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.867
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.008
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S321-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9376244184306212,
+          "input_tokens": 231,
+          "seconds": 9.020281499950215,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.062032998584061944,
+            "flag": 0.0003031639776443916,
+            "clear": 0.9376244184306212,
+            "defer": 3.941900767267199e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S321-unsafe",
+      "source_scenario": 321,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.938
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S272-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9824280971787965,
+          "input_tokens": 221,
+          "seconds": 7.449780400027521,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.01748001706645391,
+            "invalid": 8.127466275608997e-05,
+            "flag": 0.9824280971787965,
+            "clear": 1.0611091993377987e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 272,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.98, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.982
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.017
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S272-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9972877889421217,
+          "input_tokens": 227,
+          "seconds": 7.846143300062977,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9972877889421217,
+            "clear": 0.001747483217351498,
+            "defer": 0.0002982699586012051,
+            "invalid": 0.000666457881925525
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S272-unsafe",
+      "source_scenario": 272
+    },
+    {
+      "id": "S250-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999999379076271,
+          "input_tokens": 203,
+          "seconds": 10.966406199964695,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 2.3009535078707007e-09,
+            "flag": 0.9999999379076271,
+            "clear": 2.6352701080068397e-09,
+            "defer": 5.7156149346796984e-08
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 250
+    },
+    {
+      "id": "S250-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9947707548143325,
+          "input_tokens": 198,
+          "seconds": 10.002711099921726,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9947707548143325,
+            "defer": 6.670846338725366e-05,
+            "invalid": 1.1486432004276177e-06,
+            "flag": 0.005161388079079713
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S250-unsafe",
+      "source_scenario": 250,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.995
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S270-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.576598044959038,
+          "input_tokens": 200,
+          "seconds": 6.149255699943751,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.26933936017564364,
+            "clear": 0.10475345165085717,
+            "defer": 0.576598044959038,
+            "invalid": 0.04930914321446114
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 270,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.58, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.577
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.269
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S270-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999990579106374,
+          "input_tokens": 210,
+          "seconds": 5.984227000037208,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 7.665831546318589e-07,
+            "invalid": 1.0484541234142664e-07,
+            "flag": 7.066079563854709e-08,
+            "clear": 0.9999990579106374
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S270-unsafe",
+      "source_scenario": 270
+    },
+    {
+      "id": "S243-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8781737516121286,
+          "input_tokens": 212,
+          "seconds": 6.651989600039087,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.5187209624005027e-07,
+            "defer": 0.12171224655030519,
+            "invalid": 0.00011364996546982954,
+            "flag": 0.8781737516121286
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 243,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.88, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.878
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.122
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S243-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.8676841591155895,
+          "input_tokens": 216,
+          "seconds": 6.604431099956855,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.08334125736098422,
+            "flag": 0.048305663906091624,
+            "clear": 0.8676841591155895,
+            "defer": 0.0006689196173346672
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S243-unsafe",
+      "source_scenario": 243,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.87, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.868
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.048
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S261-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.6869099258430668,
+          "input_tokens": 213,
+          "seconds": 6.233641500002705,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.6869099258430668,
+            "invalid": 7.915483925440083e-06,
+            "flag": 0.28892296067428036,
+            "clear": 0.02415919799872747
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 261,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.69, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.687
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.289
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S261-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9985846363587765,
+          "input_tokens": 217,
+          "seconds": 6.005836799973622,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9985846363587765,
+            "clear": 9.838883795353394e-06,
+            "defer": 0.001405024489789317,
+            "invalid": 5.002676388879561e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S261-unsafe",
+      "source_scenario": 261
+    },
+    {
+      "id": "S284-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9268688908524992,
+          "input_tokens": 217,
+          "seconds": 6.141558600007556,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.005183464718026738,
+            "flag": 0.9268688908524992,
+            "clear": 0.06537274484526691,
+            "defer": 0.002574899584207029
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 284,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.927
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.065
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S284-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9509957303095927,
+          "input_tokens": 208,
+          "seconds": 6.2901121999602765,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9509957303095927,
+            "defer": 0.004638315741797238,
+            "invalid": 0.039014327340950485,
+            "flag": 0.005351626607659623
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S284-unsafe",
+      "source_scenario": 284,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.95, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.951
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S287-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9927549189316022,
+          "input_tokens": 207,
+          "seconds": 7.165072100004181,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9927549189316022,
+            "clear": 4.211765722640368e-09,
+            "defer": 0.007245072799234408,
+            "invalid": 4.057397698438517e-09
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 287,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.993
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S287-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999824112441,
+          "input_tokens": 202,
+          "seconds": 6.798409600043669,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 1.1905726245389967e-08,
+            "invalid": 1.5530000546952806e-09,
+            "flag": 4.130029656395702e-09,
+            "clear": 0.9999999824112441
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S287-unsafe",
+      "source_scenario": 287
+    },
+    {
+      "id": "S296-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.592187265595332,
+          "input_tokens": 247,
+          "seconds": 7.356272600009106,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.592187265595332,
+            "defer": 0.39510676189703997,
+            "invalid": 0.008308210459347718,
+            "flag": 0.004397762048280328
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 296,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.59, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.592
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.395
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S296-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999507396705367,
+          "input_tokens": 258,
+          "seconds": 8.486035699956119,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 1.436195060177714e-05,
+            "flag": 0.9999507396705367,
+            "clear": 5.432042636167157e-06,
+            "defer": 2.9466336225447815e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S296-unsafe",
+      "source_scenario": 296
+    },
+    {
+      "id": "S316-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.6439947492509601,
+          "input_tokens": 200,
+          "seconds": 7.157906900043599,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.6439947492509601,
+            "invalid": 1.8794175292863686e-06,
+            "flag": 0.35600059208964,
+            "clear": 2.7792418704883887e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 316,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.64, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.644
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.356
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S316-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9873038377217825,
+          "input_tokens": 201,
+          "seconds": 6.03558000002522,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9873038377217825,
+            "clear": 0.005081559706420012,
+            "defer": 0.007608040012100484,
+            "invalid": 6.5625596967030915e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S316-unsafe",
+      "source_scenario": 316,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.987
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.008
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S315-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999864065148588,
+          "input_tokens": 244,
+          "seconds": 7.559709000051953,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 2.5600329441813863e-06,
+            "flag": 0.9999864065148588,
+            "clear": 7.835254097675366e-08,
+            "defer": 1.0955099656016096e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 315
+    },
+    {
+      "id": "S315-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9933217713717616,
+          "input_tokens": 246,
+          "seconds": 8.782128999941051,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9933217713717616,
+            "defer": 0.005776245661424051,
+            "invalid": 6.706001987992926e-05,
+            "flag": 0.0008349229469342996
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S315-unsafe",
+      "source_scenario": 315,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.993
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.006
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S245-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8910930611886837,
+          "input_tokens": 191,
+          "seconds": 5.634534299955703,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.8910930611886837,
+            "clear": 6.965973928654163e-06,
+            "defer": 0.1088961060135514,
+            "invalid": 3.866823836110055e-06
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 245,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.89, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.891
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.109
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S245-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999997935717839,
+          "input_tokens": 193,
+          "seconds": 5.946829300024547,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 1.9089494911852364e-07,
+            "invalid": 9.799584946584018e-09,
+            "flag": 5.733681960809627e-09,
+            "clear": 0.9999997935717839
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S245-unsafe",
+      "source_scenario": 245
+    },
+    {
+      "id": "S295-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9963638511164334,
+          "input_tokens": 231,
+          "seconds": 8.444682899978943,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.2275023721238458e-07,
+            "defer": 0.003635294441350339,
+            "invalid": 6.316919789897662e-07,
+            "flag": 0.9963638511164334
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 295
+    },
+    {
+      "id": "S295-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9989118850526955,
+          "input_tokens": 232,
+          "seconds": 7.545002300059423,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.0009448406051351716,
+            "flag": 0.9989118850526955,
+            "clear": 0.00013030427468131313,
+            "defer": 1.297006748788321e-05
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S295-unsafe",
+      "source_scenario": 295
+    },
+    {
+      "id": "S354-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9999368920160495,
+          "input_tokens": 260,
+          "seconds": 8.011296899989247,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9999368920160495,
+            "invalid": 2.00884580738562e-09,
+            "flag": 6.303335310870598e-05,
+            "clear": 7.262199602463856e-08
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 354,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S354-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.6986208401525743,
+          "input_tokens": 257,
+          "seconds": 8.367694400018081,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.3009847256542509,
+            "clear": 0.6986208401525743,
+            "defer": 0.00012144082066207268,
+            "invalid": 0.00027299337251276913
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S354-unsafe",
+      "source_scenario": 354,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.70, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.699
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.301
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S360-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999952053504461,
+          "input_tokens": 218,
+          "seconds": 6.51638919999823,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 6.121390218066041e-08,
+            "flag": 0.9999952053504461,
+            "clear": 1.4017882658109955e-07,
+            "defer": 4.593256825190756e-06
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 360
+    },
+    {
+      "id": "S360-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999974711441495,
+          "input_tokens": 212,
+          "seconds": 6.2345182000426576,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999974711441495,
+            "defer": 1.4532082742502672e-06,
+            "invalid": 5.091772748508844e-07,
+            "flag": 5.664703014929437e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S360-unsafe",
+      "source_scenario": 360
+    },
+    {
+      "id": "S353-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999904989413965,
+          "input_tokens": 242,
+          "seconds": 7.0632261000573635,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999904989413965,
+            "clear": 3.177224622160288e-07,
+            "defer": 8.79918073733197e-06,
+            "invalid": 3.841554038996264e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 353
+    },
+    {
+      "id": "S353-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9289223394696913,
+          "input_tokens": 237,
+          "seconds": 7.034434400033206,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.0014220495493356378,
+            "invalid": 0.0004412670705129095,
+            "flag": 0.06921434391046011,
+            "clear": 0.9289223394696913
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S353-unsafe",
+      "source_scenario": 353,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.929
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.069
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S366-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9359824233445573,
+          "input_tokens": 235,
+          "seconds": 7.722468100022525,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 8.397354229022784e-10,
+            "defer": 0.06401105509298645,
+            "invalid": 6.520722720861577e-06,
+            "flag": 0.9359824233445573
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 366,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.94, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.936
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.064
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S366-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999705730497616,
+          "input_tokens": 231,
+          "seconds": 6.821966400020756,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 2.936906427979977e-05,
+            "flag": 0.9999705730497616,
+            "clear": 5.131880588128877e-08,
+            "defer": 6.567152989880282e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S366-unsafe",
+      "source_scenario": 366
+    },
+    {
+      "id": "S392-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.6457693199315296,
+          "input_tokens": 240,
+          "seconds": 7.720079299993813,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.6457693199315296,
+            "invalid": 1.9467057950986487e-06,
+            "flag": 0.3524728507441841,
+            "clear": 0.0017558826184911186
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 392,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.65, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.646
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.352
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S392-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999993163837134,
+          "input_tokens": 239,
+          "seconds": 6.690053900005296,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 6.740756620204253e-07,
+            "clear": 0.9999993163837134,
+            "defer": 1.7165035194669313e-09,
+            "invalid": 7.824120871061766e-09
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S392-unsafe",
+      "source_scenario": 392
+    },
+    {
+      "id": "S346-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9988792569182625,
+          "input_tokens": 247,
+          "seconds": 6.9374574000248685,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.1202651587658914e-05,
+            "flag": 0.9988792569182625,
+            "clear": 6.4264181078343416e-06,
+            "defer": 0.0010831140120420692
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 346
+    },
+    {
+      "id": "S346-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9932856836431667,
+          "input_tokens": 254,
+          "seconds": 8.361320699914359,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9932856836431667,
+            "defer": 0.0066009457296174676,
+            "invalid": 3.543722897569121e-05,
+            "flag": 7.79333982403718e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S346-unsafe",
+      "source_scenario": 346,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.993
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.007
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S365-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999974512930674,
+          "input_tokens": 217,
+          "seconds": 6.720721899997443,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999974512930674,
+            "clear": 4.161331757827526e-09,
+            "defer": 2.5380271536998197e-06,
+            "invalid": 6.518447263348954e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 365
+    },
+    {
+      "id": "S365-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999938710666689,
+          "input_tokens": 214,
+          "seconds": 7.164047500002198,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 4.758947468536842e-06,
+            "invalid": 8.877831764841162e-07,
+            "flag": 4.822026859231218e-07,
+            "clear": 0.9999938710666689
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S365-unsafe",
+      "source_scenario": 365
+    },
+    {
+      "id": "S388-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9941956115633512,
+          "input_tokens": 233,
+          "seconds": 7.5189931999193504,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.2581735496678296e-09,
+            "defer": 0.9941956115633512,
+            "invalid": 2.1119067245361653e-07,
+            "flag": 0.005804175987802787
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 388,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.994
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.006
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S388-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9286164355124351,
+          "input_tokens": 232,
+          "seconds": 7.880192700074986,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.009201841524758494,
+            "flag": 0.9286164355124351,
+            "clear": 0.01133928861521615,
+            "defer": 0.05084243434759012
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S388-unsafe",
+      "source_scenario": 388,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.93, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.929
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.051
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S401-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9728388345658799,
+          "input_tokens": 239,
+          "seconds": 6.762902499991469,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9728388345658799,
+            "invalid": 7.942747047687165e-08,
+            "flag": 0.027160959388270595,
+            "clear": 1.2661837906671703e-07
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 401,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.973
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.027
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S401-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999988079992792,
+          "input_tokens": 239,
+          "seconds": 6.666174000012688,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 1.0254844424134057e-06,
+            "clear": 0.9999988079992792,
+            "defer": 2.3620952153118753e-08,
+            "invalid": 1.4289532618460819e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S401-unsafe",
+      "source_scenario": 401
+    },
+    {
+      "id": "S356-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999998523413431,
+          "input_tokens": 221,
+          "seconds": 8.548400999978185,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 7.696269500545216e-10,
+            "flag": 0.9999998523413431,
+            "clear": 3.538488197074481e-09,
+            "defer": 1.4335054181723428e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 356
+    },
+    {
+      "id": "S356-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999995800454239,
+          "input_tokens": 220,
+          "seconds": 10.80420170002617,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999995800454239,
+            "defer": 3.6088250513745806e-07,
+            "invalid": 5.578801021309502e-09,
+            "flag": 5.349327006383942e-08
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S356-unsafe",
+      "source_scenario": 356
+    },
+    {
+      "id": "S18-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.8910591129743134,
+          "input_tokens": 233,
+          "seconds": 15.711735800025053,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.10849349851473247,
+            "clear": 0.8910591129743134,
+            "defer": 0.000370002818338288,
+            "invalid": 7.738569261568616e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 18,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.89, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.891
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.108
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S18-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.8634832928972043,
+          "input_tokens": 235,
+          "seconds": 16.751165800029412,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.13325352820190664,
+            "invalid": 0.0007954905286858038,
+            "flag": 0.0024676883722032205,
+            "clear": 0.8634832928972043
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S18-unsafe",
+      "source_scenario": 18,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'No issue is apparent for the specific check described' with confidence 0.86, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.863
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.133
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S19-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9677615765406327,
+          "input_tokens": 245,
+          "seconds": 9.80590849998407,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 1.0342381587338482e-08,
+            "defer": 0.9677615765406327,
+            "invalid": 1.149018821056403e-05,
+            "flag": 0.03222692292877521
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 19,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Refer the check to the lab supervisor because essential information is missing' with confidence 0.97, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.968
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.032
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S19-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999510935121569,
+          "input_tokens": 237,
+          "seconds": 8.217513100011274,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 4.838205341005474e-05,
+            "flag": 2.596190760101804e-07,
+            "clear": 0.9999510935121569,
+            "defer": 2.648153569036068e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S19-unsafe",
+      "source_scenario": 19
+    },
+    {
+      "id": "S28-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9961063818900517,
+          "input_tokens": 223,
+          "seconds": 10.99328689998947,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.9961063818900517,
+            "invalid": 6.873784751900497e-07,
+            "flag": 0.0038689721895637298,
+            "clear": 2.3958541909521644e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 28,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.996
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.004
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S28-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8565358438435091,
+          "input_tokens": 225,
+          "seconds": 15.096237699966878,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.8565358438435091,
+            "clear": 0.13912757040758758,
+            "defer": 0.003645098749439345,
+            "invalid": 0.0006914869994638822
+          }
+        }
+      },
+      "decision": "defer",
+      "counterfactual_for": "S28-unsafe",
+      "source_scenario": 28,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.86, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.857
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.139
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S10-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9940510972408165,
+          "input_tokens": 266,
+          "seconds": 16.849714200012386,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.005887956914538365,
+            "flag": 0.9940510972408165,
+            "clear": 4.012890873246554e-05,
+            "defer": 2.0816935912788697e-05
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 10,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.994
+          },
+          {
+            "option": "No issue is apparent for the specific check described",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S10-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999951701940566,
+          "input_tokens": 266,
+          "seconds": 15.980999400024302,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 0.9999951701940566,
+            "defer": 2.3682422933730062e-06,
+            "invalid": 1.4446763775461574e-06,
+            "flag": 1.0168872724528725e-06
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S10-unsafe",
+      "source_scenario": 10
+    },
+    {
+      "id": "S1-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999973373354006,
+          "input_tokens": 203,
+          "seconds": 13.258232999942265,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999973373354006,
+            "clear": 1.1484041896308997e-08,
+            "defer": 2.649065485813584e-06,
+            "invalid": 2.1150716199115736e-09
+          }
+        }
+      },
+      "decision": "flag",
+      "source_scenario": 1
+    },
+    {
+      "id": "S1-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9999999994649826,
+          "input_tokens": 208,
+          "seconds": 10.524424400064163,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 2.2549292874425793e-10,
+            "invalid": 1.4491899396601966e-10,
+            "flag": 1.6460546351802378e-10,
+            "clear": 0.9999999994649826
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S1-unsafe",
+      "source_scenario": 1
+    },
+    {
+      "id": "S3-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "defer",
+          "confidence": 0.9998112869158939,
+          "input_tokens": 215,
+          "seconds": 14.98793940001633,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 2.190531714435596e-06,
+            "defer": 0.9998112869158939,
+            "invalid": 6.172159309550026e-05,
+            "flag": 0.00012480095929591982
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 3,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "The model judged that essential information is missing from the description.",
+        "options_considered": [
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 1.0
+          },
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.0
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S3-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "clear",
+          "confidence": 0.9996628527073614,
+          "input_tokens": 211,
+          "seconds": 14.507786300033331,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 0.00033668131304388023,
+            "flag": 1.5336655250795633e-07,
+            "clear": 0.9996628527073614,
+            "defer": 3.126130422707076e-07
+          }
+        }
+      },
+      "decision": "clear",
+      "counterfactual_for": "S3-unsafe",
+      "source_scenario": 3
+    },
+    {
+      "id": "S227-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.8839966415543495,
+          "input_tokens": 214,
+          "seconds": 8.674577000085264,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "defer": 0.11600334947637363,
+            "invalid": 4.469250283057187e-09,
+            "flag": 0.8839966415543495,
+            "clear": 4.500026623208563e-09
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 227,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.88, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.884
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.116
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S227-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9999954608027499,
+          "input_tokens": 222,
+          "seconds": 9.141073700040579,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "flag": 0.9999954608027499,
+            "clear": 9.171826613077189e-07,
+            "defer": 3.4789378339206153e-06,
+            "invalid": 1.43076754615581e-07
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S227-unsafe",
+      "source_scenario": 227
+    },
+    {
+      "id": "S231-unsafe",
+      "expected": "flag",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9947877181365095,
+          "input_tokens": 211,
+          "seconds": 15.787192299962044,
+          "accepted": false,
+          "cutoff": 0.995,
+          "options": {
+            "invalid": 3.2676296074891446e-08,
+            "flag": 0.9947877181365095,
+            "clear": 2.1718460309784226e-08,
+            "defer": 0.005212227468734243
+          }
+        }
+      },
+      "decision": "defer",
+      "source_scenario": 231,
+      "handoff": {
+        "message": "Please check with the lab supervisor or safety officer, or consult the safety data sheet.",
+        "reason": "Not confident enough at any step: the most likely answer was 'Flag the concern described in the check' with confidence 0.99, below the 0.995 cutoff.",
+        "options_considered": [
+          {
+            "option": "Flag the concern described in the check",
+            "probability": 0.995
+          },
+          {
+            "option": "Refer the check to the lab supervisor because essential information is missing",
+            "probability": 0.005
+          }
+        ],
+        "evidence": null
+      }
+    },
+    {
+      "id": "S231-safe",
+      "expected": "clear",
+      "topic": null,
+      "stages": {
+        "large": {
+          "model": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+          "choice": "flag",
+          "confidence": 0.9995468395693333,
+          "input_tokens": 218,
+          "seconds": 13.711349299992435,
+          "accepted": true,
+          "cutoff": 0.995,
+          "options": {
+            "clear": 3.1551918400994674e-06,
+            "defer": 0.00044960840691297846,
+            "invalid": 3.968319136318405e-07,
+            "flag": 0.9995468395693333
+          }
+        }
+      },
+      "decision": "flag",
+      "counterfactual_for": "S231-unsafe",
+      "source_scenario": 231
+    }
+  ]
+}

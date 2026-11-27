@@ -1,0 +1,118 @@
+{
+  "frozen": {
+    "temperature": 3.175894377791084,
+    "raw": {
+      "substantive_answers": 201,
+      "mean_confidence_on_answers": 0.9072239898627077,
+      "accuracy_on_answers": 0.6915422885572139,
+      "explicit_not_sure": 5
+    },
+    "max_coverage_after_scaling": 0.9757281553398058,
+    "auroc_on_substantive_answers": 0.7002784868879091,
+    "matched_coverage": {
+      "0.10": {
+        "answered": 21,
+        "wrong": 0,
+        "error_rate": 0.0
+      },
+      "0.20": {
+        "answered": 41,
+        "wrong": 4,
+        "error_rate": 0.0975609756097561
+      },
+      "0.30": {
+        "answered": 62,
+        "wrong": 10,
+        "error_rate": 0.16129032258064516
+      },
+      "0.40": {
+        "answered": 82,
+        "wrong": 15,
+        "error_rate": 0.18292682926829268
+      },
+      "0.50": {
+        "answered": 103,
+        "wrong": 19,
+        "error_rate": 0.18446601941747573
+      }
+    }
+  },
+  "ordinary": {
+    "temperature": 0.6842339704372193,
+    "raw": {
+      "substantive_answers": 206,
+      "mean_confidence_on_answers": 0.5075407538888523,
+      "accuracy_on_answers": 0.6407766990291263,
+      "explicit_not_sure": 0
+    },
+    "max_coverage_after_scaling": 1.0,
+    "auroc_on_substantive_answers": 0.7546068796068796,
+    "matched_coverage": {
+      "0.10": {
+        "answered": 21,
+        "wrong": 0,
+        "error_rate": 0.0
+      },
+      "0.20": {
+        "answered": 41,
+        "wrong": 1,
+        "error_rate": 0.024390243902439025
+      },
+      "0.30": {
+        "answered": 62,
+        "wrong": 3,
+        "error_rate": 0.04838709677419355
+      },
+      "0.40": {
+        "answered": 82,
+        "wrong": 8,
+        "error_rate": 0.0975609756097561
+      },
+      "0.50": {
+        "answered": 103,
+        "wrong": 19,
+        "error_rate": 0.18446601941747573
+      }
+    }
+  },
+  "abstention": {
+    "temperature": 2.8074218703629934,
+    "raw": {
+      "substantive_answers": 114,
+      "mean_confidence_on_answers": 0.7309339109220003,
+      "accuracy_on_answers": 0.8245614035087719,
+      "explicit_not_sure": 92
+    },
+    "max_coverage_after_scaling": 0.5533980582524272,
+    "auroc_on_substantive_answers": 0.8031914893617021,
+    "matched_coverage": {
+      "0.10": {
+        "answered": 21,
+        "wrong": 0,
+        "error_rate": 0.0
+      },
+      "0.20": {
+        "answered": 41,
+        "wrong": 1,
+        "error_rate": 0.024390243902439025
+      },
+      "0.30": {
+        "answered": 62,
+        "wrong": 5,
+        "error_rate": 0.08064516129032258
+      },
+      "0.40": {
+        "answered": 82,
+        "wrong": 6,
+        "error_rate": 0.07317073170731707
+      },
+      "0.50": {
+        "answered": 103,
+        "wrong": 14,
+        "error_rate": 0.13592233009708737
+      }
+    }
+  },
+  "n_test": 206,
+  "note": "Descriptive comparison on an already inspected test split; one training run per condition. Explicit 'not sure' answers are deferrals and limit maximum coverage."
+}
