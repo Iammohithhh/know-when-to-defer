@@ -2,7 +2,21 @@
 
 **Small open LLMs for laboratory safety questions that answer when they are confident and defer to a human when they are not.**
 
-> **Status:** Every item of the submitted project report has been carried out. **[docs/results.md](docs/results.md)** summarises all results against the plan; **[docs/demo/index.html](docs/demo/index.html)** is an interactive walk-through of the main results (open it in a browser); [docs/follow-up.md](docs/follow-up.md) has further detail on the deferral analysis.
+IE 624 course project, IIT Bombay · Instructor: Prof. Manjesh Kumar Hanawal
+
+> **Status:** Complete. **[Final report (PDF)](docs/report/report.pdf)** · [slides](docs/slides/know_when_to_defer.pptx) · [results against the plan](docs/results.md) · [interactive walk-through](docs/demo/index.html) (open in a browser) · [deferral analysis details](docs/follow-up.md)
+
+## Main results
+
+| Finding | Evidence |
+|---|---|
+| **Retrieved notes made the original system less safe.** On 169 checks built from real CAS incident reports, the four-step system called **14 hazards safe**; Qwen2.5-7B alone called **3**. It also referred more checks to a person (137 vs 109). | GPU run, fp16 ([`analyze_checks.py`](experiments/analyze_checks.py)); laptop run showed 12 vs 1 |
+| **The notes shifted decisions toward "safe".** Same 7B, same checks, with vs without notes: top choice moved toward "safe" 19 times, away 5 times (exact sign test p = 0.0066). | [`results/checks_study.json`](experiments/results/checks_study.json) |
+| **Two small models plus escalation beat the 7B on the benchmark.** Qwen3-4B + Phi-4-mini, unsure questions sent to Qwen2.5-7B: **172 / 206** correct vs **155** (McNemar p = 0.0009). Not significant against Qwen3-8B (164). | [`ensemble_study.py`](experiments/ensemble_study.py), settings fixed on development questions |
+| **On the safety checks the panel caught more hazards, at a cost.** In front of Qwen3-8B (secondary 90% threshold): hazards flagged **119 vs 94** of 254, hazards called safe **5 vs 5**, false alarms 15 vs 11, referrals 152 vs 181, about **1.8x** estimated compute. | [`analyze_checks.py`](experiments/analyze_checks.py) |
+| **The primary 99.5% threshold could never fire.** The pooled panel's confidence is capped at 99.488%, so under that rule the panel answered nothing. | Reported as an engineering error |
+
+Limits: one benchmark whose test split informed earlier decisions; CAS motivated the redesign, so it does not show generalisation; most checks were written by us; compute is estimated from parameter counts.
 
 ## Why
 
@@ -10,7 +24,9 @@ LLMs are increasingly used for lab work, including safety questions, and [LabSaf
 
 The full problem statement and plan are in [`docs/proposal.md`](docs/proposal.md).
 
-## Planned system
+## Systems
+
+**Original (proposed) system**, each step accepts its answer at confidence of 99.5% or more:
 
 ```mermaid
 flowchart LR
@@ -24,7 +40,23 @@ flowchart LR
     L -- unsure --> D[Defer to a safety officer]
 ```
 
-## Results so far
+**Revised system**: no retrieved notes; two small readers from different companies, combined by a learned log-linear pool (6 numbers fitted on development questions; the language models are not trained):
+
+```mermaid
+flowchart LR
+    Q[Question] --> R1[Qwen3-4B]
+    Q --> R2[Phi-4-mini]
+    R1 --> P[Pooled decision]
+    R2 --> P
+    P -- confident --> A[Answer]
+    P -- unsure --> L[Larger model<br/>no notes]
+    L -- confident --> A
+    L -- unsure --> D[Defer to a person]
+```
+
+The panel may answer "safe" only if both readers choose "safe".
+
+## Model benchmark
 
 We evaluated **11 instruction-tuned open models** (Qwen2.5, Qwen3, SmolLM2, Mistral, OLMo-2, Llama-3; 0.5B to 8B) on the **632 text-only multiple-choice questions** of LabSafety Bench. Each model was run in four settings: question only (zero-shot), question plus retrieved expert notes (RAG), plus a topic hint written by a 7B teacher, and plus a hint written by the model itself. Answers and confidences are read from next-token probabilities over the option letters A-D.
 
@@ -75,6 +107,11 @@ We evaluated **11 instruction-tuned open models** (Qwen2.5, Qwen3, SmolLM2, Mist
 - [x] Real incident test: 169 CAS Chemical Safety Library reports (via PubChem) as pre-incident checks; off-topic look-up notes made the 7B call 12 hazards safe (1 without notes)
 - [x] Retrieval-benefit predictor: decides where retrieval goes from pre-retrieval signals; 154 vs 149 correct (confidence rule) at 38 retrievals on held-out topics (exploratory)
 - [x] Interactive presentation page (docs/demo) built from the recorded outputs
+- [x] Score 16 more small models from several companies on Kaggle in two option orders; select reader panels on development questions under compute budgets
+- [x] Revised system (reader panel, then larger model, then person) on the benchmark, with a matched hand-off comparison and every pair and triple of readers
+- [x] Revised system on all 347 safety checks, original system rebuilt on the same GPU run
+- [x] Final report (LaTeX) and slide deck
+- [ ] Cost-weighted decision rule (dangerous clearance, false alarm, referral, compute), tested on fresh data
 - [ ] Retrieval guard (use notes only when they mention the materials), to be tested on a fresh incident set
 - [ ] Independent review of the author-written checks (scenario safe counterparts, incident and checklist cases)
 
@@ -89,6 +126,13 @@ We evaluated **11 instruction-tuned open models** (Qwen2.5, Qwen3, SmolLM2, Mist
 | `experiments/gpu_results/` | Per-question outputs, summary tables and figures for all 11 models |
 | `experiments/analyze_gpu.py` | Cross-model analysis that produces `summary_gpu.*` and the figures |
 | `experiments/consistency_check.py` | Checks that CPU (fp32) and GPU (fp16) runs agree on the same questions |
+| `experiments/live_cascade.py`, `run_live_comparison.py`, `safety_library.py` | The four-step system with document look-up, and the live comparison on the check sets |
+| `experiments/*_cases.json`, `build_*_cases.py`, `fetch_cas_csl.py` | Check sets (checklist, incidents, scenarios) and the scripts that build the CAS checks |
+| `experiments/kaggle/readers_gpu.ipynb`, `checks_gpu.ipynb` | Kaggle notebooks for the reader models (632 questions) and the 347 safety checks |
+| `experiments/kaggle_readers/`, `kaggle_checks/`, `reader_results/` | Per-question outputs of those runs |
+| `experiments/ensemble_study.py`, `defer_study.py`, `analyze_checks.py` | Panel selection and benchmark results, hand-off comparison, safety-check results |
+| `experiments/results/` | Saved result files (JSON) for every analysis |
+| `docs/report/`, `docs/slides/` | LaTeX report and PDF; slide deck, its build script and figure script |
 
 ## Reproducing
 
@@ -100,7 +144,19 @@ python experiments/analyze_gpu.py
 
 # Small CPU pilot (downloads the dataset and models from the Hugging Face Hub)
 python experiments/run_pilot.py && python experiments/analyze.py
+
+# Revised system (from the committed Kaggle outputs, no GPU needed)
+python experiments/ensemble_study.py --dev-only   # choices on development questions only
+python experiments/ensemble_study.py              # frozen choices, test questions once
+python experiments/defer_study.py
+python experiments/analyze_checks.py
+
+# Figures, slides and report
+python docs/slides/make_figures.py && python docs/slides/build_deck.py
+cd docs/report && pdflatex report.tex && pdflatex report.tex
 ```
+
+The raw CAS records are not committed. Rebuild them with `python experiments/fetch_cas_csl.py` and `python experiments/build_cas_cases.py`.
 
 The full GPU runs were executed as Kaggle kernels on 2x T4 GPUs; the configs are in `experiments/kaggle/kA`, `kB` and `kC` and can be pushed with the Kaggle CLI (`kaggle kernels push -p experiments/kaggle/kA`). Update the `id` field in each `kernel-metadata.json` to your own Kaggle username first. Kernel C reuses the teacher hints produced by kernel A, so run A first.
 
