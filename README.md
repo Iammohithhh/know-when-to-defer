@@ -4,6 +4,8 @@
 
 IE 624 course project, IIT Bombay · Instructor: Prof. Manjesh Kumar Hanawal
 
+**[Watch the 56-second demo video](docs/demo/know-when-to-defer-demo.mp4)** (silent, captioned; [scene list and photo credits](docs/demo/video-credits.md))
+
 > **Status:** Complete. **[Final report (PDF)](docs/report/report.pdf)** · [slides](docs/slides/know_when_to_defer.pptx) · [results against the plan](docs/results.md) · [interactive walk-through](docs/demo/index.html) (open in a browser) · [deferral analysis details](docs/follow-up.md)
 
 ## Main results
