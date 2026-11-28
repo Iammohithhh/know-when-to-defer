@@ -12,7 +12,8 @@ This document reports what we did for each item of our submitted project report 
 | Use retrieval only when the model is unsure | Done, and extended | 149/206 correct, against 142 when retrieving every time and 140 without retrieval. A small predictor of retrieval benefit reaches 154 with the same 38 retrievals. |
 | QLoRA fine-tuning of a 1.5B model, with and without a "not sure" option | Done | Fine-tuning made the model *less* confident, not more, and better at choosing which questions to answer. |
 | Run the four-step system and compare with simpler systems | Done | It answers about as many checks as the 7B model alone, with fewer 7B calls but more total time. Section 7. |
-| Real incidents (CAS), or the 404 LabSafety Bench scenarios as the fallback | Done, both | 169 CAS Chemical Safety Library reports (obtained through PubChem) and 60 benchmark scenarios. On CAS the 7B alone flagged 65 of 169 and called 1 safe; the four-step system flagged 17 and called 12 safe, because the look-up notes made the 7B less careful (Section 7). On the scenarios about one answer in five was wrong. |
+| Real incidents (CAS), or the 404 LabSafety Bench scenarios as the fallback | Done, both | 169 CAS Chemical Safety Library reports (obtained through PubChem) and 60 benchmark scenarios. On CAS the 7B alone flagged 65 of 169 and called 1 safe; the four-step system flagged 17 and called 12 safe, because the look-up notes made the 7B less careful (Section 7). On the scenarios about one answer in five was wrong. A GPU re-run (Section 9) gives the same picture: 14 hazards called safe by the four-step system, 3 by the 7B alone. |
+| Revised system (added after the report): two small readers, then a larger model, no notes | Done | Benchmark: 172/206 correct vs 155 for Qwen2.5-7B (p = 0.0009). Safety checks: 119 vs 94 hazards flagged against Qwen3-8B alone, same 5 called safe, 4 more false alarms, about 1.8x compute. Section 9. |
 
 ## 2. The data
 
@@ -192,7 +193,37 @@ Both adapters were trained for one epoch on the same 224 development questions. 
 
 Our report expected fine-tuning to make the model more overconfident. **It did the opposite**: the untrained model is overconfident, the fine-tuned model is underconfident. More usefully, fine-tuning made the model better at *ranking* its answers, so at the same number of answered questions it makes fewer mistakes. This is one training run on an already-inspected test split, so the numbers are descriptive. Figure: `results/qlora/matched_coverage.png`.
 
-## 9. Limitations
+## 9. GPU re-run and the revised system
+
+Section 7 was run on a laptop with compressed (Q4_K_M) models. We re-ran all 347 checks on Kaggle (2x T4, fp16) with the same option orders and the same retrieved notes as the live run, and added a revised system. Decisions agreed with the laptop run on 87–89% of checks. The rules below were written before this run was looked at (`experiments/analyze_checks.py`).
+
+**The original system fails the same way.** CAS checks (169, all hazards):
+
+| System | Hazards flagged | Hazards called safe | Referred to a person |
+|---|---:|---:|---:|
+| Four-step system (1.5B → notes → 7B with notes) | 18 | **14** | 137 |
+| Qwen2.5-7B alone, no notes | 57 | **3** | 109 |
+| Qwen3-8B alone, no notes | 53 | **0** | 116 |
+
+Same Qwen2.5-7B, same CAS checks, with vs without the notes: its top choice moved toward "safe" on 19 checks and away on 5 (exact sign test p = 0.0066). Only 26 of the 169 notes name any of the check's chemicals.
+
+**The revised system.** The notes are removed, and a panel of Qwen3-4B and Phi-4-mini answers first; the larger model handles what the panel is unsure about, then a person. The two models' probabilities are combined by a log-linear pool whose 6 numbers were fitted on the 224 benchmark development questions (`experiments/ensemble_study.py`); the language models are not trained.
+
+- **Benchmark (206 test questions, no human step):** panel with unsure questions sent to Qwen2.5-7B: 172 correct vs 155 for the 7B alone (exact McNemar p = 0.0009); with Qwen3-8B behind it: 171 vs 164 (not significant).
+- **Primary threshold failed:** the pooled confidence cannot exceed 99.488%, so under the 99.5% rule the panel never answered.
+- **Secondary 90% threshold (fixed in advance), all 347 checks:**
+
+| | Qwen3-8B alone | Panel, unsure to Qwen3-8B |
+|---|---:|---:|
+| Hazards flagged (of 254) | 94 | **119** |
+| Hazards called safe | 5 | 5 |
+| False alarms (of 88 safe controls) | 11 | 15 |
+| Referred to a person | 181 | **152** |
+| Large-model calls | 347 | 287 |
+
+The panel changed 29 decisions, all checks the 8B would have referred: 25 became correct hazard flags and 4 false alarms. Estimated compute (parameters per forward pass) is about 1.8 times the 8B alone. With Qwen2.5-7B behind the panel instead: 111 vs 103 flagged, 6 vs 6 called safe. Files: `results/checks_study.json`, `results/ensemble_study.json`, `results/defer_study.json`.
+
+## 10. Limitations
 
 - The scenario safe counterparts and the incident checks were written by us. They need review by someone who did not write them.
 - The CAS checks show only material names. A real request would carry more context (amounts, order of addition, temperature), and most CAS records are about reactive chemistry, which the document library does not cover. The CAS set has no safe controls.
@@ -201,7 +232,7 @@ Our report expected fine-tuning to make the model more overconfident. **It did t
 - All models agreed on 44 questions; for 4 of them the agreed answer differs from the benchmark key. A first review kept the key.
 - The benchmark test split was used for development decisions earlier in the project, so results on it are exploratory.
 
-## 10. Reproducing
+## 11. Reproducing
 
 ```bash
 python experiments/analyze_gpu.py                       # Section 3, from saved predictions
